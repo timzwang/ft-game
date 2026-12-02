@@ -1,9 +1,9 @@
-# Price feed: US session 2026-12-01, London 2026-12-01
+# Price feed: US session 2026-12-01, London 2026-12-02
 
-Generated 2026-12-02T16:06:35+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 tickers. Every row is checked against the stored prices; the pipeline's `feed` command checks it again before use.
+Generated 2026-12-02T16:49:31+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 tickers. Every row is checked against the stored prices; the pipeline's `feed` command checks it again before use.
 
 - Missing: none
-- Last bar not the session: none
+- Last bar not the session: SNDK
 - Disagree with the stored prices (close beyond 0.5% or open, high, low beyond 1.5%): SNDK
 - List or requested stocks still short of 200 sessions after this feed: none
 - Bars whose high and low were widened to include their own open or close (last ten sessions): none
@@ -68,9 +68,9 @@ Generated 2026-12-02T16:06:35+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 t
 | PWR | PWR | 2026-12-01 | 612.00 | 658.60 | 608.26 | 652.43 | 1499000 | agrees (23) | 0.000% | 0.000% |
 | QCOM | QCOM | 2026-12-01 | 172.05 | 172.13 | 167.22 | 170.67 | 10250900 | agrees (23) | 0.000% | 0.201% |
 | RTX | RTX | 2026-12-01 | 198.96 | 200.90 | 198.64 | 200.21 | 3287100 | agrees (23) | 0.000% | 0.000% |
-| SHEL | SHEL.L | 2026-12-01 | 3,695.00 | 3,768.00 | 3,693.50 | 3,738.00 | 9636301 | agrees (23) | 0.000% | 0.000% |
+| SHEL | SHEL.L | 2026-12-02 | 3,762.00 | 3,837.00 | 3,756.50 | 3,818.75 | 3131450 | agrees (22) | 0.000% | 0.000% |
 | SHOP | SHOP | 2026-12-01 | 138.02 | 141.80 | 134.84 | 140.88 | 9013600 | agrees (23) | 0.000% | 0.629% |
-| SNDK | SNDK | 2026-12-01 | 89.56 | 94.18 | 85.26 | 93.87 | 136164200 | mismatch (18) | 87.500% | 87.510% |
+| SNDK | SNDK | 2026-11-19 | 101.43 | 105.84 | 94.16 | 94.39 | 119852712 | mismatch (25) | 87.500% | 87.516% |
 | SNPS | SNPS | 2026-12-01 | 429.00 | 437.08 | 427.00 | 435.92 | 1986300 | agrees (23) | 0.000% | 0.000% |
 | SPOT | SPOT | 2026-12-01 | 624.91 | 629.83 | 610.00 | 625.15 | 1312900 | agrees (23) | 0.000% | 0.000% |
 | SPY | SPY | 2026-12-01 | 735.52 | 740.24 | 733.44 | 739.05 | 42045500 | agrees (23) | 0.000% | 0.000% |
@@ -105,11 +105,11 @@ Non-US 10-year yields for 2026-12-01 (the first figure dated the session; feed 1
 
 | Yield | Value | Source | Date | Time (UTC) | Other sources | Note |
 |---|---|---|---|---|---|---|
-| uk10y | 5.255 | cnbc previous close | 2026-12-01 |  | cnbc 5.241 (2026-12-02) |  |
-| de10y | 3.326 | cnbc previous close | 2026-12-01 |  | cnbc 3.318 (2026-12-02) |  |
-| fr10y | 4.730 | cnbc previous close | 2026-12-01 |  | cnbc 4.594 (2026-12-02) |  |
-| it10y | 4.372 | cnbc previous close | 2026-12-01 |  | cnbc 4.321 (2026-12-02) |  |
-| jp10y | 2.724 | mof | 2026-12-01 |  | cnbc 2.725 (2026-12-03) |  |
+| uk10y | 5.255 | cnbc previous close | 2026-12-01 |  | cnbc 5.237 (2026-12-02) |  |
+| de10y | 3.311 | cnbc previous close | 2026-12-01 |  | cnbc 3.315 (2026-12-02) |  |
+| fr10y | 4.582 | cnbc previous close | 2026-12-01 |  | cnbc 4.590 (2026-12-02) |  |
+| it10y | 4.309 | cnbc previous close | 2026-12-01 |  | cnbc 4.303 (2026-12-02) |  |
+| jp10y | 2.724 | mof | 2026-12-01 |  | cnbc 2.724 (2026-12-03) |  |
 
 Futures (fallback only; the stored series are tradingeconomics figures):
 
