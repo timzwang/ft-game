@@ -1,15 +1,30 @@
-16:14:42Z universe: 868 stocks, built 2026-11-27, kept
-16:14:45Z yahoo: 1 of 1
-16:14:45Z raw index SPY: tz=None last=['2026-11-30 00:00:00', '2026-12-01 00:00:00', '2026-12-02 00:00:00'] close=[732.92, 739.05, 739.71]
-16:14:47Z yahoo: 1 of 1
-16:14:47Z raw index ^FTSE: tz=None last=['2026-11-30 00:00:00', '2026-12-01 00:00:00', '2026-12-02 00:00:00'] close=[10695.2, 10785.4, 10933.31]
-16:15:20Z yahoo: 518 of 518
-16:15:20Z raw index A: tz=None last=['2026-11-30 00:00:00', '2026-12-01 00:00:00', '2026-12-02 00:00:00'] close=[181.25, 179.81, 185.26]
-16:15:20Z raw index AAPL: tz=None last=['2026-11-30 00:00:00', '2026-12-01 00:00:00', '2026-12-02 00:00:00'] close=[354.0, 351.19, 351.77]
-16:15:43Z yahoo: 350 of 350
-16:15:43Z raw index 3IN.L: tz=None last=['2026-11-30 00:00:00', '2026-12-01 00:00:00', '2026-12-02 00:00:00'] close=[398.5, 400.0, 400.4]
-16:15:43Z raw index AAF.L: tz=None last=['2026-11-30 00:00:00', '2026-12-01 00:00:00', '2026-12-02 00:00:00'] close=[277.0, 271.2, 283.4]
-16:15:45Z measured 867; missing 0; stale or not traded 0; too little history or unmeasurable 1 (VYLR)
-16:15:45Z last bars SPY: ['2026-11-27', '2026-11-30', '2026-12-01']
-16:15:45Z last bars ^FTSE: ['2026-11-27', '2026-11-30', '2026-12-01']
-16:15:45Z session 2026-12-01: 2 events, 30 leaders written
+20:34:41Z universe: 868 stocks, built 2026-11-27, kept
+20:34:44Z yahoo: 1 of 1
+20:34:44Z raw index SPY: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[739.05, 738.86, 738.67]
+20:34:46Z yahoo: 1 of 1
+20:34:46Z raw index ^FTSE: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[10785.4, 10924.1, 10926.52]
+20:35:25Z yahoo: 518 of 518
+20:35:25Z raw index A: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[179.81, 183.92, 182.37]
+20:35:25Z raw index AAPL: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[351.19, 350.95, 345.98]
+20:35:52Z yahoo: 350 of 350
+20:35:52Z raw index 3IN.L: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[400.0, 400.0, 400.5]
+20:35:52Z raw index AAF.L: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[271.2, 281.2, 279.2]
+20:35:52Z ERROR
+Traceback (most recent call last):
+  File "/home/runner/work/ft-game/ft-game/scan/scan.py", line 593, in main
+    bad = [t for t in uni["ticker"] if gaps(t) is not None]
+                                       ^^^^^^^
+  File "/home/runner/work/ft-game/ft-game/scan/scan.py", line 589, in gaps
+    if b is None or want is None or df.index[-1] != pd.Timestamp(want):
+                                    ~~~~~~~~^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 5401, in __getitem__
+    return getitem(key)
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/arrays/datetimelike.py", line 393, in __getitem__
+    result = cast(Union[Self, DTScalarOrNaT], super().__getitem__(key))
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/arrays/_mixins.py", line 293, in __getitem__
+    result = self._ndarray[key]
+             ~~~~~~~~~~~~~^^^^^
+IndexError: index -1 is out of bounds for axis 0 with size 0
+
