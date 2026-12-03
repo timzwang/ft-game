@@ -1,6 +1,6 @@
-16:49:21Z tickers: 76 (75 US symbols, 1 London; 30 panel stocks)
-16:49:27Z session: US 2026-12-01, London 2026-12-02
-16:49:29Z treasury: FAILED (HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_d)
-16:49:31Z coins: btc 60419.92, eth 1684.63, sol 73.55, xrp 0.9603
-16:49:31Z non-US 10-year yields: uk10y 5.2549 (cnbc previous close), de10y 3.3112 (cnbc previous close), fr10y 4.5818 (cnbc previous close), it10y 4.3095 (cnbc previous close), jp10y 2.724 (mof)
-16:49:31Z written: 76 tickers; missing none; stale ['SNDK']; mismatched ['SNDK']; short of 200 sessions none; ranges widened none
+20:33:08Z tickers: 76 (75 US symbols, 1 London; 30 panel stocks)
+20:33:16Z session: US 2026-12-02, London 2026-12-03
+20:33:17Z treasury: FAILED (HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_d)
+20:33:19Z coins: btc 59582.48, eth 1671.84, sol 72.41, xrp 0.9392
+20:33:20Z non-US 10-year yields: uk10y 5.2635 (cnbc previous close), de10y 3.2914 (cnbc previous close), fr10y 4.6048 (cnbc previous close), it10y 4.3184 (cnbc previous close), jp10y 2.783 (mof)
+20:33:20Z written: 76 tickers; missing none; stale ['SNDK']; mismatched ['SNDK']; short of 200 sessions none; ranges widened none
