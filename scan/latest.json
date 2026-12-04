@@ -1,15 +1,20 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-01",
- "session_uk": "2026-12-01",
- "generated_utc": "2026-12-02T16:15:45+00:00",
+ "session_us": "2026-12-03",
+ "session_uk": "2026-12-03",
+ "generated_utc": "2026-12-04T10:41:05+00:00",
  "universe": 868,
- "measured": 867,
+ "measured": 864,
  "missing": [],
- "stale": [],
- "holes": [],
+ "stale": [
+  "SNDK",
+  "TECH"
+ ],
+ "holes": [
+  "AES"
+ ],
  "leaders": 30,
- "events": 2,
+ "events": 6,
  "sources": {
   "yahoo": 870
  }

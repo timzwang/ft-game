@@ -1,30 +1,20 @@
-20:59:51Z universe: 868 stocks, built 2026-11-27, kept
-20:59:54Z yahoo: 1 of 1
-20:59:54Z raw index SPY: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[739.05, 738.86, 739.14]
-20:59:56Z yahoo: 1 of 1
-20:59:56Z raw index ^FTSE: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[10785.4, 10924.1, 10926.52]
-21:00:50Z yahoo: 518 of 518
-21:00:50Z raw index A: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[179.81, 183.92, 181.7]
-21:00:50Z raw index AAPL: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[351.19, 350.95, 346.88]
-21:01:18Z yahoo: 350 of 350
-21:01:18Z raw index 3IN.L: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[400.0, 400.0, 400.5]
-21:01:18Z raw index AAF.L: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[271.2, 281.2, 279.2]
-21:01:18Z ERROR
-Traceback (most recent call last):
-  File "/home/runner/work/ft-game/ft-game/scan/scan.py", line 593, in main
-    bad = [t for t in uni["ticker"] if gaps(t) is not None]
-                                       ^^^^^^^
-  File "/home/runner/work/ft-game/ft-game/scan/scan.py", line 589, in gaps
-    if b is None or want is None or df.index[-1] != pd.Timestamp(want):
-                                    ~~~~~~~~^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 5401, in __getitem__
-    return getitem(key)
-           ^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/arrays/datetimelike.py", line 393, in __getitem__
-    result = cast(Union[Self, DTScalarOrNaT], super().__getitem__(key))
-                                              ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/arrays/_mixins.py", line 293, in __getitem__
-    result = self._ndarray[key]
-             ~~~~~~~~~~~~~^^^^^
-IndexError: index -1 is out of bounds for axis 0 with size 0
-
+10:39:56Z universe: 868 stocks, built 2026-11-27, kept
+10:39:59Z yahoo: 1 of 1
+10:39:59Z raw index SPY: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[739.05, 738.86, 739.18]
+10:40:01Z yahoo: 1 of 1
+10:40:01Z raw index ^FTSE: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[10924.1, 10926.5, 10972.66]
+10:40:37Z yahoo: 518 of 518
+10:40:37Z raw index A: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[179.81, 183.92, 181.73]
+10:40:37Z raw index AAPL: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[351.19, 350.95, 346.85]
+10:41:02Z yahoo: 350 of 350
+10:41:02Z raw index 3IN.L: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[400.0, 400.5, 400.66]
+10:41:02Z raw index AAF.L: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[281.2, 279.2, 274.4]
+10:41:02Z 3 stocks lack a recent bar on Yahoo; trying Stooq
+10:41:03Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
+10:41:03Z stooq: 0 returned, 0 complete
+10:41:04Z measured 864; missing 0; stale or not traded 2; too little history or unmeasurable 2 (AES, VYLR)
+10:41:04Z last bars SPY: ['2026-12-01', '2026-12-02', '2026-12-03']
+10:41:04Z last bars ^FTSE: ['2026-12-01', '2026-12-02', '2026-12-03']
+10:41:04Z last bars SNDK: ['2026-11-17', '2026-11-18', '2026-11-19']
+10:41:04Z last bars TECH: ['2026-12-01']
+10:41:05Z session 2026-12-03: 6 events, 30 leaders written

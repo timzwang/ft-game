@@ -1,48 +1,52 @@
-# Broad scan: US session 2026-12-01, London 2026-12-01
+# Broad scan: US session 2026-12-03, London 2026-12-03
 
-Generated 2026-12-02T16:15:45+00:00 UTC. Rules version 1 (fixed 16 Oct 2026); the rules are in `scan/README.md`. 867 of 868 stocks measured (0 without prices, 0 not traded or stale; 0 with a missing recent day, kept out of Events). These lists only point at stocks: every figure used in a decision is fetched again from the playbook's sources.
+Generated 2026-12-04T10:41:05+00:00 UTC. Rules version 1 (fixed 16 Oct 2026); the rules are in `scan/README.md`. 864 of 868 stocks measured (0 without prices, 2 not traded or stale; 1 with a missing recent day, kept out of Events). These lists only point at stocks: every figure used in a decision is fetched again from the playbook's sources.
 
-## Events (2)
+## Events (6)
 
 | # | Stock | Name | Mkt | Day | vs index | Gap | Close in range | Volume x | Above 50d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | BE | Bloom Energy | US | +18.1% | +17.2% | +9.7% | 79% | 2.2 | yes |
-| 2 | MRVL | Marvell Technology | US | +6.0% | +5.2% | +3.2% | 78% | 1.6 | no |
+| 1 | BIIB | Biogen | US | +18.7% | +18.7% | +5.9% | 97% | 5.3 | yes |
+| 2 | FFIV | F5, Inc. | US | +18.1% | +18.1% | +7.3% | 83% | 3.5 | yes |
+| 3 | PANW | Palo Alto Networks | US | +14.2% | +14.1% | +10.3% | 58% | 2.4 | yes |
+| 4 | CRWD | CrowdStrike | US | +13.5% | +13.5% | +9.0% | 64% | 1.9 | yes |
+| 5 | FTNT | Fortinet | US | +11.3% | +11.3% | +7.6% | 54% | 2.0 | yes |
+| 6 | IBM | IBM | US | +8.7% | +8.7% | +4.9% | 82% | 3.1 | yes |
 
 ## Leaders (30)
 
 | # | Stock | Name | Mkt | 12-1 month vs index | 20 days vs index | From 52w high | Day |
 |---|---|---|---|---|---|---|---|
-| 1 | SAGA.L | Saga | UK | +226.0% | -5.2% | -5.8% | +0.9% |
-| 2 | CRL | Charles River Laboratories | US | +90.0% | +3.6% | -9.2% | -0.5% |
-| 3 | PANW | Palo Alto Networks | US | +80.7% | +14.8% | -8.0% | -1.6% |
-| 4 | TRGP | Targa Resources | US | +71.3% | +3.7% | -5.1% | +3.7% |
-| 5 | VTRS | Viatris | US | +70.5% | +6.4% | -7.8% | -4.0% |
-| 6 | COP | ConocoPhillips | US | +65.7% | -2.3% | -8.7% | +1.1% |
-| 7 | BME.L | B&M | UK | +64.6% | +26.5% | -4.2% | +1.7% |
-| 8 | TGT | Target Corporation | US | +63.3% | +10.6% | -3.1% | +0.2% |
-| 9 | NUE | Nucor | US | +61.9% | -1.4% | -6.6% | +3.8% |
-| 10 | WOSG.L | Watches of Switzerland | UK | +51.8% | -2.1% | -7.8% | +1.8% |
-| 11 | EOG | EOG Resources | US | +46.6% | -1.6% | -8.0% | +0.7% |
-| 12 | HST | Host Hotels & Resorts | US | +43.1% | +1.4% | -2.7% | +2.2% |
-| 13 | BPT.L | Bridgepoint Group | UK | +43.0% | -0.4% | -3.7% | -0.5% |
-| 14 | JDW.L | Wetherspoons | UK | +42.1% | -3.3% | -7.5% | +0.5% |
-| 15 | SWK | Stanley Black & Decker | US | +39.1% | +7.1% | -8.4% | +2.1% |
-| 16 | CSX | CSX Corporation | US | +36.6% | +2.8% | -2.4% | +1.5% |
-| 17 | ROR.L | Rotork | UK | +35.4% | -1.2% | -0.5% | +0.1% |
-| 18 | BEN | Franklin Resources | US | +35.2% | +11.3% | -4.8% | +1.0% |
-| 19 | BOY.L | Bodycote | UK | +33.5% | -0.8% | -4.6% | +0.2% |
-| 20 | URI | United Rentals | US | +32.6% | -2.7% | -6.5% | +3.9% |
-| 21 | GWW | W. W. Grainger | US | +32.3% | +6.4% | -5.2% | +0.5% |
-| 22 | FDX | FedEx | US | +31.6% | +3.1% | -5.9% | +2.0% |
-| 23 | HSX.L | Hiscox | UK | +31.3% | +0.4% | -1.7% | +0.6% |
-| 24 | GRMN | Garmin | US | +30.1% | +8.5% | -6.5% | +2.0% |
-| 25 | MO | Altria | US | +29.4% | -0.2% | -5.4% | -1.0% |
-| 26 | ABNB | Airbnb | US | +28.7% | +9.6% | -6.7% | +3.6% |
-| 27 | BIIB | Biogen | US | +27.5% | +4.4% | -5.3% | -2.0% |
-| 28 | GILD | Gilead Sciences | US | +27.2% | +4.1% | -3.0% | -0.4% |
-| 29 | EZJ.L | EasyJet | UK | +27.1% | +0.2% | -0.2% | +0.3% |
-| 30 | OKE | Oneok | US | +26.6% | -1.1% | -8.9% | +2.3% |
+| 1 | SAGA.L | Saga | UK | +212.9% | +5.7% | -0.6% | +3.4% |
+| 2 | OKTA | Okta, Inc. | US | +119.8% | +25.1% | -5.2% | +10.4% |
+| 3 | CRL | Charles River Laboratories | US | +89.5% | +13.8% | -5.3% | -0.8% |
+| 4 | CRWD | CrowdStrike | US | +77.6% | +16.3% | -5.4% | +13.5% |
+| 5 | PANW | Palo Alto Networks | US | +72.6% | +36.3% | -2.6% | +14.2% |
+| 6 | VTRS | Viatris | US | +68.9% | +7.6% | -5.7% | +0.6% |
+| 7 | TRGP | Targa Resources | US | +65.2% | +10.0% | -4.3% | -1.4% |
+| 8 | TGT | Target Corporation | US | +63.5% | +12.2% | -1.4% | -0.2% |
+| 9 | HUM | Humana | US | +63.1% | +7.0% | -6.7% | -0.1% |
+| 10 | NUE | Nucor | US | +59.9% | +1.7% | -8.6% | +1.6% |
+| 11 | BME.L | B&M | UK | +58.3% | +23.8% | -2.6% | +0.9% |
+| 12 | WOSG.L | Watches of Switzerland | UK | +47.8% | -2.5% | -7.7% | +0.1% |
+| 13 | RVTY | Revvity | US | +47.6% | +1.4% | -9.2% | -0.5% |
+| 14 | HST | Host Hotels & Resorts | US | +46.9% | +1.9% | -2.0% | +0.3% |
+| 15 | BEN | Franklin Resources | US | +39.6% | +6.1% | -5.7% | +0.0% |
+| 16 | HSX.L | Hiscox | UK | +38.9% | -2.2% | -2.2% | -1.4% |
+| 17 | BPT.L | Bridgepoint Group | UK | +38.3% | +1.6% | -3.0% | +0.0% |
+| 18 | JDW.L | Wetherspoons | UK | +37.9% | -2.9% | -5.9% | +1.0% |
+| 19 | FDX | FedEx | US | +36.6% | +2.2% | -5.2% | +0.3% |
+| 20 | HAS | Hasbro | US | +35.9% | -3.8% | -9.7% | -1.0% |
+| 21 | URI | United Rentals | US | +35.8% | +7.8% | -2.6% | +3.9% |
+| 22 | LMT | Lockheed Martin | US | +35.4% | +8.1% | -9.0% | +1.9% |
+| 23 | CSX | CSX Corporation | US | +34.5% | +5.1% | -1.2% | +0.2% |
+| 24 | GWW | W. W. Grainger | US | +34.4% | +1.1% | -4.6% | +0.3% |
+| 25 | WPP.L | WPP | UK | +32.7% | -5.9% | -7.0% | -2.0% |
+| 26 | ROR.L | Rotork | UK | +32.3% | -1.3% | -0.7% | -0.0% |
+| 27 | DE | Deere & Company | US | +31.7% | +2.0% | -7.5% | +3.1% |
+| 28 | SMT.L | Scottish Mortgage Investment Trust | UK | +30.2% | +5.4% | -7.4% | +0.9% |
+| 29 | NDSN | Nordson Corporation | US | +29.8% | +6.0% | -0.6% | +1.5% |
+| 30 | EZJ.L | EasyJet | UK | +29.3% | -0.9% | -0.1% | +0.2% |
 
 ## Record (top 10 of each list, settled after five sessions)
 
@@ -50,9 +54,9 @@ Excess is the stock's return less its index (S&P 500 through SPY, or the FTSE 10
 
 | List | Which rows | Settled | Beat index | Mean excess, close to close (pts) | Mean excess from next open (pts) |
 |---|---|---|---|---|---|
-| leaders | all rows | 276 | 37% | -2.01 | -1.86 |
-| leaders | first appearances | 73 | 36% | -1.93 | -1.78 |
-| events | all rows | 71 | 66% | +1.31 | +1.38 |
-| events | first appearances | 69 | 67% | +1.58 | +1.61 |
+| leaders | all rows | 290 | 36% | -2.05 | -1.91 |
+| leaders | first appearances | 75 | 37% | -1.87 | -1.72 |
+| events | all rows | 73 | 64% | +1.15 | +1.20 |
+| events | first appearances | 71 | 65% | +1.40 | +1.43 |
 
 Open rows waiting to settle: 51.
