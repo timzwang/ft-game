@@ -1,3 +1,6 @@
-21:00:05Z tickers: 76 (75 US symbols, 1 London; 30 panel stocks)
-21:00:12Z session: US 2026-12-02, London 2026-12-03
-21:00:12Z this session is already in latest.json: nothing to do
+10:40:09Z tickers: 76 (75 US symbols, 1 London; 30 panel stocks)
+10:40:12Z session: US 2026-12-03, London 2026-12-03
+10:40:14Z treasury: 6 rows, last 2026-12-03
+10:40:16Z coins: btc 52449.77, eth 1612.36, sol 68.19, xrp 0.8559
+10:40:17Z non-US 10-year yields: uk10y 5.2635 (cnbc previous close), de10y 3.2914 (cnbc previous close), fr10y 4.6048 (cnbc previous close), it10y 4.3184 (cnbc previous close), jp10y 2.749 (cnbc previous close)
+10:40:17Z written: 76 tickers; missing none; stale none; mismatched ['SNDK']; short of 200 sessions none; ranges widened none
