@@ -1,28 +1,24 @@
-02:30:41Z universe: SP500 503 rows
-02:30:41Z universe: NDX 101 rows
-02:30:41Z universe: FTSE100 100 rows
-02:30:41Z universe: FTSE250 250 rows
-02:30:41Z universe: rebuilt, 868 stocks (518 US, 350 UK)
-02:30:44Z yahoo: 1 of 1
-02:30:44Z raw index SPY: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[738.86, 739.18, 728.08]
-02:30:46Z yahoo: 1 of 1
-02:30:46Z raw index ^FTSE: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[10924.1, 10926.5, 10976.3]
-02:31:18Z yahoo: 518 of 518
-02:31:18Z raw index A: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[183.92, 181.73, 184.37]
-02:31:18Z raw index AAPL: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[350.95, 346.85, 345.87]
-02:31:40Z yahoo: 350 of 350
-02:31:40Z raw index 3IN.L: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[400.0, 400.0, 400.5]
-02:31:40Z raw index AAF.L: tz=None last=['2026-12-01 00:00:00', '2026-12-02 00:00:00', '2026-12-03 00:00:00'] close=[271.2, 281.2, 279.2]
-02:31:40Z 353 stocks lack a recent bar on Yahoo; trying Stooq
-02:31:41Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
-02:32:20Z stooq: BNZL.L failed (ConnectTimeout)
-02:33:26Z stooq: five failures in a row, giving up
-02:33:26Z stooq: 0 returned, 0 complete
-02:33:26Z measured 514; missing 0; stale or not traded 352; too little history or unmeasurable 2 (AES, VYLR)
-02:33:26Z last bars SPY: ['2026-12-02', '2026-12-03', '2026-12-04']
-02:33:26Z last bars ^FTSE: ['2026-12-02', '2026-12-03', '2026-12-04']
-02:33:26Z last bars 3IN.L: ['2026-12-01', '2026-12-02', '2026-12-03']
-02:33:26Z last bars AAF.L: ['2026-12-01', '2026-12-02', '2026-12-03']
-02:33:26Z last bars AAL.L: ['2026-12-01', '2026-12-02', '2026-12-03']
-02:33:26Z WARNING: only 514 of 868 stocks measured
-02:33:26Z session 2026-12-04: 1 events, 30 leaders written
+06:46:39Z universe: 868 stocks, built 2026-12-05, kept
+06:46:42Z yahoo: 1 of 1
+06:46:42Z raw index SPY: tz=None last=['2026-12-03 00:00:00', '2026-12-04 00:00:00', '2026-12-07 00:00:00'] close=[739.18, 728.08, 721.14]
+06:46:44Z yahoo: 1 of 1
+06:46:44Z raw index ^FTSE: tz=None last=['2026-12-03 00:00:00', '2026-12-04 00:00:00', '2026-12-07 00:00:00'] close=[10926.5, 10976.3, 10976.9]
+06:47:17Z yahoo: 518 of 518
+06:47:17Z raw index A: tz=None last=['2026-12-03 00:00:00', '2026-12-04 00:00:00', '2026-12-07 00:00:00'] close=[181.73, 184.37, 184.95]
+06:47:17Z raw index AAPL: tz=None last=['2026-12-03 00:00:00', '2026-12-04 00:00:00', '2026-12-07 00:00:00'] close=[346.85, 345.87, 349.46]
+06:47:40Z yahoo: 350 of 350
+06:47:40Z raw index 3IN.L: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[400.0, 400.5, 401.0]
+06:47:40Z raw index AAF.L: tz=None last=['2026-12-02 00:00:00', '2026-12-03 00:00:00', '2026-12-04 00:00:00'] close=[281.2, 279.2, 281.4]
+06:47:40Z 352 stocks lack a recent bar on Yahoo; trying Stooq
+06:47:40Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
+06:48:11Z stooq: COST.L failed (ReadTimeout)
+06:49:17Z stooq: five failures in a row, giving up
+06:49:17Z stooq: 0 returned, 0 complete
+06:49:18Z measured 515; missing 0; stale or not traded 352; too little history or unmeasurable 1 (VYLR)
+06:49:18Z last bars SPY: ['2026-12-03', '2026-12-04', '2026-12-07']
+06:49:18Z last bars ^FTSE: ['2026-12-03', '2026-12-04', '2026-12-07']
+06:49:18Z last bars 3IN.L: ['2026-12-02', '2026-12-03', '2026-12-04']
+06:49:18Z last bars AAF.L: ['2026-12-02', '2026-12-03', '2026-12-04']
+06:49:18Z last bars AAL.L: ['2026-12-02', '2026-12-03', '2026-12-04']
+06:49:18Z WARNING: only 515 of 868 stocks measured
+06:49:18Z session 2026-12-07: 0 events, 30 leaders written

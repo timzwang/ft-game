@@ -1,47 +1,46 @@
-# Broad scan: US session 2026-12-04, London 2026-12-04
+# Broad scan: US session 2026-12-07, London 2026-12-07
 
-Generated 2026-12-05T02:33:26+00:00 UTC. Rules version 1 (fixed 16 Oct 2026); the rules are in `scan/README.md`. 514 of 868 stocks measured (0 without prices, 352 not traded or stale; 1 with a missing recent day, kept out of Events). These lists only point at stocks: every figure used in a decision is fetched again from the playbook's sources.
+Generated 2026-12-08T06:49:18+00:00 UTC. Rules version 1 (fixed 16 Oct 2026); the rules are in `scan/README.md`. 515 of 868 stocks measured (0 without prices, 352 not traded or stale; 0 with a missing recent day, kept out of Events). These lists only point at stocks: every figure used in a decision is fetched again from the playbook's sources.
 
-## Events (1)
+## Events (0)
 
 | # | Stock | Name | Mkt | Day | vs index | Gap | Close in range | Volume x | Above 50d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | FTNT | Fortinet | US | +8.3% | +9.8% | +4.0% | 90% | 1.8 | yes |
 
 ## Leaders (30)
 
 | # | Stock | Name | Mkt | 12-1 month vs index | 20 days vs index | From 52w high | Day |
 |---|---|---|---|---|---|---|---|
-| 1 | MRNA | Moderna | US | +912.8% | +5.6% | -9.8% | +3.0% |
-| 2 | OKTA | Okta, Inc. | US | +107.9% | +34.1% | -6.8% | -1.6% |
-| 3 | TGT | Target Corporation | US | +71.0% | +13.4% | -2.2% | +0.5% |
-| 4 | CRWD | CrowdStrike | US | +70.6% | +23.7% | -6.9% | -1.6% |
-| 5 | VTRS | Viatris | US | +68.2% | +9.2% | -2.9% | +3.0% |
-| 6 | PANW | Palo Alto Networks | US | +66.4% | +49.0% | -1.6% | +1.0% |
-| 7 | CRL | Charles River Laboratories | US | +63.4% | +16.8% | -4.3% | +1.1% |
-| 8 | SWK | Stanley Black & Decker | US | +54.8% | -3.5% | -10.0% | +0.2% |
-| 9 | TRGP | Targa Resources | US | +51.9% | +15.5% | -1.4% | +3.0% |
-| 10 | HUM | Humana | US | +51.3% | +5.0% | -7.2% | -0.5% |
-| 11 | NUE | Nucor | US | +51.2% | +12.3% | -4.7% | +4.3% |
-| 12 | HST | Host Hotels & Resorts | US | +46.3% | +5.4% | -1.5% | +0.5% |
-| 13 | FTNT | Fortinet | US | +43.0% | +46.2% | -9.6% | +8.3% |
-| 14 | RVTY | Revvity | US | +41.4% | +5.1% | -8.3% | +1.1% |
-| 15 | BEN | Franklin Resources | US | +41.1% | +6.7% | -7.2% | -1.6% |
-| 16 | GWW | W. W. Grainger | US | +40.9% | +2.9% | -2.5% | +2.2% |
-| 17 | FDX | FedEx | US | +40.4% | +3.0% | -5.4% | -0.2% |
-| 18 | MRK | Merck & Co. | US | +38.0% | -0.9% | -7.3% | +1.3% |
-| 19 | HAS | Hasbro | US | +37.4% | -4.6% | -9.1% | +0.7% |
-| 20 | GRMN | Garmin | US | +34.0% | +1.9% | -7.4% | +0.3% |
-| 21 | ABNB | Airbnb | US | +33.5% | +6.7% | -8.8% | -0.9% |
-| 22 | TRV | Travelers Companies (The) | US | +32.8% | +1.9% | -2.5% | +1.4% |
-| 23 | CSX | CSX Corporation | US | +32.8% | +4.0% | -1.8% | -0.6% |
-| 24 | BBY | Best Buy | US | +30.2% | +6.9% | -1.2% | +1.1% |
-| 25 | GILD | Gilead Sciences | US | +29.7% | +5.1% | -2.6% | +1.8% |
-| 26 | MO | Altria | US | +29.3% | +2.9% | -0.9% | +2.8% |
-| 27 | DGX | Quest Diagnostics | US | +29.0% | +6.8% | -0.4% | +2.2% |
-| 28 | DE | Deere & Company | US | +28.7% | +1.7% | -6.9% | +0.7% |
-| 29 | AMGN | Amgen | US | +28.0% | +6.7% | -0.7% | +1.6% |
-| 30 | BDX | Becton Dickinson | US | +27.6% | +2.6% | -2.3% | +1.1% |
+| 1 | MRNA | Moderna | US | +839.0% | +3.6% | -8.0% | +2.0% |
+| 2 | VTRS | Viatris | US | +72.2% | +5.5% | -2.7% | +0.2% |
+| 3 | TGT | Target Corporation | US | +68.9% | +15.5% | -1.2% | +1.1% |
+| 4 | CRL | Charles River Laboratories | US | +61.8% | +3.8% | -9.4% | -5.4% |
+| 5 | HUM | Humana | US | +56.6% | +0.5% | -7.6% | -0.5% |
+| 6 | SWK | Stanley Black & Decker | US | +56.3% | -1.6% | -9.7% | +0.3% |
+| 7 | PANW | Palo Alto Networks | US | +52.6% | +46.9% | -4.4% | -2.5% |
+| 8 | HST | Host Hotels & Resorts | US | +46.7% | +6.9% | -1.3% | +0.2% |
+| 9 | TRGP | Targa Resources | US | +45.6% | +18.9% | -2.3% | -0.9% |
+| 10 | NUE | Nucor | US | +44.7% | +10.7% | -7.3% | -2.8% |
+| 11 | GWW | W. W. Grainger | US | +42.4% | +4.0% | -3.4% | -0.9% |
+| 12 | CPAY | Corpay | US | +42.0% | +4.0% | -3.1% | -0.2% |
+| 13 | HAS | Hasbro | US | +41.1% | -1.6% | -7.9% | +1.3% |
+| 14 | RVTY | Revvity | US | +39.2% | +3.3% | -8.4% | -0.2% |
+| 15 | BEN | Franklin Resources | US | +37.8% | +1.5% | -8.7% | -1.6% |
+| 16 | FDX | FedEx | US | +37.6% | +2.3% | -9.8% | -4.7% |
+| 17 | TRV | Travelers Companies (The) | US | +36.4% | +5.3% | -2.2% | +0.2% |
+| 18 | GRMN | Garmin | US | +35.8% | +2.3% | -8.4% | -1.1% |
+| 19 | BDX | Becton Dickinson | US | +35.4% | +5.7% | -1.3% | +1.1% |
+| 20 | MO | Altria | US | +33.7% | +6.0% | -1.4% | -0.1% |
+| 21 | MAR | Marriott International | US | +33.6% | +4.3% | -1.6% | +0.7% |
+| 22 | CSX | CSX Corporation | US | +33.5% | +7.4% | -3.1% | -1.3% |
+| 23 | BBY | Best Buy | US | +33.1% | +5.0% | -4.5% | -2.8% |
+| 24 | ABNB | Airbnb | US | +32.6% | -1.1% | -6.9% | +2.1% |
+| 25 | MSI | Motorola Solutions | US | +32.5% | +9.7% | -3.4% | -2.2% |
+| 26 | DGX | Quest Diagnostics | US | +32.4% | +7.8% | -1.5% | +0.1% |
+| 27 | GILD | Gilead Sciences | US | +31.8% | +5.8% | -3.5% | -0.9% |
+| 28 | LH | Labcorp | US | +31.7% | +7.0% | -1.0% | +0.7% |
+| 29 | CBOE | Cboe Global Markets | US | +31.3% | +10.8% | -0.1% | +3.3% |
+| 30 | BAX | Baxter International | US | +30.7% | +6.6% | -10.0% | +1.5% |
 
 ## Record (top 10 of each list, settled after five sessions)
 
@@ -49,9 +48,9 @@ Excess is the stock's return less its index (S&P 500 through SPY, or the FTSE 10
 
 | List | Which rows | Settled | Beat index | Mean excess, close to close (pts) | Mean excess from next open (pts) |
 |---|---|---|---|---|---|
-| leaders | all rows | 293 | 37% | -2.00 | -1.87 |
-| leaders | first appearances | 75 | 37% | -1.87 | -1.72 |
-| events | all rows | 73 | 64% | +1.15 | +1.20 |
-| events | first appearances | 71 | 65% | +1.40 | +1.43 |
+| leaders | all rows | 307 | 38% | -1.79 | -1.63 |
+| leaders | first appearances | 82 | 40% | -1.30 | -1.10 |
+| events | all rows | 76 | 64% | +1.32 | +1.39 |
+| events | first appearances | 74 | 65% | +1.57 | +1.61 |
 
-Open rows waiting to settle: 59.
+Open rows waiting to settle: 52.

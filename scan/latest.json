@@ -1,10 +1,10 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-04",
- "session_uk": "2026-12-04",
- "generated_utc": "2026-12-05T02:33:26+00:00",
+ "session_us": "2026-12-07",
+ "session_uk": "2026-12-07",
+ "generated_utc": "2026-12-08T06:49:18+00:00",
  "universe": 868,
- "measured": 514,
+ "measured": 515,
  "missing": [],
  "stale": [
   "3IN.L",
@@ -357,14 +357,12 @@
   "XPS.L",
   "YNGA.L",
   "ZIG.L",
-  "HUBB",
+  "AES",
   "TECH"
  ],
- "holes": [
-  "AES"
- ],
+ "holes": [],
  "leaders": 30,
- "events": 1,
+ "events": 0,
  "sources": {
   "yahoo": 870
  }
