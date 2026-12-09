@@ -1,8 +1,8 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-07",
- "session_uk": "2026-12-07",
- "generated_utc": "2026-12-08T06:49:18+00:00",
+ "session_us": "2026-12-08",
+ "session_uk": "2026-12-08",
+ "generated_utc": "2026-12-09T04:54:42+00:00",
  "universe": 868,
  "measured": 515,
  "missing": [],
@@ -362,7 +362,7 @@
  ],
  "holes": [],
  "leaders": 30,
- "events": 0,
+ "events": 2,
  "sources": {
   "yahoo": 870
  }
