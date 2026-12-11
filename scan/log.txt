@@ -1,20 +1,21 @@
-08:53:11Z universe: 868 stocks, built 2026-12-05, kept
-08:53:15Z yahoo: 1 of 1
-08:53:15Z raw index SPY: tz=None last=['2026-12-07 00:00:00', '2026-12-08 00:00:00', '2026-12-09 00:00:00'] close=[721.14, 724.36, 724.75]
-08:53:17Z yahoo: 1 of 1
-08:53:17Z raw index ^FTSE: tz=None last=['2026-12-08 00:00:00', '2026-12-09 00:00:00', '2026-12-10 00:00:00'] close=[10951.7, 10978.2, 10940.69]
-08:53:59Z yahoo: 518 of 518
-08:53:59Z raw index A: tz=None last=['2026-12-07 00:00:00', '2026-12-08 00:00:00', '2026-12-09 00:00:00'] close=[184.95, 184.04, 182.74]
-08:53:59Z raw index AAPL: tz=None last=['2026-12-07 00:00:00', '2026-12-08 00:00:00', '2026-12-09 00:00:00'] close=[349.46, 354.05, 352.27]
-08:54:29Z yahoo: 350 of 350
-08:54:29Z raw index 3IN.L: tz=None last=['2026-12-08 00:00:00', '2026-12-09 00:00:00', '2026-12-10 00:00:00'] close=[394.5, 394.5, 393.0]
-08:54:29Z raw index AAF.L: tz=None last=['2026-12-08 00:00:00', '2026-12-09 00:00:00', '2026-12-10 00:00:00'] close=[283.0, 284.8, 285.2]
-08:54:29Z 2 stocks lack a recent bar on Yahoo; trying Stooq
-08:54:30Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
-08:54:30Z stooq: 0 returned, 0 complete
-08:54:31Z measured 865; missing 0; stale or not traded 2; too little history or unmeasurable 1 (VYLR)
-08:54:31Z last bars SPY: ['2026-12-07', '2026-12-08', '2026-12-09']
-08:54:31Z last bars ^FTSE: ['2026-12-07', '2026-12-08', '2026-12-09']
-08:54:31Z last bars AES: ['2026-12-04']
-08:54:31Z last bars TECH: ['2026-12-01']
-08:54:31Z session 2026-12-09: 2 events, 30 leaders written
+10:21:53Z universe: 868 stocks, built 2026-12-05, kept
+10:21:56Z yahoo: 1 of 1
+10:21:56Z raw index SPY: tz=None last=['2026-12-08 00:00:00', '2026-12-09 00:00:00', '2026-12-10 00:00:00'] close=[724.36, 724.75, 703.5]
+10:21:58Z yahoo: 1 of 1
+10:21:58Z raw index ^FTSE: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[10978.2, 10877.3, 10697.92]
+10:22:33Z yahoo: retrying 1 missing one by one
+10:22:33Z yahoo: 518 of 518
+10:22:33Z raw index A: tz=None last=['2026-12-08 00:00:00', '2026-12-09 00:00:00', '2026-12-10 00:00:00'] close=[184.04, 182.74, 176.63]
+10:22:33Z raw index AAPL: tz=None last=['2026-12-08 00:00:00', '2026-12-09 00:00:00', '2026-12-10 00:00:00'] close=[354.05, 352.27, 341.43]
+10:22:58Z yahoo: 350 of 350
+10:22:58Z raw index 3IN.L: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[394.5, 391.0, 387.5]
+10:22:58Z raw index AAF.L: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[284.8, 278.4, 278.0]
+10:22:58Z 2 stocks lack a recent bar on Yahoo; trying Stooq
+10:22:58Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
+10:22:59Z stooq: 0 returned, 0 complete
+10:23:00Z measured 865; missing 0; stale or not traded 2; too little history or unmeasurable 1 (VYLR)
+10:23:00Z last bars SPY: ['2026-12-08', '2026-12-09', '2026-12-10']
+10:23:00Z last bars ^FTSE: ['2026-12-08', '2026-12-09', '2026-12-10']
+10:23:00Z last bars AES: ['2026-12-04']
+10:23:00Z last bars TECH: ['2026-12-01']
+10:23:00Z session 2026-12-10: 0 events, 30 leaders written
