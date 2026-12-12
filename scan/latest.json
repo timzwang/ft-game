@@ -1,18 +1,15 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-10",
- "session_uk": "2026-12-10",
- "generated_utc": "2026-12-11T10:23:00+00:00",
+ "session_us": "2026-12-11",
+ "session_uk": "2026-12-11",
+ "generated_utc": "2026-12-12T10:36:15+00:00",
  "universe": 868,
- "measured": 865,
+ "measured": 867,
  "missing": [],
- "stale": [
-  "AES",
-  "TECH"
- ],
+ "stale": [],
  "holes": [],
  "leaders": 30,
- "events": 0,
+ "events": 2,
  "sources": {
   "yahoo": 870
  }
