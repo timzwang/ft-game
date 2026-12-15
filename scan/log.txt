@@ -1,19 +1,15 @@
-10:35:16Z universe: SP500 503 rows
-10:35:17Z universe: NDX 101 rows
-10:35:17Z universe: FTSE100 100 rows
-10:35:17Z universe: FTSE250 250 rows
-10:35:17Z universe: rebuilt, 868 stocks (518 US, 350 UK)
-10:35:20Z yahoo: 1 of 1
-10:35:20Z raw index SPY: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[724.75, 703.5, 705.29]
-10:35:22Z yahoo: 1 of 1
-10:35:22Z raw index ^FTSE: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[10978.2, 10877.3, 10790.9]
-10:35:53Z yahoo: 518 of 518
-10:35:53Z raw index A: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[182.74, 176.63, 176.13]
-10:35:53Z raw index AAPL: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[352.27, 341.43, 338.65]
-10:36:14Z yahoo: 350 of 350
-10:36:14Z raw index 3IN.L: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[394.5, 391.0, 389.5]
-10:36:14Z raw index AAF.L: tz=None last=['2026-12-09 00:00:00', '2026-12-10 00:00:00', '2026-12-11 00:00:00'] close=[284.8, 278.4, 283.8]
-10:36:15Z measured 867; missing 0; stale or not traded 0; too little history or unmeasurable 1 (VYLR)
-10:36:15Z last bars SPY: ['2026-12-09', '2026-12-10', '2026-12-11']
-10:36:15Z last bars ^FTSE: ['2026-12-09', '2026-12-10', '2026-12-11']
-10:36:15Z session 2026-12-11: 2 events, 30 leaders written
+14:59:25Z universe: 868 stocks, built 2026-12-12, kept
+14:59:28Z yahoo: 1 of 1
+14:59:28Z raw index SPY: tz=None last=['2026-12-11 00:00:00', '2026-12-14 00:00:00', '2026-12-15 00:00:00'] close=[705.29, 697.43, 697.78]
+14:59:30Z yahoo: 1 of 1
+14:59:30Z raw index ^FTSE: tz=None last=['2026-12-11 00:00:00', '2026-12-14 00:00:00', '2026-12-15 00:00:00'] close=[10790.9, 10757.7, 10645.11]
+15:00:14Z yahoo: 518 of 518
+15:00:14Z raw index A: tz=None last=['2026-12-11 00:00:00', '2026-12-14 00:00:00', '2026-12-15 00:00:00'] close=[176.13, 174.7, 174.09]
+15:00:14Z raw index AAPL: tz=None last=['2026-12-11 00:00:00', '2026-12-14 00:00:00', '2026-12-15 00:00:00'] close=[338.65, 332.67, 330.67]
+15:00:45Z yahoo: 350 of 350
+15:00:45Z raw index 3IN.L: tz=None last=['2026-12-11 00:00:00', '2026-12-14 00:00:00', '2026-12-15 00:00:00'] close=[389.5, 387.5, 383.5]
+15:00:45Z raw index AAF.L: tz=None last=['2026-12-11 00:00:00', '2026-12-14 00:00:00', '2026-12-15 00:00:00'] close=[283.8, 289.8, 286.6]
+15:00:46Z measured 867; missing 0; stale or not traded 0; too little history or unmeasurable 1 (VYLR)
+15:00:46Z last bars SPY: ['2026-12-10', '2026-12-11', '2026-12-14']
+15:00:46Z last bars ^FTSE: ['2026-12-10', '2026-12-11', '2026-12-14']
+15:00:47Z session 2026-12-14: 1 events, 30 leaders written
