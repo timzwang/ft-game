@@ -2,9 +2,9 @@
  "meta": {
   "feed_version": "1.2.1 (27 Oct 2026)",
   "mode": "close",
-  "generated_utc": "2026-12-17T01:25:20+00:00",
-  "session_us": "2026-12-15",
-  "session_uk": "2026-12-15",
+  "generated_utc": "2026-12-17T23:38:20+00:00",
+  "session_us": "2026-12-17",
+  "session_uk": "2026-12-17",
   "tickers": 76,
   "missing": [],
   "stale": [],
@@ -23,26 +23,10 @@
   "AAPL": {
    "yahoo": "AAPL",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 352.07,
-     "high": 352.31,
-     "low": 349.46,
-     "close": 350.95,
-     "volume": 30797300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 349.49,
-     "high": 349.49,
-     "low": 343.72,
-     "close": 346.85,
-     "volume": 33543900
-    },
     {
      "date": "2026-12-04",
      "open": 349.76,
@@ -106,15 +90,31 @@
      "low": 327.63,
      "close": 327.68,
      "volume": 39987700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 326.58,
+     "high": 328.5,
+     "low": 323.2,
+     "close": 326.57,
+     "volume": 55215800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 326.05,
+     "high": 329.9,
+     "low": 324.96,
+     "close": 328.73,
+     "volume": 61762618
     }
    ],
    "week52_high": 360.83,
    "week52_low": 243.42,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 567,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.064,
@@ -124,22 +124,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.055,
-      "high": 0.0,
-      "low": -0.0,
-      "volume": 6.3
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": -0.01,
-      "high": 0.003,
-      "low": 0.001,
-      "volume": 5.1
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -234,26 +218,10 @@
   "ABBV": {
    "yahoo": "ABBV",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 286.92,
-     "high": 291.07,
-     "low": 284.59,
-     "close": 286.2,
-     "volume": 4479600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 285.98,
-     "high": 287.5,
-     "low": 283.39,
-     "close": 285.6,
-     "volume": 3889500
-    },
     {
      "date": "2026-12-04",
      "open": 289.06,
@@ -317,15 +285,31 @@
      "low": 278.69,
      "close": 280.53,
      "volume": 6219300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 277.3,
+     "high": 287.42,
+     "low": 275.78,
+     "close": 284.5,
+     "volume": 8728900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 283.67,
+     "high": 285.57,
+     "low": 279.9,
+     "close": 284.88,
+     "volume": 4711385
     }
    ],
    "week52_high": 302.98,
    "week52_low": 190.75,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 283,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -335,22 +319,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.002,
-      "volume": 3.6
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -445,26 +413,10 @@
   "ABNB": {
    "yahoo": "ABNB",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 184.26,
-     "high": 185.76,
-     "low": 183.024,
-     "close": 184.32,
-     "volume": 7429400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 181.49,
-     "high": 183.05,
-     "low": 179.2,
-     "close": 182.18,
-     "volume": 3033200
-    },
     {
      "date": "2026-12-04",
      "open": 182.46,
@@ -528,15 +480,31 @@
      "low": 180.03,
      "close": 180.12,
      "volume": 5816300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 177.97,
+     "high": 183.98,
+     "low": 177.97,
+     "close": 182.21,
+     "volume": 4536200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 181.755,
+     "high": 183.86,
+     "low": 181.0,
+     "close": 182.45,
+     "volume": 3680174
     }
    ],
    "week52_high": 197.87,
    "week52_low": 115.53,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 559,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -546,22 +514,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -656,26 +608,10 @@
   "ABT": {
    "yahoo": "ABT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 105.12,
-     "high": 107.58,
-     "low": 105.05,
-     "close": 106.08,
-     "volume": 6122900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 102.52,
-     "high": 102.8,
-     "low": 100.4,
-     "close": 102.11,
-     "volume": 9723200
-    },
     {
      "date": "2026-12-04",
      "open": 104.0,
@@ -739,15 +675,31 @@
      "low": 102.46,
      "close": 103.45,
      "volume": 5909400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 102.55,
+     "high": 104.92,
+     "low": 102.25,
+     "close": 104.79,
+     "volume": 9153800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 103.38,
+     "high": 103.97,
+     "low": 102.59,
+     "close": 103.69,
+     "volume": 6141713
     }
    ],
-   "week52_high": 129.64,
+   "week52_high": 129.46,
    "week52_low": 81.97,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -757,14 +709,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -816,26 +760,10 @@
   "ADBE": {
    "yahoo": "ADBE",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 223.33,
-     "high": 225.29,
-     "low": 220.31,
-     "close": 222.81,
-     "volume": 2978800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 215.75,
-     "high": 219.03,
-     "low": 213.38,
-     "close": 217.81,
-     "volume": 4023700
-    },
     {
      "date": "2026-12-04",
      "open": 218.33,
@@ -899,15 +827,31 @@
      "low": 197.16,
      "close": 198.12,
      "volume": 7071800
+    },
+    {
+     "date": "2026-12-16",
+     "open": 196.2,
+     "high": 201.85,
+     "low": 194.89,
+     "close": 201.28,
+     "volume": 5299800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 201.45,
+     "high": 203.29,
+     "low": 198.6105,
+     "close": 202.45,
+     "volume": 4791621
     }
    ],
    "week52_high": 359.67,
    "week52_low": 190.12,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -917,14 +861,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -976,26 +912,10 @@
   "ADI": {
    "yahoo": "ADI",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 364.09,
-     "high": 365.99,
-     "low": 351.6,
-     "close": 351.77,
-     "volume": 6195100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 352.44,
-     "high": 366.26,
-     "low": 350.01,
-     "close": 365.89,
-     "volume": 3978000
-    },
     {
      "date": "2026-12-04",
      "open": 353.1,
@@ -1059,15 +979,31 @@
      "low": 322.88,
      "close": 323.19,
      "volume": 3299200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 338.41,
+     "high": 342.06,
+     "low": 330.65,
+     "close": 339.24,
+     "volume": 5479400
+    },
+    {
+     "date": "2026-12-17",
+     "open": 349.0,
+     "high": 363.38,
+     "low": 346.58,
+     "close": 362.86,
+     "volume": 5181121
     }
    ],
    "week52_high": 445.91,
    "week52_low": 270.14,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.002,
      "open": 1.123,
@@ -1077,22 +1013,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -1188,26 +1108,10 @@
   "AMD": {
    "yahoo": "AMD",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 453.95,
-     "high": 469.64,
-     "low": 452.08,
-     "close": 457.75,
-     "volume": 23123900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 465.13,
-     "high": 492.77,
-     "low": 464.72,
-     "close": 490.43,
-     "volume": 28221400
-    },
     {
      "date": "2026-12-04",
      "open": 465.19,
@@ -1271,40 +1175,40 @@
      "low": 403.69,
      "close": 415.79,
      "volume": 23890700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 444.71,
+     "high": 460.44,
+     "low": 429.73,
+     "close": 454.45,
+     "volume": 30240500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 473.09,
+     "high": 509.38,
+     "low": 471.96,
+     "close": 507.18,
+     "volume": 30957873
     }
    ],
    "week52_high": 658.52,
    "week52_low": 188.22,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.24,
      "high": 0.078,
      "low": 0.005,
-     "volume": 7.8
+     "volume": 6.3
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.04,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.9
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.004,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 7.8
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -1400,26 +1304,10 @@
   "AMZN": {
    "yahoo": "AMZN",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 264.95,
-     "high": 267.0,
-     "low": 260.89,
-     "close": 262.47,
-     "volume": 56888500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 258.13,
-     "high": 260.96,
-     "low": 255.18,
-     "close": 258.78,
-     "volume": 34739100
-    },
     {
      "date": "2026-12-04",
      "open": 255.93,
@@ -1483,15 +1371,31 @@
      "low": 250.82,
      "close": 250.87,
      "volume": 37430000
+    },
+    {
+     "date": "2026-12-16",
+     "open": 249.81,
+     "high": 251.8,
+     "low": 245.56,
+     "close": 250.29,
+     "volume": 49620500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 254.67,
+     "high": 260.3,
+     "low": 253.87,
+     "close": 259.43,
+     "volume": 47356451
     }
    ],
    "week52_high": 287.2,
    "week52_low": 196.0,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 568,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.099,
@@ -1501,22 +1405,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.045,
-      "high": 0.0,
-      "low": -0.0,
-      "volume": 2.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.093,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 2.7
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -1611,26 +1499,10 @@
   "ANET": {
    "yahoo": "ANET",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 194.47,
-     "high": 199.61,
-     "low": 193.87,
-     "close": 198.88,
-     "volume": 9401200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 201.48,
-     "high": 204.66,
-     "low": 192.51,
-     "close": 201.15,
-     "volume": 10217000
-    },
     {
      "date": "2026-12-04",
      "open": 194.05,
@@ -1694,15 +1566,31 @@
      "low": 187.54,
      "close": 190.48,
      "volume": 8808100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 198.24,
+     "high": 206.22,
+     "low": 194.45,
+     "close": 204.11,
+     "volume": 8204900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 211.0,
+     "high": 219.93,
+     "low": 208.695,
+     "close": 219.67,
+     "volume": 8705845
     }
    ],
-   "week52_high": 217.41,
+   "week52_high": 219.93,
    "week52_low": 115.42,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -1712,22 +1600,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.7
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -1822,26 +1694,10 @@
   "APP": {
    "yahoo": "APP",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 430.03,
-     "high": 433.45,
-     "low": 417.45,
-     "close": 422.37,
-     "volume": 2678200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 415.095,
-     "high": 417.53,
-     "low": 390.03,
-     "close": 400.83,
-     "volume": 4193900
-    },
     {
      "date": "2026-12-04",
      "open": 398.0,
@@ -1905,15 +1761,31 @@
      "low": 426.13,
      "close": 432.54,
      "volume": 5171300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 450.175,
+     "high": 463.0,
+     "low": 431.073,
+     "close": 448.21,
+     "volume": 6657200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 456.63,
+     "high": 458.0,
+     "low": 434.2584,
+     "close": 450.08,
+     "volume": 4180245
     }
    ],
    "week52_high": 738.01,
    "week52_low": 225.19,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.238,
@@ -1923,22 +1795,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.008,
-      "volume": 0.3
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.9
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -2033,26 +1889,10 @@
   "ARM": {
    "yahoo": "ARM",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 173.24,
-     "high": 179.52,
-     "low": 172.96,
-     "close": 173.82,
-     "volume": 4264100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 174.62,
-     "high": 185.87,
-     "low": 174.11,
-     "close": 179.63,
-     "volume": 8224300
-    },
     {
      "date": "2026-12-04",
      "open": 164.77,
@@ -2116,15 +1956,31 @@
      "low": 154.16,
      "close": 156.44,
      "volume": 4487200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 168.75,
+     "high": 173.31,
+     "low": 162.477,
+     "close": 170.79,
+     "volume": 7546300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 182.055,
+     "high": 192.77,
+     "low": 181.22,
+     "close": 192.6,
+     "volume": 12668428
     }
    ],
    "week52_high": 452.7,
    "week52_low": 100.02,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.465,
@@ -2134,22 +1990,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.151,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 2.6
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.068,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.4
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -2244,26 +2084,10 @@
   "AVGO": {
    "yahoo": "AVGO",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 340.04,
-     "high": 343.88,
-     "low": 334.93,
-     "close": 340.36,
-     "volume": 17673800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 343.57,
-     "high": 345.67,
-     "low": 337.81,
-     "close": 344.08,
-     "volume": 16564700
-    },
     {
      "date": "2026-12-04",
      "open": 328.03,
@@ -2327,15 +2151,31 @@
      "low": 349.71,
      "close": 349.95,
      "volume": 32860700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 362.94,
+     "high": 368.52,
+     "low": 352.07,
+     "close": 360.68,
+     "volume": 37803000
+    },
+    {
+     "date": "2026-12-17",
+     "open": 369.91,
+     "high": 389.64,
+     "low": 368.0,
+     "close": 389.05,
+     "volume": 41039347
     }
    ],
    "week52_high": 495.0,
    "week52_low": 278.0,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -2345,14 +2185,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -2404,26 +2236,10 @@
   "BAC": {
    "yahoo": "BAC",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 49.09,
-     "high": 49.35,
-     "low": 48.5,
-     "close": 48.5,
-     "volume": 34737500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 47.19,
-     "high": 47.83,
-     "low": 47.01,
-     "close": 47.49,
-     "volume": 39763600
-    },
     {
      "date": "2026-12-04",
      "open": 47.31,
@@ -2487,15 +2303,31 @@
      "low": 43.63,
      "close": 44.21,
      "volume": 60719300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 44.17,
+     "high": 44.94,
+     "low": 43.55,
+     "close": 44.78,
+     "volume": 61085400
+    },
+    {
+     "date": "2026-12-17",
+     "open": 45.3,
+     "high": 46.19,
+     "low": 45.07,
+     "close": 46.11,
+     "volume": 53179914
     }
    ],
    "week52_high": 65.23,
-   "week52_low": 43.63,
-   "sessions_available": 549,
+   "week52_low": 43.55,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -2505,14 +2337,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -2564,26 +2388,10 @@
   "C": {
    "yahoo": "C",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 119.56,
-     "high": 120.84,
-     "low": 118.92,
-     "close": 119.17,
-     "volume": 10014500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 116.26,
-     "high": 118.79,
-     "low": 115.79,
-     "close": 117.62,
-     "volume": 8283400
-    },
     {
      "date": "2026-12-04",
      "open": 117.01,
@@ -2647,15 +2455,31 @@
      "low": 103.92,
      "close": 104.29,
      "volume": 12776800
+    },
+    {
+     "date": "2026-12-16",
+     "open": 104.51,
+     "high": 105.99,
+     "low": 103.58,
+     "close": 105.46,
+     "volume": 16330000
+    },
+    {
+     "date": "2026-12-17",
+     "open": 107.03,
+     "high": 108.7,
+     "low": 106.21,
+     "close": 108.27,
+     "volume": 12126344
     }
    ],
    "week52_high": 147.96,
    "week52_low": 102.01,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -2665,14 +2489,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -2724,26 +2540,10 @@
   "CDW": {
    "yahoo": "CDW",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 173.21,
-     "high": 174.8,
-     "low": 171.75,
-     "close": 173.3,
-     "volume": 1028300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 173.28,
-     "high": 185.73,
-     "low": 170.3,
-     "close": 181.21,
-     "volume": 1483800
-    },
     {
      "date": "2026-12-04",
      "open": 181.11,
@@ -2807,15 +2607,31 @@
      "low": 165.0,
      "close": 170.33,
      "volume": 1580900
+    },
+    {
+     "date": "2026-12-16",
+     "open": 170.45,
+     "high": 176.27,
+     "low": 168.34,
+     "close": 173.81,
+     "volume": 1918800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 175.68,
+     "high": 180.77,
+     "low": 175.14,
+     "close": 180.3,
+     "volume": 1586496
     }
    ],
    "week52_high": 188.86,
    "week52_low": 97.12,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 567,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.003,
@@ -2825,22 +2641,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.5
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.2
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -2935,26 +2735,10 @@
   "CEG": {
    "yahoo": "CEG",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 251.53,
-     "high": 262.52,
-     "low": 251.48,
-     "close": 261.14,
-     "volume": 2953900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 257.25,
-     "high": 269.375,
-     "low": 257.25,
-     "close": 263.5,
-     "volume": 2279800
-    },
     {
      "date": "2026-12-04",
      "open": 256.205,
@@ -3018,15 +2802,31 @@
      "low": 236.67,
      "close": 242.28,
      "volume": 4752600
+    },
+    {
+     "date": "2026-12-16",
+     "open": 245.025,
+     "high": 253.44,
+     "low": 244.184,
+     "close": 252.0,
+     "volume": 4766800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 258.03,
+     "high": 268.09,
+     "low": 255.09,
+     "close": 268.03,
+     "volume": 5062263
     }
    ],
    "week52_high": 378.5,
    "week52_low": 225.43,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -3036,14 +2836,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -3095,26 +2887,10 @@
   "COIN": {
    "yahoo": "COIN",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 107.55,
-     "high": 110.99,
-     "low": 106.82,
-     "close": 108.1,
-     "volume": 6275300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 97.95,
-     "high": 101.69,
-     "low": 95.43,
-     "close": 97.38,
-     "volume": 25124200
-    },
     {
      "date": "2026-12-04",
      "open": 95.4,
@@ -3178,15 +2954,31 @@
      "low": 88.85,
      "close": 90.3,
      "volume": 10295000
+    },
+    {
+     "date": "2026-12-16",
+     "open": 87.97,
+     "high": 89.32,
+     "low": 84.7,
+     "close": 86.57,
+     "volume": 10540500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 89.77,
+     "high": 93.18,
+     "low": 88.88,
+     "close": 92.87,
+     "volume": 9203188
     }
    ],
-   "week52_high": 268.58,
-   "week52_low": 88.85,
-   "sessions_available": 549,
+   "week52_high": 263.07,
+   "week52_low": 84.7,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.005,
      "open": 0.442,
@@ -3196,22 +2988,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.151,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 3.9
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.068,
-      "high": 0.007,
-      "low": 0.0,
-      "volume": 3.4
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -3306,26 +3082,10 @@
   "COST": {
    "yahoo": "COST",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 1083.27,
-     "high": 1094.04,
-     "low": 1078.1899,
-     "close": 1090.29,
-     "volume": 2325000
-    },
-    {
-     "date": "2026-12-03",
-     "open": 1085.55,
-     "high": 1107.16,
-     "low": 1083.96,
-     "close": 1095.26,
-     "volume": 2010600
-    },
     {
      "date": "2026-12-04",
      "open": 1109.96,
@@ -3389,15 +3149,31 @@
      "low": 1011.64,
      "close": 1011.81,
      "volume": 1982700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 1002.34,
+     "high": 1019.78,
+     "low": 997.06,
+     "close": 1013.51,
+     "volume": 2421900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 1008.34,
+     "high": 1020.695,
+     "low": 1008.34,
+     "close": 1019.7,
+     "volume": 1924241
     }
    ],
    "week52_high": 1123.67,
-   "week52_low": 844.06,
-   "sessions_available": 549,
+   "week52_low": 846.8,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -3407,14 +3183,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -3466,26 +3234,10 @@
   "CRM": {
    "yahoo": "CRM",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 193.97,
-     "high": 196.57,
-     "low": 191.0,
-     "close": 192.37,
-     "volume": 15495300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 172.44,
-     "high": 183.14,
-     "low": 167.88,
-     "close": 182.88,
-     "volume": 25216600
-    },
     {
      "date": "2026-12-04",
      "open": 183.36,
@@ -3549,40 +3301,40 @@
      "low": 159.56,
      "close": 161.1,
      "volume": 10069200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 158.85,
+     "high": 159.94,
+     "low": 153.53,
+     "close": 156.77,
+     "volume": 15089800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 157.16,
+     "high": 159.57,
+     "low": 155.825,
+     "close": 159.24,
+     "volume": 10648426
     }
    ],
    "week52_high": 269.11,
    "week52_low": 146.32,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
      "high": 0.166,
-     "low": 0.061,
+     "low": 0.019,
      "volume": 11.2
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.002,
-      "low": 0.0,
-      "volume": 9.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.061,
-      "volume": 0.4
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -3677,26 +3429,10 @@
   "CRWV": {
    "yahoo": "CRWV",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 49.085,
-     "high": 53.9,
-     "low": 49.01,
-     "close": 52.11,
-     "volume": 44952400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 52.675,
-     "high": 56.93,
-     "low": 51.53,
-     "close": 54.62,
-     "volume": 47075600
-    },
     {
      "date": "2026-12-04",
      "open": 50.52,
@@ -3760,15 +3496,31 @@
      "low": 39.97,
      "close": 41.24,
      "volume": 53676800
+    },
+    {
+     "date": "2026-12-16",
+     "open": 43.75,
+     "high": 47.47,
+     "low": 42.958,
+     "close": 47.16,
+     "volume": 69447300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 49.965,
+     "high": 52.515,
+     "low": 49.945,
+     "close": 51.61,
+     "volume": 65572295
     }
    ],
    "week52_high": 138.25,
    "week52_low": 37.4,
-   "sessions_available": 432,
+   "sessions_available": 434,
    "stored_rows": 420,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.283,
@@ -3778,22 +3530,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": -0.009,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 6.9
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -3888,26 +3624,10 @@
   "CSCO": {
    "yahoo": "CSCO",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 101.2,
-     "high": 101.95,
-     "low": 100.63,
-     "close": 101.44,
-     "volume": 17599600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 106.41,
-     "high": 111.72,
-     "low": 104.93,
-     "close": 109.06,
-     "volume": 34236700
-    },
     {
      "date": "2026-12-04",
      "open": 108.34,
@@ -3971,15 +3691,31 @@
      "low": 115.98,
      "close": 118.44,
      "volume": 30220700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 120.72,
+     "high": 121.9,
+     "low": 117.53,
+     "close": 120.15,
+     "volume": 29498100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 121.4,
+     "high": 126.14,
+     "low": 120.245,
+     "close": 125.22,
+     "volume": 41537744
     }
    ],
    "week52_high": 130.37,
    "week52_low": 72.8,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.174,
@@ -3989,22 +3725,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -4099,26 +3819,10 @@
   "CVX": {
    "yahoo": "CVX",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 216.12,
-     "high": 217.83,
-     "low": 214.8,
-     "close": 215.67,
-     "volume": 7583800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 211.53,
-     "high": 215.05,
-     "low": 211.49,
-     "close": 212.33,
-     "volume": 5158100
-    },
     {
      "date": "2026-12-04",
      "open": 213.31,
@@ -4182,40 +3886,40 @@
      "low": 191.32,
      "close": 191.42,
      "volume": 9431500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 191.3,
+     "high": 193.04,
+     "low": 190.45,
+     "close": 192.81,
+     "volume": 10680500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 195.41,
+     "high": 197.4,
+     "low": 194.6,
+     "close": 196.74,
+     "volume": 7379759
     }
    ],
    "week52_high": 236.48,
-   "week52_low": 146.49,
-   "sessions_available": 549,
+   "week52_low": 147.08,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.002,
      "high": 0.009,
      "low": 0.019,
-     "volume": 24.2
+     "volume": 8.8
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.005,
-      "low": 0.0,
-      "volume": 24.2
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.002,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 17.7
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -4310,26 +4014,10 @@
   "DDOG": {
    "yahoo": "DDOG",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 182.8,
-     "high": 188.87,
-     "low": 177.09,
-     "close": 188.0,
-     "volume": 7307400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 192.72,
-     "high": 198.8,
-     "low": 186.117,
-     "close": 190.53,
-     "volume": 7664500
-    },
     {
      "date": "2026-12-04",
      "open": 187.22,
@@ -4393,40 +4081,40 @@
      "low": 172.57,
      "close": 187.03,
      "volume": 6979500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 190.63,
+     "high": 192.83,
+     "low": 180.19,
+     "close": 186.3,
+     "volume": 4116700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 192.57,
+     "high": 202.47,
+     "low": 188.525,
+     "close": 201.23,
+     "volume": 5444662
     }
    ],
    "week52_high": 300.68,
    "week52_low": 98.01,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
-     "open": 0.506,
-     "high": 0.021,
+     "open": 0.086,
+     "high": 0.0,
      "low": 0.065,
      "volume": 5.7
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.506,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.021,
-      "low": 0.0,
-      "volume": 0.7
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -4521,26 +4209,10 @@
   "DHR": {
    "yahoo": "DHR",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 226.19,
-     "high": 231.51,
-     "low": 223.15,
-     "close": 228.68,
-     "volume": 2615600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 227.31,
-     "high": 228.86,
-     "low": 225.86,
-     "close": 228.38,
-     "volume": 1671200
-    },
     {
      "date": "2026-12-04",
      "open": 228.6,
@@ -4604,15 +4276,31 @@
      "low": 220.2,
      "close": 221.93,
      "volume": 4465900
+    },
+    {
+     "date": "2026-12-16",
+     "open": 221.99,
+     "high": 231.6,
+     "low": 221.44,
+     "close": 231.24,
+     "volume": 4612100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 233.92,
+     "high": 235.08,
+     "low": 230.53,
+     "close": 234.16,
+     "volume": 2873754
     }
    ],
    "week52_high": 242.8,
    "week52_low": 160.93,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -4622,14 +4310,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -4681,26 +4361,10 @@
   "ETHA": {
    "yahoo": "ETHA",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 37.6,
-     "high": 38.05,
-     "low": 37.415,
-     "close": 37.79,
-     "volume": 4217300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 35.365,
-     "high": 36.692,
-     "low": 35.035,
-     "close": 36.45,
-     "volume": 22190900
-    },
     {
      "date": "2026-12-04",
      "open": 35.83,
@@ -4764,40 +4428,40 @@
      "low": 30.98,
      "close": 31.7,
      "volume": 7619300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 30.28,
+     "high": 30.675,
+     "low": 29.47,
+     "close": 30.58,
+     "volume": 8698300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 32.54,
+     "high": 34.08,
+     "low": 32.5,
+     "close": 33.69,
+     "volume": 13986128
     }
    ],
    "week52_high": 77.25,
-   "week52_low": 30.98,
-   "sessions_available": 549,
+   "week52_low": 29.47,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.099,
-     "high": 0.063,
+     "high": 0.046,
      "low": 0.037,
-     "volume": 7.6
+     "volume": 6.0
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.065,
-      "high": 0.063,
-      "low": 0.0,
-      "volume": 7.6
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -4892,26 +4556,10 @@
   "GLW": {
    "yahoo": "GLW",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 115.11,
-     "high": 118.13,
-     "low": 114.55,
-     "close": 115.73,
-     "volume": 5498400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 117.4,
-     "high": 122.2,
-     "low": 116.63,
-     "close": 119.63,
-     "volume": 7041100
-    },
     {
      "date": "2026-12-04",
      "open": 113.28,
@@ -4975,15 +4623,31 @@
      "low": 98.56,
      "close": 99.16,
      "volume": 7466800
+    },
+    {
+     "date": "2026-12-16",
+     "open": 102.98,
+     "high": 106.39,
+     "low": 101.23,
+     "close": 105.59,
+     "volume": 9804300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 109.99,
+     "high": 112.1,
+     "low": 109.51,
+     "close": 111.99,
+     "volume": 8599371
     }
    ],
    "week52_high": 271.78,
    "week52_low": 83.95,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -4993,14 +4657,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -5052,26 +4708,10 @@
   "GS": {
    "yahoo": "GS",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 840.0,
-     "high": 859.2,
-     "low": 837.94,
-     "close": 846.95,
-     "volume": 2280000
-    },
-    {
-     "date": "2026-12-03",
-     "open": 831.52,
-     "high": 848.48,
-     "low": 830.8,
-     "close": 842.57,
-     "volume": 1785500
-    },
     {
      "date": "2026-12-04",
      "open": 838.0,
@@ -5135,40 +4775,40 @@
      "low": 770.09,
      "close": 773.76,
      "volume": 2030900
+    },
+    {
+     "date": "2026-12-16",
+     "open": 780.0,
+     "high": 796.75,
+     "low": 772.31,
+     "close": 792.94,
+     "volume": 2527600
+    },
+    {
+     "date": "2026-12-17",
+     "open": 808.99,
+     "high": 819.195,
+     "low": 804.0624,
+     "close": 814.51,
+     "volume": 1916181
     }
    ],
    "week52_high": 1153.99,
    "week52_low": 770.09,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
      "high": 0.054,
-     "low": 0.03,
+     "low": 0.01,
      "volume": 15.6
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.7
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": -0.001,
-      "low": -0.03,
-      "volume": 1.1
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -5263,26 +4903,10 @@
   "HAS": {
    "yahoo": "HAS",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 110.71,
-     "high": 114.95,
-     "low": 110.71,
-     "close": 113.0,
-     "volume": 2536300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 111.13,
-     "high": 113.1,
-     "low": 110.74,
-     "close": 111.86,
-     "volume": 1614700
-    },
     {
      "date": "2026-12-04",
      "open": 112.68,
@@ -5346,40 +4970,40 @@
      "low": 115.88,
      "close": 116.12,
      "volume": 2809300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 115.27,
+     "high": 118.56,
+     "low": 114.18,
+     "close": 117.9,
+     "volume": 2879500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 117.54,
+     "high": 119.28,
+     "low": 114.46,
+     "close": 115.15,
+     "volume": 2097011
     }
    ],
    "week52_high": 124.62,
    "week52_low": 75.19,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
-     "open": 0.412,
+     "open": 0.254,
      "high": 0.004,
      "low": 0.052,
      "volume": 18.3
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.004,
-      "volume": 5.5
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.412,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.2
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -5474,26 +5098,10 @@
   "HOOD": {
    "yahoo": "HOOD",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 72.71,
-     "high": 75.747,
-     "low": 72.362,
-     "close": 75.42,
-     "volume": 17122500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 70.525,
-     "high": 74.276,
-     "low": 69.6,
-     "close": 73.2,
-     "volume": 31652500
-    },
     {
      "date": "2026-12-04",
      "open": 71.845,
@@ -5557,40 +5165,40 @@
      "low": 63.9,
      "close": 63.93,
      "volume": 18165900
+    },
+    {
+     "date": "2026-12-16",
+     "open": 64.28,
+     "high": 64.98,
+     "low": 62.9,
+     "close": 64.6,
+     "volume": 20133900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 67.476,
+     "high": 72.55,
+     "low": 67.02,
+     "close": 72.43,
+     "volume": 25140861
     }
    ],
    "week52_high": 126.74,
    "week52_low": 61.26,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
-     "open": 0.169,
+     "open": 0.13,
      "high": 0.257,
-     "low": 0.195,
-     "volume": 6.3
+     "low": 0.016,
+     "volume": 4.4
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.012,
-      "high": 0.0,
-      "low": -0.0,
-      "volume": 6.3
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": -0.169,
-      "high": 0.0,
-      "low": -0.195,
-      "volume": 3.3
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -5685,26 +5293,10 @@
   "HPE": {
    "yahoo": "HPE",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 46.03,
-     "high": 47.17,
-     "low": 45.46,
-     "close": 46.13,
-     "volume": 19062400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 46.61,
-     "high": 48.73,
-     "low": 46.27,
-     "close": 48.01,
-     "volume": 19036000
-    },
     {
      "date": "2026-12-04",
      "open": 45.77,
@@ -5768,15 +5360,31 @@
      "low": 41.74,
      "close": 42.64,
      "volume": 17367100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 44.08,
+     "high": 44.65,
+     "low": 42.8,
+     "close": 44.36,
+     "volume": 22543800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 46.12,
+     "high": 47.75,
+     "low": 45.7008,
+     "close": 47.15,
+     "volume": 16638661
     }
    ],
    "week52_high": 73.56,
    "week52_low": 19.84,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -5786,14 +5394,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -5845,26 +5445,10 @@
   "IBIT": {
    "yahoo": "IBIT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 33.61,
-     "high": 34.025,
-     "low": 33.465,
-     "close": 33.72,
-     "volume": 28300500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 29.835,
-     "high": 31.116,
-     "low": 28.88,
-     "close": 29.67,
-     "volume": 285568400
-    },
     {
      "date": "2026-12-04",
      "open": 29.265,
@@ -5928,15 +5512,31 @@
      "low": 25.224,
      "close": 25.67,
      "volume": 62678200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 24.545,
+     "high": 24.89,
+     "low": 24.02,
+     "close": 24.76,
+     "volume": 68783200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 25.57,
+     "high": 26.27,
+     "low": 25.48,
+     "close": 26.05,
+     "volume": 64044507
     }
    ],
    "week52_high": 55.6,
-   "week52_low": 25.224,
-   "sessions_available": 549,
+   "week52_low": 24.02,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.03,
@@ -5946,22 +5546,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.012,
-      "volume": 2.5
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -6056,26 +5640,10 @@
   "INTU": {
    "yahoo": "INTU",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 274.36,
-     "high": 280.3,
-     "low": 269.79,
-     "close": 276.53,
-     "volume": 3501400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 268.8,
-     "high": 273.39,
-     "low": 263.13,
-     "close": 272.51,
-     "volume": 3557900
-    },
     {
      "date": "2026-12-04",
      "open": 275.01,
@@ -6139,15 +5707,31 @@
      "low": 267.78,
      "close": 273.0,
      "volume": 4766100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 269.47,
+     "high": 273.23,
+     "low": 264.46,
+     "close": 269.89,
+     "volume": 5133200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 270.855,
+     "high": 276.99,
+     "low": 269.76,
+     "close": 274.02,
+     "volume": 3619402
     }
    ],
    "week52_high": 679.26,
    "week52_low": 252.84,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 559,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.419,
@@ -6157,22 +5741,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -6267,26 +5835,10 @@
   "KO": {
    "yahoo": "KO",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 94.5,
-     "high": 95.63,
-     "low": 94.37,
-     "close": 94.58,
-     "volume": 28811100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 93.83,
-     "high": 95.03,
-     "low": 93.61,
-     "close": 94.85,
-     "volume": 14525700
-    },
     {
      "date": "2026-12-04",
      "open": 95.4,
@@ -6350,15 +5902,31 @@
      "low": 92.89,
      "close": 93.33,
      "volume": 15763700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 92.3,
+     "high": 93.53,
+     "low": 91.69,
+     "close": 93.14,
+     "volume": 19682200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 91.96,
+     "high": 93.11,
+     "low": 91.8,
+     "close": 92.79,
+     "volume": 16086114
     }
    ],
    "week52_high": 100.56,
    "week52_low": 67.27,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.005,
@@ -6368,22 +5936,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 8.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.01,
-      "low": 0.0,
-      "volume": 0.8
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -6478,26 +6030,10 @@
   "LIN": {
    "yahoo": "LIN",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 523.16,
-     "high": 524.58,
-     "low": 518.59,
-     "close": 523.16,
-     "volume": 1922100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 517.6,
-     "high": 530.04,
-     "low": 517.6,
-     "close": 528.14,
-     "volume": 1915100
-    },
     {
      "date": "2026-12-04",
      "open": 529.93,
@@ -6561,15 +6097,31 @@
      "low": 487.72,
      "close": 487.88,
      "volume": 1775900
+    },
+    {
+     "date": "2026-12-16",
+     "open": 485.18,
+     "high": 492.99,
+     "low": 481.61,
+     "close": 487.91,
+     "volume": 2493700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 489.03,
+     "high": 493.4,
+     "low": 488.66,
+     "close": 492.24,
+     "volume": 2127680
     }
    ],
    "week52_high": 548.2,
-   "week52_low": 410.0,
-   "sessions_available": 549,
+   "week52_low": 417.19,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -6579,14 +6131,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -6638,26 +6182,10 @@
   "LLY": {
    "yahoo": "LLY",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 1390.8,
-     "high": 1423.5,
-     "low": 1390.55,
-     "close": 1410.55,
-     "volume": 3399900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 1413.0,
-     "high": 1415.85,
-     "low": 1374.1801,
-     "close": 1390.95,
-     "volume": 2649500
-    },
     {
      "date": "2026-12-04",
      "open": 1416.0699,
@@ -6721,40 +6249,40 @@
      "low": 1341.49,
      "close": 1347.48,
      "volume": 2499100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 1332.13,
+     "high": 1341.0601,
+     "low": 1320.0,
+     "close": 1331.11,
+     "volume": 3192800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 1320.0,
+     "high": 1331.47,
+     "low": 1315.25,
+     "close": 1325.0,
+     "volume": 2816201
     }
    ],
    "week52_high": 1475.25,
    "week52_low": 850.51,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 283,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
-     "high": 0.008,
-     "low": 0.028,
+     "high": 0.0,
+     "low": 0.012,
      "volume": 14.3
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 7.1
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.008,
-      "low": -0.028,
-      "volume": 1.5
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -6849,26 +6377,10 @@
   "LMT": {
    "yahoo": "LMT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 602.92,
-     "high": 610.68,
-     "low": 597.29,
-     "close": 606.65,
-     "volume": 971800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 608.36,
-     "high": 625.29,
-     "low": 607.0,
-     "close": 618.28,
-     "volume": 1425600
-    },
     {
      "date": "2026-12-04",
      "open": 625.72,
@@ -6932,15 +6444,31 @@
      "low": 587.21,
      "close": 588.22,
      "volume": 1365700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 577.35,
+     "high": 581.09,
+     "low": 570.26,
+     "close": 578.3,
+     "volume": 1918000
+    },
+    {
+     "date": "2026-12-17",
+     "open": 574.8,
+     "high": 585.73,
+     "low": 573.01,
+     "close": 582.65,
+     "volume": 833455
     }
    ],
    "week52_high": 692.0,
    "week52_low": 462.25,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -6950,22 +6478,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.2
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 3.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -7060,26 +6572,10 @@
   "MCK": {
    "yahoo": "MCK",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 1048.11,
-     "high": 1061.8199,
-     "low": 1040.99,
-     "close": 1055.26,
-     "volume": 850100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 1043.09,
-     "high": 1062.58,
-     "low": 1041.01,
-     "close": 1054.86,
-     "volume": 769200
-    },
     {
      "date": "2026-12-04",
      "open": 1070.78,
@@ -7143,15 +6639,31 @@
      "low": 1043.3101,
      "close": 1043.3101,
      "volume": 698400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 1030.42,
+     "high": 1053.4399,
+     "low": 1025.0,
+     "close": 1036.58,
+     "volume": 685700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 1023.07,
+     "high": 1032.66,
+     "low": 1013.14,
+     "close": 1030.89,
+     "volume": 745814
     }
    ],
    "week52_high": 1121.5,
    "week52_low": 723.68,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -7161,14 +6673,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -7220,26 +6724,10 @@
   "META": {
    "yahoo": "META",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 651.24,
-     "high": 655.75,
-     "low": 637.71,
-     "close": 646.3,
-     "volume": 12072300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 636.37,
-     "high": 636.97,
-     "low": 625.0,
-     "close": 627.51,
-     "volume": 10509200
-    },
     {
      "date": "2026-12-04",
      "open": 631.17,
@@ -7303,15 +6791,31 @@
      "low": 657.71,
      "close": 657.72,
      "volume": 11932600
+    },
+    {
+     "date": "2026-12-16",
+     "open": 668.9,
+     "high": 681.31,
+     "low": 661.55,
+     "close": 677.91,
+     "volume": 13283000
+    },
+    {
+     "date": "2026-12-17",
+     "open": 692.03,
+     "high": 712.45,
+     "low": 687.5,
+     "close": 703.8,
+     "volume": 16946790
     }
    ],
    "week52_high": 779.82,
    "week52_low": 520.26,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.167,
@@ -7321,22 +6825,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.115,
-      "high": 0.001,
-      "low": 0.0,
-      "volume": 2.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.001,
-      "high": 0.0,
-      "low": -0.008,
-      "volume": 3.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -7431,26 +6919,10 @@
   "MPWR": {
    "yahoo": "MPWR",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 1395.9,
-     "high": 1417.4301,
-     "low": 1358.55,
-     "close": 1371.6,
-     "volume": 533500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 1379.5,
-     "high": 1464.0,
-     "low": 1375.2,
-     "close": 1458.09,
-     "volume": 745200
-    },
     {
      "date": "2026-12-04",
      "open": 1380.0,
@@ -7514,40 +6986,40 @@
      "low": 1279.88,
      "close": 1280.33,
      "volume": 577400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 1347.5601,
+     "high": 1402.1801,
+     "low": 1323.63,
+     "close": 1382.66,
+     "volume": 1070200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 1445.0,
+     "high": 1544.3,
+     "low": 1440.8,
+     "close": 1539.97,
+     "volume": 1235131
     }
    ],
    "week52_high": 1714.09,
    "week52_low": 906.33,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 568,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.61,
      "high": 0.012,
-     "low": 0.002,
-     "volume": 6.8
+     "low": 0.001,
+     "volume": 4.6
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.41,
-      "high": 0.004,
-      "low": -0.002,
-      "volume": 6.8
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -7642,26 +7114,10 @@
   "MRSH": {
    "yahoo": "MRSH",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 212.83,
-     "high": 214.91,
-     "low": 212.13,
-     "close": 214.41,
-     "volume": 2102100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 211.06,
-     "high": 213.54,
-     "low": 210.22,
-     "close": 213.47,
-     "volume": 1774900
-    },
     {
      "date": "2026-12-04",
      "open": 217.73,
@@ -7725,15 +7181,31 @@
      "low": 204.5,
      "close": 205.82,
      "volume": 2354100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 203.72,
+     "high": 208.43,
+     "low": 203.64,
+     "close": 206.74,
+     "volume": 2932900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 205.31,
+     "high": 206.5399,
+     "low": 203.155,
+     "close": 205.65,
+     "volume": 2158332
     }
    ],
    "week52_high": 219.9,
    "week52_low": 156.6,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -7743,14 +7215,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -7802,26 +7266,10 @@
   "MSFT": {
    "yahoo": "MSFT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 475.95,
-     "high": 478.22,
-     "low": 468.07,
-     "close": 476.54,
-     "volume": 22974200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 470.31,
-     "high": 470.31,
-     "low": 465.51,
-     "close": 467.11,
-     "volume": 20402300
-    },
     {
      "date": "2026-12-04",
      "open": 457.95,
@@ -7885,40 +7333,40 @@
      "low": 421.42,
      "close": 422.28,
      "volume": 31118000
+    },
+    {
+     "date": "2026-12-16",
+     "open": 423.4,
+     "high": 426.3,
+     "low": 418.67,
+     "close": 422.29,
+     "volume": 31134600
+    },
+    {
+     "date": "2026-12-17",
+     "open": 431.3,
+     "high": 441.9599,
+     "low": 431.2,
+     "close": 439.2,
+     "volume": 35083352
     }
    ],
    "week52_high": 559.15,
    "week52_low": 349.2,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
-     "close": 0.001,
+     "close": 0.0,
      "open": 0.109,
      "high": 0.009,
-     "low": 0.01,
+     "low": 0.004,
      "volume": 8.8
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.079,
-      "high": 0.007,
-      "low": 0.001,
-      "volume": 4.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.001,
-      "open": 0.004,
-      "high": 0.0,
-      "low": -0.01,
-      "volume": 2.5
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -8014,26 +7462,10 @@
   "MSTR": {
    "yahoo": "MSTR",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 83.63,
-     "high": 86.36,
-     "low": 82.76,
-     "close": 83.97,
-     "volume": 13429500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 73.22,
-     "high": 75.4,
-     "low": 69.31,
-     "close": 70.96,
-     "volume": 95829500
-    },
     {
      "date": "2026-12-04",
      "open": 70.32,
@@ -8097,40 +7529,40 @@
      "low": 56.59,
      "close": 56.76,
      "volume": 29673700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 55.19,
+     "high": 55.6,
+     "low": 51.65,
+     "close": 53.63,
+     "volume": 44862200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 56.67,
+     "high": 59.4238,
+     "low": 56.42,
+     "close": 58.8,
+     "volume": 37673412
     }
    ],
    "week52_high": 197.0,
-   "week52_low": 56.59,
-   "sessions_available": 549,
+   "week52_low": 51.65,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.162,
      "high": 0.024,
      "low": 0.005,
-     "volume": 6.0
+     "volume": 3.1
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.002,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.046,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 6.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -8225,26 +7657,10 @@
   "MU": {
    "yahoo": "MU",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 713.55,
-     "high": 759.72,
-     "low": 712.93,
-     "close": 719.51,
-     "volume": 32932700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 738.47,
-     "high": 774.8,
-     "low": 736.01,
-     "close": 761.1,
-     "volume": 34951600
-    },
     {
      "date": "2026-12-04",
      "open": 719.5,
@@ -8308,15 +7724,31 @@
      "low": 742.0,
      "close": 743.26,
      "volume": 42411300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 788.44,
+     "high": 811.11,
+     "low": 777.7,
+     "close": 801.79,
+     "volume": 43392100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 816.3,
+     "high": 863.67,
+     "low": 811.67,
+     "close": 859.81,
+     "volume": 48325541
     }
    ],
    "week52_high": 1255.0,
    "week52_low": 221.69,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.122,
@@ -8326,22 +7758,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.011,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 3.5
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": -0.017,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 4.4
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -8436,26 +7852,10 @@
   "NEM": {
    "yahoo": "NEM",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 108.3,
-     "high": 109.19,
-     "low": 106.97,
-     "close": 108.26,
-     "volume": 7888900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 112.38,
-     "high": 113.95,
-     "low": 110.82,
-     "close": 110.84,
-     "volume": 7366700
-    },
     {
      "date": "2026-12-04",
      "open": 112.64,
@@ -8519,15 +7919,31 @@
      "low": 103.04,
      "close": 103.05,
      "volume": 5615300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 100.8,
+     "high": 103.47,
+     "low": 100.42,
+     "close": 102.86,
+     "volume": 9587600
+    },
+    {
+     "date": "2026-12-17",
+     "open": 103.4,
+     "high": 104.9193,
+     "low": 102.71,
+     "close": 104.71,
+     "volume": 5753312
     }
    ],
    "week52_high": 135.29,
    "week52_low": 88.75,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -8537,14 +7953,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -8596,26 +8004,10 @@
   "NET": {
    "yahoo": "NET",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 330.8,
-     "high": 332.48,
-     "low": 320.7,
-     "close": 329.98,
-     "volume": 2671400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 368.0,
-     "high": 389.0,
-     "low": 363.09,
-     "close": 373.65,
-     "volume": 9933300
-    },
     {
      "date": "2026-12-04",
      "open": 368.75,
@@ -8679,15 +8071,31 @@
      "low": 313.37,
      "close": 343.54,
      "volume": 12197700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 355.74,
+     "high": 357.5,
+     "low": 339.454,
+     "close": 348.51,
+     "volume": 4994000
+    },
+    {
+     "date": "2026-12-17",
+     "open": 358.27,
+     "high": 366.88,
+     "low": 353.86,
+     "close": 366.05,
+     "volume": 4566330
     }
    ],
    "week52_high": 389.0,
    "week52_low": 158.83,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 576,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -8697,22 +8105,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.022,
-      "volume": 0.1
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.055,
-      "volume": 0.1
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -8807,26 +8199,10 @@
   "NFLX": {
    "yahoo": "NFLX",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 61.0,
-     "high": 61.29,
-     "low": 59.65,
-     "close": 60.2,
-     "volume": 33318600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 59.3,
-     "high": 59.9,
-     "low": 58.72,
-     "close": 59.78,
-     "volume": 32980100
-    },
     {
      "date": "2026-12-04",
      "open": 59.98,
@@ -8890,15 +8266,31 @@
      "low": 57.95,
      "close": 58.57,
      "volume": 41227500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 58.55,
+     "high": 59.85,
+     "low": 58.52,
+     "close": 59.6,
+     "volume": 52333700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 59.95,
+     "high": 60.69,
+     "low": 59.23,
+     "close": 60.48,
+     "volume": 42052092
     }
    ],
    "week52_high": 108.95,
    "week52_low": 56.56,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.216,
@@ -8908,22 +8300,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.016,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.8
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 3.1
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -9018,26 +8394,10 @@
   "NOW": {
    "yahoo": "NOW",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 90.58,
-     "high": 91.34,
-     "low": 88.53,
-     "close": 90.04,
-     "volume": 16123500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 87.0,
-     "high": 88.29,
-     "low": 83.95,
-     "close": 87.75,
-     "volume": 28495300
-    },
     {
      "date": "2026-12-04",
      "open": 88.05,
@@ -9101,40 +8461,40 @@
      "low": 76.73,
      "close": 77.27,
      "volume": 15690100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 76.7,
+     "high": 77.09,
+     "low": 74.24,
+     "close": 75.91,
+     "volume": 22374600
+    },
+    {
+     "date": "2026-12-17",
+     "open": 77.0,
+     "high": 79.195,
+     "low": 76.61,
+     "close": 79.14,
+     "volume": 18373879
     }
    ],
    "week52_high": 161.932,
-   "week52_low": 75.48,
-   "sessions_available": 549,
+   "week52_low": 74.24,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.006,
      "high": 0.066,
-     "low": 0.472,
+     "low": 0.012,
      "volume": 18.5
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.029,
-      "low": -0.472,
-      "volume": 1.9
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.01,
-      "volume": 3.6
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -9230,26 +8590,10 @@
   "NTAP": {
    "yahoo": "NTAP",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 168.99,
-     "high": 175.38,
-     "low": 164.37,
-     "close": 167.55,
-     "volume": 3783800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 168.99,
-     "high": 179.94,
-     "low": 168.6,
-     "close": 175.19,
-     "volume": 3664600
-    },
     {
      "date": "2026-12-04",
      "open": 170.27,
@@ -9313,40 +8657,40 @@
      "low": 165.38,
      "close": 169.69,
      "volume": 1518200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 174.93,
+     "high": 179.5,
+     "low": 172.7,
+     "close": 177.62,
+     "volume": 1648300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 182.32,
+     "high": 192.76,
+     "low": 182.035,
+     "close": 190.74,
+     "volume": 2738596
     }
    ],
    "week52_high": 240.87,
    "week52_low": 93.69,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
-     "open": 0.102,
+     "open": 0.0,
      "high": 0.425,
      "low": 0.142,
      "volume": 8.7
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.102,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.6
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.132,
-      "volume": 2.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -9441,26 +8785,10 @@
   "NVDA": {
    "yahoo": "NVDA",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 153.1,
-     "high": 153.43,
-     "low": 149.22,
-     "close": 151.72,
-     "volume": 206435700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 146.17,
-     "high": 152.33,
-     "low": 146.1,
-     "close": 150.57,
-     "volume": 265504100
-    },
     {
      "date": "2026-12-04",
      "open": 140.05,
@@ -9524,40 +8852,40 @@
      "low": 119.11,
      "close": 119.22,
      "volume": 303972000
+    },
+    {
+     "date": "2026-12-16",
+     "open": 121.57,
+     "high": 124.44,
+     "low": 118.25,
+     "close": 123.28,
+     "volume": 312834900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 130.4099,
+     "high": 138.46,
+     "low": 130.39,
+     "close": 137.77,
+     "volume": 382040245
     }
    ],
    "week52_high": 243.37,
-   "week52_low": 119.11,
-   "sessions_available": 549,
+   "week52_low": 118.25,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
-     "open": 0.046,
+     "open": 0.035,
      "high": 0.123,
      "low": 0.0,
-     "volume": 27.2
+     "volume": 17.8
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.006,
-      "high": 0.023,
-      "low": 0.0,
-      "volume": 2.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.046,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 27.2
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -9652,26 +8980,10 @@
   "OIL": {
    "yahoo": "BNO",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 62.72,
-     "high": 63.08,
-     "low": 61.96,
-     "close": 62.64,
-     "volume": 692600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 61.07,
-     "high": 61.86,
-     "low": 60.68,
-     "close": 60.72,
-     "volume": 775200
-    },
     {
      "date": "2026-12-04",
      "open": 59.52,
@@ -9735,40 +9047,40 @@
      "low": 54.12,
      "close": 54.41,
      "volume": 764400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 56.02,
+     "high": 56.81,
+     "low": 55.81,
+     "close": 56.8,
+     "volume": 627900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 58.15,
+     "high": 58.76,
+     "low": 57.91,
+     "close": 58.53,
+     "volume": 618236
     }
    ],
    "week52_high": 72.5,
-   "week52_low": 27.14,
-   "sessions_available": 549,
+   "week52_low": 27.46,
+   "sessions_available": 551,
    "stored_rows": 632,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
-     "high": 0.017,
-     "low": 0.07,
+     "high": 0.016,
+     "low": 0.009,
      "volume": 5.1
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.017,
-      "low": -0.07,
-      "volume": 0.3
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.017,
-      "low": 0.0,
-      "volume": 0.2
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -9863,26 +9175,10 @@
   "PANW": {
    "yahoo": "PANW",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 391.63,
-     "high": 407.05,
-     "low": 386.45,
-     "close": 404.58,
-     "volume": 5731500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 446.39,
-     "high": 474.29,
-     "low": 444.91,
-     "close": 461.91,
-     "volume": 20055900
-    },
     {
      "date": "2026-12-04",
      "open": 461.29,
@@ -9946,15 +9242,31 @@
      "low": 420.49,
      "close": 439.64,
      "volume": 6083000
+    },
+    {
+     "date": "2026-12-16",
+     "open": 449.52,
+     "high": 459.26,
+     "low": 439.7,
+     "close": 455.27,
+     "volume": 7475100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 461.37,
+     "high": 466.89,
+     "low": 451.73,
+     "close": 465.99,
+     "volume": 5876205
     }
    ],
    "week52_high": 481.24,
    "week52_low": 139.57,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 559,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.358,
@@ -9964,22 +9276,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -10075,26 +9371,10 @@
   "PFE": {
    "yahoo": "PFE",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 28.53,
-     "high": 28.92,
-     "low": 28.44,
-     "close": 28.61,
-     "volume": 23331500
-    },
-    {
-     "date": "2026-12-03",
-     "open": 28.56,
-     "high": 28.61,
-     "low": 28.05,
-     "close": 28.32,
-     "volume": 20766900
-    },
     {
      "date": "2026-12-04",
      "open": 28.56,
@@ -10158,15 +9438,31 @@
      "low": 26.49,
      "close": 26.59,
      "volume": 99915300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 26.02,
+     "high": 26.21,
+     "low": 25.42,
+     "close": 25.5,
+     "volume": 62633800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 25.53,
+     "high": 26.02,
+     "low": 25.46,
+     "close": 26.01,
+     "volume": 42170247
     }
    ],
    "week52_high": 31.44,
    "week52_low": 23.62,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -10176,14 +9472,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -10235,26 +9523,10 @@
   "PG": {
    "yahoo": "PG",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 172.52,
-     "high": 174.41,
-     "low": 172.0,
-     "close": 174.32,
-     "volume": 9014700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 173.53,
-     "high": 175.37,
-     "low": 173.21,
-     "close": 175.15,
-     "volume": 10835100
-    },
     {
      "date": "2026-12-04",
      "open": 176.94,
@@ -10318,15 +9590,31 @@
      "low": 171.47,
      "close": 171.84,
      "volume": 9062600
+    },
+    {
+     "date": "2026-12-16",
+     "open": 170.26,
+     "high": 175.0,
+     "low": 169.69,
+     "close": 172.78,
+     "volume": 14299900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 170.555,
+     "high": 172.21,
+     "low": 170.555,
+     "close": 171.9,
+     "volume": 8096947
     }
    ],
    "week52_high": 178.24,
    "week52_low": 137.62,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -10336,14 +9624,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -10395,26 +9675,10 @@
   "PLTR": {
    "yahoo": "PLTR",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 180.56,
-     "high": 184.36,
-     "low": 179.911,
-     "close": 183.84,
-     "volume": 18289200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 183.725,
-     "high": 184.885,
-     "low": 180.93,
-     "close": 181.77,
-     "volume": 15447400
-    },
     {
      "date": "2026-12-04",
      "open": 179.735,
@@ -10478,40 +9742,40 @@
      "low": 175.501,
      "close": 177.96,
      "volume": 12795800
+    },
+    {
+     "date": "2026-12-16",
+     "open": 179.81,
+     "high": 184.04,
+     "low": 177.23,
+     "close": 182.96,
+     "volume": 17660500
+    },
+    {
+     "date": "2026-12-17",
+     "open": 186.9,
+     "high": 195.95,
+     "low": 186.75,
+     "close": 194.8,
+     "volume": 19848171
     }
    ],
    "week52_high": 212.94,
    "week52_low": 106.37,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.188,
-     "high": 0.39,
+     "high": 0.011,
      "low": 0.114,
      "volume": 4.9
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.006,
-      "high": 0.39,
-      "low": 0.0,
-      "volume": 3.2
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.162,
-      "high": 0.0,
-      "low": -0.0,
-      "volume": 2.3
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -10606,26 +9870,10 @@
   "PNC": {
    "yahoo": "PNC",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 218.88,
-     "high": 221.68,
-     "low": 218.33,
-     "close": 219.56,
-     "volume": 1551700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 213.57,
-     "high": 215.09,
-     "low": 211.55,
-     "close": 214.38,
-     "volume": 2162300
-    },
     {
      "date": "2026-12-04",
      "open": 216.6,
@@ -10689,15 +9937,31 @@
      "low": 190.15,
      "close": 190.41,
      "volume": 2327500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 190.0,
+     "high": 191.92,
+     "low": 188.7,
+     "close": 191.48,
+     "volume": 2922700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 193.03,
+     "high": 196.335,
+     "low": 192.62,
+     "close": 196.01,
+     "volume": 2540453
     }
    ],
    "week52_high": 258.96,
-   "week52_low": 190.15,
-   "sessions_available": 549,
+   "week52_low": 188.7,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -10707,14 +9971,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -10766,26 +10022,10 @@
   "PWR": {
    "yahoo": "PWR",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 652.0,
-     "high": 689.95,
-     "low": 644.0,
-     "close": 679.75,
-     "volume": 1854800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 687.47,
-     "high": 701.33,
-     "low": 678.16,
-     "close": 680.28,
-     "volume": 1828700
-    },
     {
      "date": "2026-12-04",
      "open": 670.6,
@@ -10849,15 +10089,31 @@
      "low": 581.01,
      "close": 581.31,
      "volume": 1404400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 593.44,
+     "high": 607.23,
+     "low": 579.76,
+     "close": 606.01,
+     "volume": 1753400
+    },
+    {
+     "date": "2026-12-17",
+     "open": 628.56,
+     "high": 657.47,
+     "low": 627.5,
+     "close": 652.51,
+     "volume": 1706414
     }
    ],
    "week52_high": 788.75,
    "week52_low": 408.36,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -10867,14 +10123,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -10926,26 +10174,10 @@
   "QCOM": {
    "yahoo": "QCOM",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 168.08,
-     "high": 170.72,
-     "low": 165.92,
-     "close": 166.6,
-     "volume": 9259300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 165.49,
-     "high": 169.4,
-     "low": 164.0,
-     "close": 169.03,
-     "volume": 8632400
-    },
     {
      "date": "2026-12-04",
      "open": 162.96,
@@ -11009,40 +10241,40 @@
      "low": 145.82,
      "close": 145.98,
      "volume": 7829200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 150.7,
+     "high": 158.63,
+     "low": 149.61,
+     "close": 157.21,
+     "volume": 14605100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 162.01,
+     "high": 168.48,
+     "low": 161.25,
+     "close": 168.01,
+     "volume": 13598354
     }
    ],
    "week52_high": 259.92,
    "week52_low": 121.99,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.201,
      "high": 0.205,
      "low": 0.024,
-     "volume": 15.1
+     "volume": 2.3
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.011,
-      "low": 0.0,
-      "volume": 15.1
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.101,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 2.7
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -11137,26 +10369,10 @@
   "RTX": {
    "yahoo": "RTX",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 201.35,
-     "high": 204.69,
-     "low": 200.79,
-     "close": 203.76,
-     "volume": 3731400
-    },
-    {
-     "date": "2026-12-03",
-     "open": 204.8,
-     "high": 206.15,
-     "low": 203.2,
-     "close": 205.49,
-     "volume": 3939600
-    },
     {
      "date": "2026-12-04",
      "open": 209.52,
@@ -11220,40 +10436,40 @@
      "low": 199.41,
      "close": 199.65,
      "volume": 4667300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 196.55,
+     "high": 198.57,
+     "low": 194.32,
+     "close": 196.61,
+     "volume": 4735100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 195.82,
+     "high": 197.7999,
+     "low": 195.05,
+     "close": 196.59,
+     "volume": 4751919
     }
    ],
    "week52_high": 226.88,
    "week52_low": 170.78,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
      "high": 0.02,
-     "low": 0.078,
-     "volume": 28.7
+     "low": 0.01,
+     "volume": 18.0
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.078,
-      "volume": 28.7
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.0,
-      "volume": 6.3
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -11348,26 +10564,10 @@
   "SHEL": {
    "yahoo": "SHEL.L",
    "market": "UK",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 3762.0,
-     "high": 3837.0,
-     "low": 3756.5,
-     "close": 3813.5,
-     "volume": 7630295
-    },
-    {
-     "date": "2026-12-03",
-     "open": 3796.5,
-     "high": 3824.0,
-     "low": 3765.5,
-     "close": 3765.5,
-     "volume": 7476052
-    },
     {
      "date": "2026-12-04",
      "open": 3761.5,
@@ -11431,15 +10631,31 @@
      "low": 3503.5,
      "close": 3509.0,
      "volume": 11820531
+    },
+    {
+     "date": "2026-12-16",
+     "open": 3493.5,
+     "high": 3545.5,
+     "low": 3486.5,
+     "close": 3490.0,
+     "volume": 18791120
+    },
+    {
+     "date": "2026-12-17",
+     "open": 3519.5,
+     "high": 3591.75,
+     "low": 3508.5,
+     "close": 3585.0,
+     "volume": 6800797
     }
    ],
    "week52_high": 4110.0,
    "week52_low": 2553.772,
-   "sessions_available": 555,
+   "sessions_available": 557,
    "stored_rows": 583,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -11449,22 +10665,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 16.4
-     },
-     {
-      "date": "2026-11-12",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.6
-     },
      {
       "date": "2026-11-13",
       "close": 0.0,
@@ -11559,26 +10759,10 @@
   "SHOP": {
    "yahoo": "SHOP",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 140.73,
-     "high": 143.665,
-     "low": 139.18,
-     "close": 142.56,
-     "volume": 5759700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 139.245,
-     "high": 142.57,
-     "low": 137.53,
-     "close": 140.92,
-     "volume": 5881800
-    },
     {
      "date": "2026-12-04",
      "open": 139.115,
@@ -11642,15 +10826,31 @@
      "low": 165.765,
      "close": 168.52,
      "volume": 15421200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 168.0,
+     "high": 169.63,
+     "low": 164.06,
+     "close": 168.26,
+     "volume": 26815600
+    },
+    {
+     "date": "2026-12-17",
+     "open": 164.12,
+     "high": 167.51,
+     "low": 155.88,
+     "close": 166.63,
+     "volume": 27515853
     }
    ],
    "week52_high": 180.88,
    "week52_low": 94.0,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.629,
@@ -11660,22 +10860,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": -0.126,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 2.1
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -11770,26 +10954,10 @@
   "SNDK": {
    "yahoo": "SNDK",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 89.0,
-     "high": 92.8,
-     "low": 86.01,
-     "close": 90.07,
-     "volume": 119081700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 93.73,
-     "high": 102.91,
-     "low": 93.67,
-     "close": 101.12,
-     "volume": 152484700
-    },
     {
      "date": "2026-12-04",
      "open": 96.675,
@@ -11853,15 +11021,31 @@
      "low": 82.11,
      "close": 82.25,
      "volume": 96785400
+    },
+    {
+     "date": "2026-12-16",
+     "open": 86.905,
+     "high": 92.57,
+     "low": 86.85,
+     "close": 92.01,
+     "volume": 106734700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 96.13,
+     "high": 98.44,
+     "low": 93.1,
+     "close": 96.55,
+     "volume": 105669071
     }
    ],
    "week52_high": 294.2987,
-   "week52_low": 24.9375,
-   "sessions_available": 462,
+   "week52_low": 25.69,
+   "sessions_available": 464,
    "stored_rows": 445,
    "check": {
     "status": "mismatch",
-    "sessions_compared": 8,
+    "sessions_compared": 6,
     "max_abs_pct": {
      "close": 87.5,
      "open": 87.51,
@@ -11870,8 +11054,6 @@
      "volume": 770.8
     },
     "mismatched_sessions": [
-     "2026-11-10",
-     "2026-11-11",
      "2026-11-12",
      "2026-11-13",
      "2026-11-16",
@@ -11880,22 +11062,6 @@
      "2026-11-19"
     ],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": -87.5,
-      "open": -87.491,
-      "high": -87.5,
-      "low": -87.5,
-      "volume": 749.9
-     },
-     {
-      "date": "2026-11-11",
-      "close": -87.5,
-      "open": -87.502,
-      "high": -87.5,
-      "low": -87.501,
-      "volume": 734.1
-     },
      {
       "date": "2026-11-12",
       "close": -87.5,
@@ -11950,26 +11116,10 @@
   "SNPS": {
    "yahoo": "SNPS",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 430.15,
-     "high": 432.61,
-     "low": 419.29,
-     "close": 427.35,
-     "volume": 1603200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 424.97,
-     "high": 433.8,
-     "low": 422.01,
-     "close": 425.95,
-     "volume": 1481600
-    },
     {
      "date": "2026-12-04",
      "open": 412.77,
@@ -12033,15 +11183,31 @@
      "low": 439.79,
      "close": 447.22,
      "volume": 2313900
+    },
+    {
+     "date": "2026-12-16",
+     "open": 455.89,
+     "high": 459.3,
+     "low": 443.81,
+     "close": 451.12,
+     "volume": 1960900
+    },
+    {
+     "date": "2026-12-17",
+     "open": 465.1,
+     "high": 475.0,
+     "low": 462.4,
+     "close": 474.32,
+     "volume": 2054768
     }
    ],
    "week52_high": 539.48,
    "week52_low": 362.55,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -12051,14 +11217,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -12110,26 +11268,10 @@
   "SPOT": {
    "yahoo": "SPOT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 629.98,
-     "high": 636.04,
-     "low": 623.51,
-     "close": 634.8,
-     "volume": 974700
-    },
-    {
-     "date": "2026-12-03",
-     "open": 629.33,
-     "high": 630.63,
-     "low": 616.48,
-     "close": 629.89,
-     "volume": 896300
-    },
     {
      "date": "2026-12-04",
      "open": 633.435,
@@ -12193,15 +11335,31 @@
      "low": 595.02,
      "close": 612.82,
      "volume": 1326500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 604.16,
+     "high": 614.59,
+     "low": 600.02,
+     "close": 612.5,
+     "volume": 912800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 600.0,
+     "high": 601.5,
+     "low": 579.61,
+     "close": 582.15,
+     "volume": 2543998
     }
    ],
    "week52_high": 657.49,
    "week52_low": 405.0,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -12211,22 +11369,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.002,
-      "low": -0.0,
-      "volume": 0.2
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.4
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -12321,26 +11463,10 @@
   "SPY": {
    "yahoo": "SPY",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 737.95,
-     "high": 741.32,
-     "low": 736.75,
-     "close": 738.86,
-     "volume": 34491100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 733.1,
-     "high": 740.74,
-     "low": 732.98,
-     "close": 739.18,
-     "volume": 36769500
-    },
     {
      "date": "2026-12-04",
      "open": 734.11,
@@ -12404,15 +11530,31 @@
      "low": 688.45,
      "close": 688.57,
      "volume": 75841500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 691.9,
+     "high": 698.62,
+     "low": 687.76,
+     "close": 696.15,
+     "volume": 64870200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 704.91,
+     "high": 719.24,
+     "low": 704.87,
+     "close": 719.14,
+     "volume": 74581650
     }
    ],
    "week52_high": 781.62,
    "week52_low": 629.28,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 606,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -12422,22 +11564,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.001,
-      "volume": 3.4
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.001,
-      "volume": 9.3
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -12532,26 +11658,10 @@
   "STX": {
    "yahoo": "STX",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 577.05,
-     "high": 614.0,
-     "low": 577.05,
-     "close": 577.38,
-     "volume": 3420200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 575.18,
-     "high": 600.28,
-     "low": 561.34,
-     "close": 581.69,
-     "volume": 4274300
-    },
     {
      "date": "2026-12-04",
      "open": 549.14,
@@ -12615,40 +11725,40 @@
      "low": 510.54,
      "close": 510.69,
      "volume": 3974500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 549.0,
+     "high": 569.75,
+     "low": 537.72,
+     "close": 567.56,
+     "volume": 4185200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 605.5,
+     "high": 634.8179,
+     "low": 604.37,
+     "close": 630.78,
+     "volume": 5540277
     }
    ],
    "week52_high": 1145.0,
    "week52_low": 274.27,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
-     "open": 0.842,
+     "open": 0.809,
      "high": 0.001,
      "low": 0.017,
      "volume": 2.1
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.001,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.3
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.842,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.6
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -12743,26 +11853,10 @@
   "T": {
    "yahoo": "T",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 23.0,
-     "high": 23.14,
-     "low": 22.88,
-     "close": 23.05,
-     "volume": 34729000
-    },
-    {
-     "date": "2026-12-03",
-     "open": 22.95,
-     "high": 23.28,
-     "low": 22.74,
-     "close": 22.89,
-     "volume": 39326100
-    },
     {
      "date": "2026-12-04",
      "open": 23.21,
@@ -12826,15 +11920,31 @@
      "low": 22.0,
      "close": 22.3,
      "volume": 43862200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 22.17,
+     "high": 22.43,
+     "low": 21.99,
+     "close": 22.43,
+     "volume": 43834300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 22.25,
+     "high": 22.78,
+     "low": 22.25,
+     "close": 22.76,
+     "volume": 37513672
     }
    ],
    "week52_high": 29.44,
    "week52_low": 19.89,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -12844,14 +11954,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -12903,26 +12005,10 @@
   "TSM": {
    "yahoo": "TSM",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 373.02,
-     "high": 375.7,
-     "low": 365.51,
-     "close": 370.61,
-     "volume": 8784900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 372.26,
-     "high": 381.87,
-     "low": 372.13,
-     "close": 376.05,
-     "volume": 9660200
-    },
     {
      "date": "2026-12-04",
      "open": 360.42,
@@ -12986,40 +12072,40 @@
      "low": 317.3,
      "close": 317.41,
      "volume": 11481200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 328.2,
+     "high": 335.94,
+     "low": 326.09,
+     "close": 333.4,
+     "volume": 13576200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 344.81,
+     "high": 357.82,
+     "low": 343.7,
+     "close": 357.07,
+     "volume": 15712111
     }
    ],
    "week52_high": 487.47,
    "week52_low": 275.08,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.002,
      "high": 0.013,
      "low": 0.008,
-     "volume": 8.2
+     "volume": 4.9
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 8.2
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 3.2
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -13114,26 +12200,10 @@
   "TTWO": {
    "yahoo": "TTWO",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 244.54,
-     "high": 244.54,
-     "low": 236.61,
-     "close": 240.29,
-     "volume": 3036100
-    },
-    {
-     "date": "2026-12-03",
-     "open": 236.24,
-     "high": 236.77,
-     "low": 226.16,
-     "close": 229.2,
-     "volume": 4275300
-    },
     {
      "date": "2026-12-04",
      "open": 229.41,
@@ -13197,11 +12267,27 @@
      "low": 206.17,
      "close": 207.68,
      "volume": 3891200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 205.34,
+     "high": 205.77,
+     "low": 197.54,
+     "close": 201.58,
+     "volume": 4008200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 201.06,
+     "high": 206.46,
+     "low": 199.695,
+     "close": 205.49,
+     "volume": 3501116
     }
    ],
    "week52_high": 265.94,
    "week52_low": 183.86,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "no overlap",
@@ -17608,32 +16694,32 @@
      "low": 206.17,
      "close": 207.68,
      "volume": 3891200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 205.34,
+     "high": 205.77,
+     "low": 197.54,
+     "close": 201.58,
+     "volume": 4008200
+    },
+    {
+     "date": "2026-12-17",
+     "open": 201.06,
+     "high": 206.46,
+     "low": 199.695,
+     "close": 205.49,
+     "volume": 3501116
     }
    ]
   },
   "TXN": {
    "yahoo": "TXN",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 292.66,
-     "high": 292.66,
-     "low": 283.91,
-     "close": 284.85,
-     "volume": 6255300
-    },
-    {
-     "date": "2026-12-03",
-     "open": 283.8,
-     "high": 297.61,
-     "low": 283.8,
-     "close": 294.63,
-     "volume": 5569100
-    },
     {
      "date": "2026-12-04",
      "open": 286.51,
@@ -17697,15 +16783,31 @@
      "low": 258.73,
      "close": 259.04,
      "volume": 6246100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 268.98,
+     "high": 275.8,
+     "low": 266.11,
+     "close": 273.26,
+     "volume": 7897800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 280.36,
+     "high": 291.91,
+     "low": 279.11,
+     "close": 290.88,
+     "volume": 8083652
     }
    ],
    "week52_high": 334.03,
    "week52_low": 173.44,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.373,
@@ -17715,22 +16817,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -17825,26 +16911,10 @@
   "VLO": {
    "yahoo": "VLO",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 349.76,
-     "high": 359.89,
-     "low": 348.77,
-     "close": 356.72,
-     "volume": 3031200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 350.94,
-     "high": 361.61,
-     "low": 350.51,
-     "close": 356.86,
-     "volume": 2240800
-    },
     {
      "date": "2026-12-04",
      "open": 356.86,
@@ -17908,15 +16978,31 @@
      "low": 322.64,
      "close": 327.2,
      "volume": 2992600
+    },
+    {
+     "date": "2026-12-16",
+     "open": 330.23,
+     "high": 334.03,
+     "low": 325.05,
+     "close": 333.48,
+     "volume": 2734700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 337.92,
+     "high": 349.07,
+     "low": 331.47,
+     "close": 347.49,
+     "volume": 2312599
     }
    ],
    "week52_high": 461.52,
    "week52_low": 159.9,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -17926,14 +17012,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -17985,26 +17063,10 @@
   "VRT": {
    "yahoo": "VRT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 198.74,
-     "high": 206.38,
-     "low": 197.279,
-     "close": 202.97,
-     "volume": 4183800
-    },
-    {
-     "date": "2026-12-03",
-     "open": 205.43,
-     "high": 211.975,
-     "low": 205.27,
-     "close": 205.54,
-     "volume": 4391600
-    },
     {
      "date": "2026-12-04",
      "open": 194.0,
@@ -18068,15 +17130,31 @@
      "low": 168.12,
      "close": 168.22,
      "volume": 4777200
+    },
+    {
+     "date": "2026-12-16",
+     "open": 175.45,
+     "high": 181.96,
+     "low": 174.78,
+     "close": 181.13,
+     "volume": 6859800
+    },
+    {
+     "date": "2026-12-17",
+     "open": 190.75,
+     "high": 194.92,
+     "low": 188.2,
+     "close": 190.33,
+     "volume": 7126585
     }
    ],
    "week52_high": 379.935,
    "week52_low": 147.82,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -18086,14 +17164,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -18145,26 +17215,10 @@
   "WDC": {
    "yahoo": "WDC",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 328.41,
-     "high": 344.8,
-     "low": 322.84,
-     "close": 323.2,
-     "volume": 4509900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 326.24,
-     "high": 340.84,
-     "low": 324.78,
-     "close": 329.78,
-     "volume": 4861500
-    },
     {
      "date": "2026-12-04",
      "open": 311.81,
@@ -18228,15 +17282,31 @@
      "low": 313.09,
      "close": 313.16,
      "volume": 8036100
+    },
+    {
+     "date": "2026-12-16",
+     "open": 331.87,
+     "high": 348.88,
+     "low": 329.72,
+     "close": 347.8,
+     "volume": 7996100
+    },
+    {
+     "date": "2026-12-17",
+     "open": 366.49,
+     "high": 383.5499,
+     "low": 366.27,
+     "close": 380.03,
+     "volume": 9493560
     }
    ],
    "week52_high": 799.87,
    "week52_low": 165.47,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.436,
@@ -18246,22 +17316,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.002,
-      "volume": 1.8
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.234,
-      "high": 0.017,
-      "low": 0.0,
-      "volume": 1.5
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -18357,26 +17411,10 @@
   "WFC": {
    "yahoo": "WFC",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 81.91,
-     "high": 83.69,
-     "low": 81.46,
-     "close": 81.86,
-     "volume": 12793600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 79.85,
-     "high": 81.2,
-     "low": 79.24,
-     "close": 81.06,
-     "volume": 11684300
-    },
     {
      "date": "2026-12-04",
      "open": 82.26,
@@ -18440,15 +17478,31 @@
      "low": 72.52,
      "close": 73.23,
      "volume": 17541700
+    },
+    {
+     "date": "2026-12-16",
+     "open": 73.48,
+     "high": 74.31,
+     "low": 72.67,
+     "close": 74.24,
+     "volume": 23251700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 75.43,
+     "high": 77.07,
+     "low": 75.025,
+     "close": 76.95,
+     "volume": 21532005
     }
    ],
    "week52_high": 97.76,
    "week52_low": 72.52,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -18458,14 +17512,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -18517,26 +17563,10 @@
   "WMT": {
    "yahoo": "WMT",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 127.15,
-     "high": 128.75,
-     "low": 126.35,
-     "close": 126.64,
-     "volume": 32256900
-    },
-    {
-     "date": "2026-12-03",
-     "open": 125.2,
-     "high": 126.63,
-     "low": 125.05,
-     "close": 126.04,
-     "volume": 14914900
-    },
     {
      "date": "2026-12-04",
      "open": 127.99,
@@ -18600,15 +17630,31 @@
      "low": 120.2,
      "close": 120.36,
      "volume": 21069300
+    },
+    {
+     "date": "2026-12-16",
+     "open": 119.06,
+     "high": 120.62,
+     "low": 119.0,
+     "close": 119.43,
+     "volume": 22585000
+    },
+    {
+     "date": "2026-12-17",
+     "open": 118.282,
+     "high": 120.33,
+     "low": 118.282,
+     "close": 120.12,
+     "volume": 22255207
     }
    ],
    "week52_high": 135.16,
    "week52_low": 102.15,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -18618,14 +17664,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0
-     },
      {
       "date": "2026-11-12",
       "close": 0.0
@@ -18677,26 +17715,10 @@
   "XOM": {
    "yahoo": "XOM",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 165.12,
-     "high": 165.6,
-     "low": 162.64,
-     "close": 163.06,
-     "volume": 10949600
-    },
-    {
-     "date": "2026-12-03",
-     "open": 161.07,
-     "high": 163.0,
-     "low": 161.03,
-     "close": 161.37,
-     "volume": 10185300
-    },
     {
      "date": "2026-12-04",
      "open": 162.16,
@@ -18760,15 +17782,31 @@
      "low": 146.43,
      "close": 146.63,
      "volume": 15889500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 146.98,
+     "high": 147.57,
+     "low": 145.68,
+     "close": 146.9,
+     "volume": 20424700
+    },
+    {
+     "date": "2026-12-17",
+     "open": 148.655,
+     "high": 150.39,
+     "low": 148.03,
+     "close": 150.13,
+     "volume": 12888667
     }
    ],
    "week52_high": 188.5,
-   "week52_low": 114.61,
-   "sessions_available": 549,
+   "week52_low": 115.17,
+   "sessions_available": 551,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.003,
@@ -18778,22 +17816,6 @@
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": -0.0,
-      "volume": 1.1
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 1.8
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -18888,26 +17910,10 @@
   "XYZ": {
    "yahoo": "XYZ",
    "market": "US",
-   "session": "2026-12-15",
-   "last_bar": "2026-12-15",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-02",
-     "open": 79.7,
-     "high": 82.23,
-     "low": 79.55,
-     "close": 79.81,
-     "volume": 5947200
-    },
-    {
-     "date": "2026-12-03",
-     "open": 77.5,
-     "high": 78.33,
-     "low": 74.89,
-     "close": 78.12,
-     "volume": 8771900
-    },
     {
      "date": "2026-12-04",
      "open": 78.37,
@@ -18971,40 +17977,40 @@
      "low": 72.18,
      "close": 72.18,
      "volume": 5044500
+    },
+    {
+     "date": "2026-12-16",
+     "open": 72.23,
+     "high": 73.755,
+     "low": 71.92,
+     "close": 72.76,
+     "volume": 6029300
+    },
+    {
+     "date": "2026-12-17",
+     "open": 73.33,
+     "high": 74.81,
+     "low": 72.83,
+     "close": 73.54,
+     "volume": 6879845
     }
    ],
    "week52_high": 89.395,
    "week52_low": 48.21,
-   "sessions_available": 549,
+   "sessions_available": 551,
    "stored_rows": 567,
    "check": {
     "status": "agrees",
-    "sessions_compared": 13,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
-     "high": 0.023,
+     "high": 0.0,
      "low": 0.013,
-     "volume": 20.3
+     "volume": 9.2
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-10",
-      "close": 0.0,
-      "open": 0.0,
-      "high": -0.0,
-      "low": 0.0,
-      "volume": 20.3
-     },
-     {
-      "date": "2026-11-11",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.023,
-      "low": 0.0,
-      "volume": 0.7
-     },
      {
       "date": "2026-11-12",
       "close": 0.0,
@@ -19100,12 +18106,6 @@
  "macro": {
   "treasury": [
    {
-    "date": "2026-12-09",
-    "us2y": 4.78,
-    "us10y": 4.92,
-    "us30y": 5.31
-   },
-   {
     "date": "2026-12-10",
     "us2y": 4.78,
     "us10y": 4.93,
@@ -19134,121 +18134,139 @@
     "us2y": 4.71,
     "us10y": 4.9,
     "us30y": 5.3
+   },
+   {
+    "date": "2026-12-17",
+    "us2y": 4.81,
+    "us10y": 4.99,
+    "us30y": 5.38
    }
   ],
   "coins": {
    "btc": {
-    "price": 45364.33,
-    "candle_start_utc": "2026-12-15T20:00:00Z",
+    "price": 46062.43,
+    "candle_start_utc": "2026-12-17T20:00:00Z",
     "pair": "BTC-USD"
    },
    "eth": {
-    "price": 1402.12,
-    "candle_start_utc": "2026-12-15T20:00:00Z",
+    "price": 1488.79,
+    "candle_start_utc": "2026-12-17T20:00:00Z",
     "pair": "ETH-USD"
    },
    "sol": {
-    "price": 55.76,
-    "candle_start_utc": "2026-12-15T20:00:00Z",
+    "price": 58.03,
+    "candle_start_utc": "2026-12-17T20:00:00Z",
     "pair": "SOL-USD"
    },
    "xrp": {
-    "price": 0.7547,
-    "candle_start_utc": "2026-12-15T20:00:00Z",
+    "price": 0.7882,
+    "candle_start_utc": "2026-12-17T20:00:00Z",
     "pair": "XRP-USD"
    }
   },
   "futures": {
    "brent": {
     "symbol": "BZ=F",
-    "date": "2026-12-15",
-    "close": 83.17
+    "date": "2026-12-17",
+    "close": 87.13
    },
    "wti": {
     "symbol": "CL=F",
-    "date": "2026-12-15",
-    "close": 76.08
+    "date": "2026-12-17",
+    "close": 80.36
    },
    "natgas": {
     "symbol": "NG=F",
-    "date": "2026-12-15",
-    "close": 3.852
+    "date": "2026-12-17",
+    "close": 3.639
    },
    "gold": {
     "symbol": "GC=F",
-    "date": "2026-12-15",
-    "close": 3738.1001
+    "date": "2026-12-17",
+    "close": 3708.6001
    }
   },
   "intl_yields": {
-   "session": "2026-12-15",
+   "session": "2026-12-17",
    "values": {
     "uk10y": {
-     "source": "cnbc previous close",
-     "date": "2026-12-15",
-     "value": 4.9787
+     "source": "cnbc",
+     "date": "2026-12-17",
+     "value": 5.0396,
+     "time_utc": "2026-12-17T17:15+00:00"
     },
     "de10y": {
-     "value": null,
-     "note": "no figure dated 2026-12-15; latest cnbc 3.097 on 2026-12-17"
+     "source": "cnbc previous close",
+     "date": "2026-12-17",
+     "value": 3.1827
     },
     "fr10y": {
-     "value": null,
-     "note": "no figure dated 2026-12-15; latest cnbc 4.447 on 2026-12-17"
+     "source": "cnbc",
+     "date": "2026-12-17",
+     "value": 4.5308,
+     "time_utc": "2026-12-17T21:00+00:00"
     },
     "it10y": {
-     "value": null,
-     "note": "no figure dated 2026-12-15; latest cnbc 4.148 on 2026-12-17"
+     "source": "cnbc",
+     "date": "2026-12-17",
+     "value": 4.2251,
+     "time_utc": "2026-12-17T17:59+00:00"
     },
     "jp10y": {
-     "value": null,
-     "note": "no figure dated 2026-12-15; latest cnbc 2.621 on 2026-12-17"
+     "source": "cnbc previous close",
+     "date": "2026-12-17",
+     "value": 2.66
     }
    },
    "sources": {
     "uk10y": [
      {
       "source": "cnbc",
-      "date": "2026-12-16",
-      "value": 4.9671,
-      "time_utc": "2026-12-16T17:15+00:00"
-     },
-     {
-      "source": "cnbc previous close",
-      "date": "2026-12-15",
-      "value": 4.9787
+      "date": "2026-12-17",
+      "value": 5.0396,
+      "time_utc": "2026-12-17T17:15+00:00"
      }
     ],
     "de10y": [
      {
       "source": "cnbc",
+      "date": "2026-12-18",
+      "value": 3.177,
+      "time_utc": "2026-12-17T23:37+00:00"
+     },
+     {
+      "source": "cnbc previous close",
       "date": "2026-12-17",
-      "value": 3.097,
-      "time_utc": "2026-12-17T01:24+00:00"
+      "value": 3.1827
      }
     ],
     "fr10y": [
      {
       "source": "cnbc",
       "date": "2026-12-17",
-      "value": 4.4469,
-      "time_utc": "2026-12-17T01:24+00:00"
+      "value": 4.5308,
+      "time_utc": "2026-12-17T21:00+00:00"
      }
     ],
     "it10y": [
      {
       "source": "cnbc",
       "date": "2026-12-17",
-      "value": 4.1479,
-      "time_utc": "2026-12-17T01:25+00:00"
+      "value": 4.2251,
+      "time_utc": "2026-12-17T17:59+00:00"
      }
     ],
     "jp10y": [
      {
       "source": "cnbc",
+      "date": "2026-12-18",
+      "value": 2.695,
+      "time_utc": "2026-12-17T23:35+00:00"
+     },
+     {
+      "source": "cnbc previous close",
       "date": "2026-12-17",
-      "value": 2.621,
-      "time_utc": "2026-12-17T01:24+00:00"
+      "value": 2.66
      },
      {
       "source": "mof",
