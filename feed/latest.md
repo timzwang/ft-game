@@ -1,6 +1,6 @@
-# Price feed: US session 2026-12-17, London 2026-12-17
+# Price feed: US session 2026-12-17, London 2026-12-16
 
-Generated 2026-12-17T23:38:20+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 tickers. Every row is checked against the stored prices; the pipeline's `feed` command checks it again before use.
+Generated 2026-12-18T00:37:37+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 tickers. Every row is checked against the stored prices; the pipeline's `feed` command checks it again before use.
 
 - Missing: none
 - Last bar not the session: none
@@ -68,7 +68,7 @@ Generated 2026-12-17T23:38:20+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 t
 | PWR | PWR | 2026-12-17 | 628.56 | 657.47 | 627.50 | 652.51 | 1706414 | agrees (11) | 0.000% | 0.000% |
 | QCOM | QCOM | 2026-12-17 | 162.01 | 168.48 | 161.25 | 168.01 | 13598354 | agrees (11) | 0.000% | 0.201% |
 | RTX | RTX | 2026-12-17 | 195.82 | 197.80 | 195.05 | 196.59 | 4751919 | agrees (11) | 0.000% | 0.000% |
-| SHEL | SHEL.L | 2026-12-17 | 3,519.50 | 3,591.75 | 3,508.50 | 3,585.00 | 6800797 | agrees (11) | 0.000% | 0.000% |
+| SHEL | SHEL.L | 2026-12-16 | 3,493.50 | 3,545.50 | 3,486.50 | 3,490.00 | 18791120 | agrees (12) | 0.000% | 0.000% |
 | SHOP | SHOP | 2026-12-17 | 164.12 | 167.51 | 155.88 | 166.63 | 27515853 | agrees (11) | 0.000% | 0.629% |
 | SNDK | SNDK | 2026-12-17 | 96.13 | 98.44 | 93.10 | 96.55 | 105669071 | mismatch (6) | 87.500% | 87.510% |
 | SNPS | SNPS | 2026-12-17 | 465.10 | 475.00 | 462.40 | 474.32 | 2054768 | agrees (11) | 0.000% | 0.000% |
@@ -113,11 +113,11 @@ Non-US 10-year yields for 2026-12-17 (the first figure dated the session; feed 1
 | de10y | 3.183 | cnbc previous close | 2026-12-17 |  | cnbc 3.177 (2026-12-18) |  |
 | fr10y | 4.531 | cnbc | 2026-12-17 | 2026-12-17T21:00+00:00 |  |  |
 | it10y | 4.225 | cnbc | 2026-12-17 | 2026-12-17T17:59+00:00 |  |  |
-| jp10y | 2.660 | cnbc previous close | 2026-12-17 |  | cnbc 2.695 (2026-12-18); mof 2.614 (2026-12-16) |  |
+| jp10y | 2.660 | cnbc previous close | 2026-12-17 |  | cnbc 2.721 (2026-12-18); mof 2.701 (2026-12-17) |  |
 
 Futures (fallback only; the stored series are tradingeconomics figures):
 
-- brent: BZ=F 87.13 (2026-12-17)
-- wti: CL=F 80.36 (2026-12-17)
-- natgas: NG=F 3.64 (2026-12-17)
-- gold: GC=F 3,708.60 (2026-12-17)
+- brent: BZ=F 87.30 (2026-12-17)
+- wti: CL=F 80.51 (2026-12-17)
+- natgas: NG=F 3.63 (2026-12-17)
+- gold: GC=F 3,706.70 (2026-12-17)
