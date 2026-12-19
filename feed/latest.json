@@ -2,9 +2,9 @@
  "meta": {
   "feed_version": "1.2.1 (27 Oct 2026)",
   "mode": "close",
-  "generated_utc": "2026-12-18T23:42:35+00:00",
+  "generated_utc": "2026-12-19T00:31:22+00:00",
   "session_us": "2026-12-18",
-  "session_uk": "2026-12-18",
+  "session_uk": "2026-12-17",
   "tickers": 76,
   "missing": [],
   "stale": [],
@@ -110,7 +110,7 @@
    ],
    "week52_high": 360.83,
    "week52_low": 243.42,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 567,
    "check": {
     "status": "agrees",
@@ -297,7 +297,7 @@
    ],
    "week52_high": 302.98,
    "week52_low": 190.75,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 283,
    "check": {
     "status": "agrees",
@@ -484,7 +484,7 @@
    ],
    "week52_high": 197.87,
    "week52_low": 115.53,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 559,
    "check": {
     "status": "agrees",
@@ -671,7 +671,7 @@
    ],
    "week52_high": 129.46,
    "week52_low": 81.97,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -819,7 +819,7 @@
    ],
    "week52_high": 359.67,
    "week52_low": 190.12,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -967,7 +967,7 @@
    ],
    "week52_high": 445.91,
    "week52_low": 270.46,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
@@ -1155,7 +1155,7 @@
    ],
    "week52_high": 658.52,
    "week52_low": 188.22,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -1343,7 +1343,7 @@
    ],
    "week52_high": 287.2,
    "week52_low": 196.0,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 568,
    "check": {
     "status": "agrees",
@@ -1530,7 +1530,7 @@
    ],
    "week52_high": 229.68,
    "week52_low": 115.42,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
@@ -1717,7 +1717,7 @@
    ],
    "week52_high": 738.01,
    "week52_low": 225.19,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
@@ -1904,7 +1904,7 @@
    ],
    "week52_high": 452.7,
    "week52_low": 100.02,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -2091,7 +2091,7 @@
    ],
    "week52_high": 495.0,
    "week52_low": 278.0,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -2239,7 +2239,7 @@
    ],
    "week52_high": 65.23,
    "week52_low": 43.55,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -2387,7 +2387,7 @@
    ],
    "week52_high": 147.96,
    "week52_low": 102.01,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -2535,7 +2535,7 @@
    ],
    "week52_high": 191.35,
    "week52_low": 97.12,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 567,
    "check": {
     "status": "agrees",
@@ -2722,7 +2722,7 @@
    ],
    "week52_high": 378.5,
    "week52_low": 225.43,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -2870,7 +2870,7 @@
    ],
    "week52_high": 263.07,
    "week52_low": 84.7,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -3057,7 +3057,7 @@
    ],
    "week52_high": 1123.67,
    "week52_low": 846.8,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -3205,7 +3205,7 @@
    ],
    "week52_high": 269.11,
    "week52_low": 146.32,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
@@ -3579,7 +3579,7 @@
    ],
    "week52_high": 132.32,
    "week52_low": 72.8,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
@@ -3766,7 +3766,7 @@
    ],
    "week52_high": 236.48,
    "week52_low": 147.08,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -3953,7 +3953,7 @@
    ],
    "week52_high": 300.68,
    "week52_low": 98.01,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -4140,7 +4140,7 @@
    ],
    "week52_high": 242.8,
    "week52_low": 160.93,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -4288,7 +4288,7 @@
    ],
    "week52_high": 77.25,
    "week52_low": 29.47,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -4475,7 +4475,7 @@
    ],
    "week52_high": 271.78,
    "week52_low": 83.95,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -4623,7 +4623,7 @@
    ],
    "week52_high": 1153.99,
    "week52_low": 770.09,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -4810,7 +4810,7 @@
    ],
    "week52_high": 124.62,
    "week52_low": 75.19,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -4997,7 +4997,7 @@
    ],
    "week52_high": 126.74,
    "week52_low": 61.26,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -5184,7 +5184,7 @@
    ],
    "week52_high": 73.56,
    "week52_low": 19.84,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -5332,7 +5332,7 @@
    ],
    "week52_high": 55.6,
    "week52_low": 24.02,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -5519,7 +5519,7 @@
    ],
    "week52_high": 679.26,
    "week52_low": 252.84,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 559,
    "check": {
     "status": "agrees",
@@ -5706,7 +5706,7 @@
    ],
    "week52_high": 100.56,
    "week52_low": 67.27,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -5893,7 +5893,7 @@
    ],
    "week52_high": 548.2,
    "week52_low": 417.19,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -6041,7 +6041,7 @@
    ],
    "week52_high": 1475.25,
    "week52_low": 850.51,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 283,
    "check": {
     "status": "agrees",
@@ -6228,7 +6228,7 @@
    ],
    "week52_high": 692.0,
    "week52_low": 464.88,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -6415,7 +6415,7 @@
    ],
    "week52_high": 1121.5,
    "week52_low": 723.68,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -6563,7 +6563,7 @@
    ],
    "week52_high": 779.82,
    "week52_low": 520.26,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -6750,7 +6750,7 @@
    ],
    "week52_high": 1714.09,
    "week52_low": 906.33,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 568,
    "check": {
     "status": "agrees",
@@ -6937,7 +6937,7 @@
    ],
    "week52_high": 219.9,
    "week52_low": 156.6,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -7085,7 +7085,7 @@
    ],
    "week52_high": 559.15,
    "week52_low": 349.2,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -7273,7 +7273,7 @@
    ],
    "week52_high": 197.0,
    "week52_low": 51.65,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -7460,7 +7460,7 @@
    ],
    "week52_high": 1255.0,
    "week52_low": 245.0,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -7647,7 +7647,7 @@
    ],
    "week52_high": 135.29,
    "week52_low": 88.75,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -7795,7 +7795,7 @@
    ],
    "week52_high": 389.0,
    "week52_low": 158.83,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 576,
    "check": {
     "status": "agrees",
@@ -7982,7 +7982,7 @@
    ],
    "week52_high": 108.95,
    "week52_low": 56.56,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
@@ -8169,7 +8169,7 @@
    ],
    "week52_high": 159.5,
    "week52_low": 74.24,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -8357,7 +8357,7 @@
    ],
    "week52_high": 240.87,
    "week52_low": 93.69,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -8544,7 +8544,7 @@
    ],
    "week52_high": 243.37,
    "week52_low": 118.25,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -8731,7 +8731,7 @@
    ],
    "week52_high": 72.5,
    "week52_low": 27.56,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 632,
    "check": {
     "status": "agrees",
@@ -8918,7 +8918,7 @@
    ],
    "week52_high": 503.5,
    "week52_low": 139.57,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 559,
    "check": {
     "status": "agrees",
@@ -9106,7 +9106,7 @@
    ],
    "week52_high": 31.44,
    "week52_low": 23.62,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -9254,7 +9254,7 @@
    ],
    "week52_high": 178.24,
    "week52_low": 137.62,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -9402,7 +9402,7 @@
    ],
    "week52_high": 212.94,
    "week52_low": 106.37,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -9589,7 +9589,7 @@
    ],
    "week52_high": 258.96,
    "week52_low": 188.7,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -9737,7 +9737,7 @@
    ],
    "week52_high": 788.75,
    "week52_low": 408.36,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -9885,7 +9885,7 @@
    ],
    "week52_high": 259.92,
    "week52_low": 121.99,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
@@ -10072,7 +10072,7 @@
    ],
    "week52_high": 226.88,
    "week52_low": 170.78,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -10172,10 +10172,18 @@
   "SHEL": {
    "yahoo": "SHEL.L",
    "market": "UK",
-   "session": "2026-12-18",
-   "last_bar": "2026-12-18",
+   "session": "2026-12-17",
+   "last_bar": "2026-12-17",
    "complete": true,
    "rows": [
+    {
+     "date": "2026-12-04",
+     "open": 3761.5,
+     "high": 3795.0,
+     "low": 3749.5,
+     "close": 3757.5,
+     "volume": 5972030
+    },
     {
      "date": "2026-12-07",
      "open": 3798.0,
@@ -10247,23 +10255,15 @@
      "low": 3508.5,
      "close": 3585.0,
      "volume": 6802084
-    },
-    {
-     "date": "2026-12-18",
-     "open": 3593.5,
-     "high": 3670.5,
-     "low": 3593.0,
-     "close": 3665.0,
-     "volume": 26356381
     }
    ],
    "week52_high": 4110.0,
    "week52_low": 2553.772,
-   "sessions_available": 557,
+   "sessions_available": 555,
    "stored_rows": 583,
    "check": {
     "status": "agrees",
-    "sessions_compared": 10,
+    "sessions_compared": 11,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
@@ -10273,6 +10273,14 @@
     },
     "mismatched_sessions": [],
     "rows": [
+     {
+      "date": "2026-11-13",
+      "close": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "volume": 0.2
+     },
      {
       "date": "2026-11-16",
       "close": 0.0,
@@ -10446,7 +10454,7 @@
    ],
    "week52_high": 180.88,
    "week52_low": 94.0,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -10786,7 +10794,7 @@
    ],
    "week52_high": 539.48,
    "week52_low": 362.55,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -10934,7 +10942,7 @@
    ],
    "week52_high": 657.49,
    "week52_low": 405.0,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 566,
    "check": {
     "status": "agrees",
@@ -11121,7 +11129,7 @@
    ],
    "week52_high": 781.62,
    "week52_low": 629.28,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 606,
    "check": {
     "status": "agrees",
@@ -11308,7 +11316,7 @@
    ],
    "week52_high": 1145.0,
    "week52_low": 274.27,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -11495,7 +11503,7 @@
    ],
    "week52_high": 29.44,
    "week52_low": 19.89,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -11643,7 +11651,7 @@
    ],
    "week52_high": 487.47,
    "week52_low": 281.75,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -11830,7 +11838,7 @@
    ],
    "week52_high": 265.94,
    "week52_low": 183.86,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "no overlap",
@@ -11846,14 +11854,6 @@
     "rows": []
    },
    "long": [
-    {
-     "date": "2024-10-09",
-     "open": 153.0,
-     "high": 155.3,
-     "low": 152.76,
-     "close": 153.86,
-     "volume": 880000
-    },
     {
      "date": "2024-10-10",
      "open": 152.34,
@@ -16346,7 +16346,7 @@
    ],
    "week52_high": 334.03,
    "week52_low": 173.44,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 562,
    "check": {
     "status": "agrees",
@@ -16533,7 +16533,7 @@
    ],
    "week52_high": 461.52,
    "week52_low": 160.72,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -16681,7 +16681,7 @@
    ],
    "week52_high": 379.935,
    "week52_low": 151.5,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -16829,7 +16829,7 @@
    ],
    "week52_high": 799.87,
    "week52_low": 171.26,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 577,
    "check": {
     "status": "agrees",
@@ -17017,7 +17017,7 @@
    ],
    "week52_high": 97.76,
    "week52_low": 72.52,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -17165,7 +17165,7 @@
    ],
    "week52_high": 135.16,
    "week52_low": 102.15,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 0,
    "check": {
     "status": "agrees",
@@ -17313,7 +17313,7 @@
    ],
    "week52_high": 188.5,
    "week52_low": 115.63,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 286,
    "check": {
     "status": "agrees",
@@ -17500,7 +17500,7 @@
    ],
    "week52_high": 89.395,
    "week52_low": 48.21,
-   "sessions_available": 551,
+   "sessions_available": 550,
    "stored_rows": 567,
    "check": {
     "status": "agrees",

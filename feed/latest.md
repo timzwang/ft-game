@@ -1,6 +1,6 @@
-# Price feed: US session 2026-12-18, London 2026-12-18
+# Price feed: US session 2026-12-18, London 2026-12-17
 
-Generated 2026-12-18T23:42:35+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 tickers. Every row is checked against the stored prices; the pipeline's `feed` command checks it again before use.
+Generated 2026-12-19T00:31:22+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 tickers. Every row is checked against the stored prices; the pipeline's `feed` command checks it again before use.
 
 - Missing: none
 - Last bar not the session: none
@@ -68,7 +68,7 @@ Generated 2026-12-18T23:42:35+00:00 UTC (feed version 1.2.1 (27 Oct 2026)). 76 t
 | PWR | PWR | 2026-12-18 | 650.08 | 664.62 | 649.34 | 658.01 | 1586025 | agrees (10) | 0.000% | 0.000% |
 | QCOM | QCOM | 2026-12-18 | 166.16 | 170.63 | 164.25 | 168.85 | 23811487 | agrees (10) | 0.000% | 0.201% |
 | RTX | RTX | 2026-12-18 | 197.70 | 202.74 | 197.21 | 201.70 | 8401542 | agrees (10) | 0.000% | 0.000% |
-| SHEL | SHEL.L | 2026-12-18 | 3,593.50 | 3,670.50 | 3,593.00 | 3,665.00 | 26356381 | agrees (10) | 0.000% | 0.000% |
+| SHEL | SHEL.L | 2026-12-17 | 3,519.50 | 3,591.75 | 3,508.50 | 3,585.00 | 6802084 | agrees (11) | 0.000% | 0.000% |
 | SHOP | SHOP | 2026-12-18 | 163.16 | 171.30 | 161.00 | 165.71 | 28474848 | agrees (10) | 0.000% | 0.000% |
 | SNDK | SNDK | 2026-12-18 | 89.18 | 92.41 | 85.82 | 92.32 | 135739927 | mismatch (5) | 87.500% | 87.500% |
 | SNPS | SNPS | 2026-12-18 | 473.06 | 485.12 | 472.33 | 480.88 | 3958351 | agrees (10) | 0.000% | 0.000% |
