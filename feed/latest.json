@@ -2,9 +2,9 @@
  "meta": {
   "feed_version": "1.2.1 (27 Oct 2026)",
   "mode": "close",
-  "generated_utc": "2026-12-24T00:21:08+00:00",
-  "session_us": "2026-12-23",
-  "session_uk": "2026-12-21",
+  "generated_utc": "2026-12-24T01:29:53+00:00",
+  "session_us": "2026-12-22",
+  "session_uk": "2026-12-22",
   "tickers": 76,
   "missing": [],
   "stale": [],
@@ -12,9 +12,7 @@
    "SNDK"
   ],
   "short_history": [],
-  "ranges_widened": [
-   "LMT 2026-12-23"
-  ],
+  "ranges_widened": [],
   "tolerances_pct": {
    "close": 0.5,
    "open_high_low": 1.5
@@ -25,8 +23,8 @@
   "AAPL": {
    "yahoo": "AAPL",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -102,12 +100,12 @@
      "volume": 39083800
     },
     {
-     "date": "2026-12-23",
-     "open": 342.465,
-     "high": 343.1079,
-     "low": 340.38,
-     "close": 342.43,
-     "volume": 24339573
+     "date": "2026-12-22",
+     "open": 345.03,
+     "high": 345.62,
+     "low": 340.72,
+     "close": 341.54,
+     "volume": 32541400
     }
    ],
    "week52_high": 360.83,
@@ -196,8 +194,8 @@
   "ABBV": {
    "yahoo": "ABBV",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -273,12 +271,12 @@
      "volume": 5301500
     },
     {
-     "date": "2026-12-23",
-     "open": 291.65,
-     "high": 292.65,
-     "low": 289.45,
-     "close": 290.74,
-     "volume": 3644968
+     "date": "2026-12-22",
+     "open": 291.0,
+     "high": 294.1,
+     "low": 287.92,
+     "close": 288.17,
+     "volume": 3874100
     }
    ],
    "week52_high": 302.98,
@@ -367,8 +365,8 @@
   "ABNB": {
    "yahoo": "ABNB",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -444,12 +442,12 @@
      "volume": 3071500
     },
     {
-     "date": "2026-12-23",
-     "open": 184.67,
-     "high": 185.48,
-     "low": 182.88,
-     "close": 183.6,
-     "volume": 2352872
+     "date": "2026-12-22",
+     "open": 187.05,
+     "high": 187.54,
+     "low": 183.26,
+     "close": 184.61,
+     "volume": 3112300
     }
    ],
    "week52_high": 197.87,
@@ -538,8 +536,8 @@
   "ABT": {
    "yahoo": "ABT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -615,12 +613,12 @@
      "volume": 9382200
     },
     {
-     "date": "2026-12-23",
-     "open": 106.8,
-     "high": 107.38,
-     "low": 106.49,
-     "close": 106.77,
-     "volume": 4130388
+     "date": "2026-12-22",
+     "open": 107.06,
+     "high": 107.72,
+     "low": 105.9,
+     "close": 105.98,
+     "volume": 6109800
     }
    ],
    "week52_high": 129.46,
@@ -678,8 +676,8 @@
   "ADBE": {
    "yahoo": "ADBE",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -755,12 +753,12 @@
      "volume": 4380800
     },
     {
-     "date": "2026-12-23",
-     "open": 205.5,
-     "high": 206.81,
-     "low": 203.23,
-     "close": 205.06,
-     "volume": 3143123
+     "date": "2026-12-22",
+     "open": 204.82,
+     "high": 207.5,
+     "low": 203.82,
+     "close": 205.89,
+     "volume": 3744700
     }
    ],
    "week52_high": 359.67,
@@ -818,8 +816,8 @@
   "ADI": {
    "yahoo": "ADI",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -895,12 +893,12 @@
      "volume": 3081000
     },
     {
-     "date": "2026-12-23",
-     "open": 352.025,
-     "high": 363.605,
-     "low": 351.31,
-     "close": 362.62,
-     "volume": 2149913
+     "date": "2026-12-22",
+     "open": 355.71,
+     "high": 358.14,
+     "low": 350.12,
+     "close": 356.59,
+     "volume": 3535200
     }
    ],
    "week52_high": 445.91,
@@ -990,8 +988,8 @@
   "AMD": {
    "yahoo": "AMD",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -1067,12 +1065,12 @@
      "volume": 19962500
     },
     {
-     "date": "2026-12-23",
-     "open": 470.0,
-     "high": 490.21,
-     "low": 467.3965,
-     "close": 487.62,
-     "volume": 15608814
+     "date": "2026-12-22",
+     "open": 479.3,
+     "high": 479.75,
+     "low": 463.0,
+     "close": 475.64,
+     "volume": 24893900
     }
    ],
    "week52_high": 658.52,
@@ -1162,8 +1160,8 @@
   "AMZN": {
    "yahoo": "AMZN",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -1239,12 +1237,12 @@
      "volume": 42072900
     },
     {
-     "date": "2026-12-23",
-     "open": 273.1,
-     "high": 273.33,
-     "low": 270.01,
-     "close": 273.24,
-     "volume": 22760861
+     "date": "2026-12-22",
+     "open": 270.8,
+     "high": 273.02,
+     "low": 269.88,
+     "close": 272.83,
+     "volume": 40069000
     }
    ],
    "week52_high": 287.2,
@@ -1333,8 +1331,8 @@
   "ANET": {
    "yahoo": "ANET",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -1410,15 +1408,15 @@
      "volume": 8195500
     },
     {
-     "date": "2026-12-23",
-     "open": 224.05,
-     "high": 232.39,
-     "low": 223.88,
-     "close": 231.83,
-     "volume": 4750002
+     "date": "2026-12-22",
+     "open": 222.99,
+     "high": 226.735,
+     "low": 221.1,
+     "close": 226.3,
+     "volume": 6340900
     }
    ],
-   "week52_high": 232.39,
+   "week52_high": 231.83,
    "week52_low": 115.42,
    "sessions_available": 549,
    "stored_rows": 562,
@@ -1504,8 +1502,8 @@
   "APP": {
    "yahoo": "APP",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -1581,12 +1579,12 @@
      "volume": 4928800
     },
     {
-     "date": "2026-12-23",
-     "open": 497.49,
-     "high": 500.9999,
-     "low": 488.7631,
-     "close": 496.49,
-     "volume": 3926409
+     "date": "2026-12-22",
+     "open": 497.0,
+     "high": 503.659,
+     "low": 489.8,
+     "close": 497.6,
+     "volume": 4748600
     }
    ],
    "week52_high": 738.01,
@@ -1675,8 +1673,8 @@
   "ARM": {
    "yahoo": "ARM",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -1752,12 +1750,12 @@
      "volume": 4446500
     },
     {
-     "date": "2026-12-23",
-     "open": 184.22,
-     "high": 188.36,
-     "low": 183.0195,
-     "close": 187.6,
-     "volume": 3680167
+     "date": "2026-12-22",
+     "open": 186.36,
+     "high": 188.23,
+     "low": 182.1,
+     "close": 187.13,
+     "volume": 5465700
     }
    ],
    "week52_high": 452.7,
@@ -1846,8 +1844,8 @@
   "AVGO": {
    "yahoo": "AVGO",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -1923,12 +1921,12 @@
      "volume": 28989400
     },
     {
-     "date": "2026-12-23",
-     "open": 384.74,
-     "high": 400.58,
-     "low": 384.0,
-     "close": 399.65,
-     "volume": 18022823
+     "date": "2026-12-22",
+     "open": 385.1,
+     "high": 389.69,
+     "low": 378.66,
+     "close": 388.94,
+     "volume": 25817500
     }
    ],
    "week52_high": 495.0,
@@ -1986,8 +1984,8 @@
   "BAC": {
    "yahoo": "BAC",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2063,12 +2061,12 @@
      "volume": 40031000
     },
     {
-     "date": "2026-12-23",
-     "open": 46.835,
-     "high": 46.95,
-     "low": 46.5227,
-     "close": 46.89,
-     "volume": 19816569
+     "date": "2026-12-22",
+     "open": 46.96,
+     "high": 47.17,
+     "low": 46.25,
+     "close": 46.53,
+     "volume": 30345500
     }
    ],
    "week52_high": 65.23,
@@ -2126,8 +2124,8 @@
   "C": {
    "yahoo": "C",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2203,12 +2201,12 @@
      "volume": 10470800
     },
     {
-     "date": "2026-12-23",
-     "open": 110.305,
-     "high": 111.51,
-     "low": 109.92,
-     "close": 111.48,
-     "volume": 6129883
+     "date": "2026-12-22",
+     "open": 111.0,
+     "high": 111.0,
+     "low": 109.3,
+     "close": 110.43,
+     "volume": 7932200
     }
    ],
    "week52_high": 147.96,
@@ -2266,8 +2264,8 @@
   "CDW": {
    "yahoo": "CDW",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2343,12 +2341,12 @@
      "volume": 997200
     },
     {
-     "date": "2026-12-23",
-     "open": 183.46,
-     "high": 185.025,
-     "low": 182.59,
-     "close": 184.87,
-     "volume": 622204
+     "date": "2026-12-22",
+     "open": 183.93,
+     "high": 185.36,
+     "low": 181.21,
+     "close": 183.18,
+     "volume": 749600
     }
    ],
    "week52_high": 191.35,
@@ -2437,8 +2435,8 @@
   "CEG": {
    "yahoo": "CEG",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2514,12 +2512,12 @@
      "volume": 3283500
     },
     {
-     "date": "2026-12-23",
-     "open": 279.95,
-     "high": 283.53,
-     "low": 277.72,
-     "close": 281.66,
-     "volume": 2373720
+     "date": "2026-12-22",
+     "open": 276.51,
+     "high": 281.95,
+     "low": 276.51,
+     "close": 279.81,
+     "volume": 2778000
     }
    ],
    "week52_high": 378.5,
@@ -2577,8 +2575,8 @@
   "COIN": {
    "yahoo": "COIN",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2654,12 +2652,12 @@
      "volume": 9094200
     },
     {
-     "date": "2026-12-23",
-     "open": 96.85,
-     "high": 98.44,
-     "low": 95.1901,
-     "close": 98.23,
-     "volume": 5664653
+     "date": "2026-12-22",
+     "open": 96.33,
+     "high": 97.31,
+     "low": 92.7,
+     "close": 97.08,
+     "volume": 7611700
     }
    ],
    "week52_high": 263.07,
@@ -2748,8 +2746,8 @@
   "COST": {
    "yahoo": "COST",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2825,12 +2823,12 @@
      "volume": 1883800
     },
     {
-     "date": "2026-12-23",
-     "open": 1050.51,
-     "high": 1052.38,
-     "low": 1045.15,
-     "close": 1046.5699,
-     "volume": 1148661
+     "date": "2026-12-22",
+     "open": 1044.1,
+     "high": 1049.51,
+     "low": 1038.97,
+     "close": 1047.7,
+     "volume": 1874100
     }
    ],
    "week52_high": 1123.67,
@@ -2888,8 +2886,8 @@
   "CRM": {
    "yahoo": "CRM",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -2965,12 +2963,12 @@
      "volume": 9173300
     },
     {
-     "date": "2026-12-23",
-     "open": 154.8,
-     "high": 155.2333,
-     "low": 153.1,
-     "close": 153.8,
-     "volume": 6655023
+     "date": "2026-12-22",
+     "open": 155.47,
+     "high": 156.44,
+     "low": 152.72,
+     "close": 154.69,
+     "volume": 8514300
     }
    ],
    "week52_high": 269.11,
@@ -3059,8 +3057,8 @@
   "CRWV": {
    "yahoo": "CRWV",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -3136,12 +3134,12 @@
      "volume": 36059100
     },
     {
-     "date": "2026-12-23",
-     "open": 51.875,
-     "high": 56.26,
-     "low": 50.88,
-     "close": 55.74,
-     "volume": 42827520
+     "date": "2026-12-22",
+     "open": 53.0,
+     "high": 53.69,
+     "low": 51.05,
+     "close": 52.27,
+     "volume": 33162100
     }
    ],
    "week52_high": 138.25,
@@ -3230,8 +3228,8 @@
   "CSCO": {
    "yahoo": "CSCO",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -3307,15 +3305,15 @@
      "volume": 33654300
     },
     {
-     "date": "2026-12-23",
-     "open": 130.36,
-     "high": 132.39,
-     "low": 129.9,
-     "close": 131.09,
-     "volume": 39430131
+     "date": "2026-12-22",
+     "open": 130.78,
+     "high": 131.43,
+     "low": 129.28,
+     "close": 130.62,
+     "volume": 27681200
     }
    ],
-   "week52_high": 132.39,
+   "week52_high": 132.36,
    "week52_low": 72.8,
    "sessions_available": 549,
    "stored_rows": 562,
@@ -3401,8 +3399,8 @@
   "CVX": {
    "yahoo": "CVX",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -3478,12 +3476,12 @@
      "volume": 6577500
     },
     {
-     "date": "2026-12-23",
-     "open": 206.79,
-     "high": 209.2,
-     "low": 206.66,
-     "close": 208.5,
-     "volume": 4471459
+     "date": "2026-12-22",
+     "open": 206.03,
+     "high": 208.92,
+     "low": 206.03,
+     "close": 208.29,
+     "volume": 7127200
     }
    ],
    "week52_high": 236.48,
@@ -3572,8 +3570,8 @@
   "DDOG": {
    "yahoo": "DDOG",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -3649,12 +3647,12 @@
      "volume": 3134600
     },
     {
-     "date": "2026-12-23",
-     "open": 194.48,
-     "high": 197.26,
-     "low": 193.37,
-     "close": 195.2,
-     "volume": 2119979
+     "date": "2026-12-22",
+     "open": 200.82,
+     "high": 202.25,
+     "low": 195.08,
+     "close": 196.45,
+     "volume": 3546100
     }
    ],
    "week52_high": 300.68,
@@ -3743,8 +3741,8 @@
   "DHR": {
    "yahoo": "DHR",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -3820,12 +3818,12 @@
      "volume": 3561700
     },
     {
-     "date": "2026-12-23",
-     "open": 237.96,
-     "high": 238.87,
-     "low": 235.8501,
-     "close": 236.64,
-     "volume": 1690663
+     "date": "2026-12-22",
+     "open": 240.0,
+     "high": 240.42,
+     "low": 236.02,
+     "close": 237.43,
+     "volume": 2356600
     }
    ],
    "week52_high": 242.8,
@@ -3883,8 +3881,8 @@
   "ETHA": {
    "yahoo": "ETHA",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -3960,12 +3958,12 @@
      "volume": 7431300
     },
     {
-     "date": "2026-12-23",
-     "open": 33.93,
-     "high": 34.48,
-     "low": 33.51,
-     "close": 34.41,
-     "volume": 5743092
+     "date": "2026-12-22",
+     "open": 33.25,
+     "high": 34.47,
+     "low": 32.91,
+     "close": 34.46,
+     "volume": 10291600
     }
    ],
    "week52_high": 77.25,
@@ -4054,8 +4052,8 @@
   "GLW": {
    "yahoo": "GLW",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -4131,12 +4129,12 @@
      "volume": 4608900
     },
     {
-     "date": "2026-12-23",
-     "open": 105.23,
-     "high": 109.6,
-     "low": 104.7582,
-     "close": 109.1,
-     "volume": 4232532
+     "date": "2026-12-22",
+     "open": 104.81,
+     "high": 107.24,
+     "low": 103.72,
+     "close": 106.99,
+     "volume": 5619300
     }
    ],
    "week52_high": 271.78,
@@ -4194,8 +4192,8 @@
   "GS": {
    "yahoo": "GS",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -4271,12 +4269,12 @@
      "volume": 1445200
     },
     {
-     "date": "2026-12-23",
-     "open": 815.3,
-     "high": 817.0,
-     "low": 805.25,
-     "close": 815.61,
-     "volume": 1111013
+     "date": "2026-12-22",
+     "open": 811.4,
+     "high": 814.49,
+     "low": 803.66,
+     "close": 811.48,
+     "volume": 1388900
     }
    ],
    "week52_high": 1153.99,
@@ -4365,8 +4363,8 @@
   "HAS": {
    "yahoo": "HAS",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -4442,12 +4440,12 @@
      "volume": 4812000
     },
     {
-     "date": "2026-12-23",
-     "open": 107.335,
-     "high": 108.07,
-     "low": 105.805,
-     "close": 107.45,
-     "volume": 2488166
+     "date": "2026-12-22",
+     "open": 106.33,
+     "high": 107.84,
+     "low": 105.79,
+     "close": 107.55,
+     "volume": 2459300
     }
    ],
    "week52_high": 124.62,
@@ -4536,8 +4534,8 @@
   "HOOD": {
    "yahoo": "HOOD",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -4613,12 +4611,12 @@
      "volume": 15219100
     },
     {
-     "date": "2026-12-23",
-     "open": 75.835,
-     "high": 76.34,
-     "low": 74.155,
-     "close": 75.76,
-     "volume": 11477898
+     "date": "2026-12-22",
+     "open": 74.08,
+     "high": 75.37,
+     "low": 73.35,
+     "close": 75.31,
+     "volume": 13815900
     }
    ],
    "week52_high": 126.74,
@@ -4707,8 +4705,8 @@
   "HPE": {
    "yahoo": "HPE",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -4784,12 +4782,12 @@
      "volume": 12711100
     },
     {
-     "date": "2026-12-23",
-     "open": 48.16,
-     "high": 50.08,
-     "low": 47.96,
-     "close": 49.95,
-     "volume": 16445995
+     "date": "2026-12-22",
+     "open": 47.16,
+     "high": 48.655,
+     "low": 46.77,
+     "close": 48.53,
+     "volume": 13228200
     }
    ],
    "week52_high": 73.56,
@@ -4847,8 +4845,8 @@
   "IBIT": {
    "yahoo": "IBIT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -4924,12 +4922,12 @@
      "volume": 61169500
     },
     {
-     "date": "2026-12-23",
-     "open": 26.41,
-     "high": 26.7799,
-     "low": 26.06,
-     "close": 26.67,
-     "volume": 56751258
+     "date": "2026-12-22",
+     "open": 25.585,
+     "high": 26.625,
+     "low": 25.4,
+     "close": 26.59,
+     "volume": 82774200
     }
    ],
    "week52_high": 55.6,
@@ -5018,8 +5016,8 @@
   "INTU": {
    "yahoo": "INTU",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -5095,12 +5093,12 @@
      "volume": 4816700
     },
     {
-     "date": "2026-12-23",
-     "open": 279.0,
-     "high": 280.27,
-     "low": 275.01,
-     "close": 279.0,
-     "volume": 2669679
+     "date": "2026-12-22",
+     "open": 279.27,
+     "high": 283.46,
+     "low": 275.41,
+     "close": 278.02,
+     "volume": 4045500
     }
    ],
    "week52_high": 679.26,
@@ -5189,8 +5187,8 @@
   "KO": {
    "yahoo": "KO",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -5266,12 +5264,12 @@
      "volume": 16611100
     },
     {
-     "date": "2026-12-23",
-     "open": 93.545,
-     "high": 93.9,
-     "low": 93.4,
-     "close": 93.59,
-     "volume": 9629696
+     "date": "2026-12-22",
+     "open": 94.09,
+     "high": 94.09,
+     "low": 92.79,
+     "close": 93.28,
+     "volume": 15550700
     }
    ],
    "week52_high": 100.56,
@@ -5360,8 +5358,8 @@
   "LIN": {
    "yahoo": "LIN",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -5437,12 +5435,12 @@
      "volume": 1890800
     },
     {
-     "date": "2026-12-23",
-     "open": 504.2,
-     "high": 506.66,
-     "low": 502.9724,
-     "close": 504.7,
-     "volume": 1090529
+     "date": "2026-12-22",
+     "open": 503.0,
+     "high": 506.36,
+     "low": 501.03,
+     "close": 502.56,
+     "volume": 1621100
     }
    ],
    "week52_high": 548.2,
@@ -5500,8 +5498,8 @@
   "LLY": {
    "yahoo": "LLY",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -5577,12 +5575,12 @@
      "volume": 3278000
     },
     {
-     "date": "2026-12-23",
-     "open": 1329.41,
-     "high": 1334.1801,
-     "low": 1320.55,
-     "close": 1329.23,
-     "volume": 1769431
+     "date": "2026-12-22",
+     "open": 1332.8199,
+     "high": 1346.5,
+     "low": 1312.35,
+     "close": 1321.72,
+     "volume": 2230700
     }
    ],
    "week52_high": 1475.25,
@@ -5671,8 +5669,8 @@
   "LMT": {
    "yahoo": "LMT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -5748,12 +5746,12 @@
      "volume": 886100
     },
     {
-     "date": "2026-12-23",
-     "open": 618.34,
-     "high": 622.98,
-     "low": 618.34,
-     "close": 620.56,
-     "volume": 607836
+     "date": "2026-12-22",
+     "open": 614.0,
+     "high": 617.0,
+     "low": 610.03,
+     "close": 614.74,
+     "volume": 648300
     }
    ],
    "week52_high": 692.0,
@@ -5842,8 +5840,8 @@
   "MCK": {
    "yahoo": "MCK",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -5919,12 +5917,12 @@
      "volume": 769400
     },
     {
-     "date": "2026-12-23",
-     "open": 1087.58,
-     "high": 1093.525,
-     "low": 1082.63,
-     "close": 1086.48,
-     "volume": 352219
+     "date": "2026-12-22",
+     "open": 1074.3,
+     "high": 1081.3199,
+     "low": 1068.8101,
+     "close": 1080.21,
+     "volume": 646800
     }
    ],
    "week52_high": 1121.5,
@@ -5982,8 +5980,8 @@
   "META": {
    "yahoo": "META",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -6059,12 +6057,12 @@
      "volume": 14087800
     },
     {
-     "date": "2026-12-23",
-     "open": 735.015,
-     "high": 736.98,
-     "low": 722.78,
-     "close": 730.22,
-     "volume": 8088818
+     "date": "2026-12-22",
+     "open": 729.97,
+     "high": 735.86,
+     "low": 725.08,
+     "close": 732.04,
+     "volume": 11998200
     }
    ],
    "week52_high": 779.82,
@@ -6153,8 +6151,8 @@
   "MPWR": {
    "yahoo": "MPWR",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -6230,12 +6228,12 @@
      "volume": 1024000
     },
     {
-     "date": "2026-12-23",
-     "open": 1390.0,
-     "high": 1455.36,
-     "low": 1385.02,
-     "close": 1449.62,
-     "volume": 492315
+     "date": "2026-12-22",
+     "open": 1457.8101,
+     "high": 1457.8101,
+     "low": 1381.84,
+     "close": 1418.26,
+     "volume": 933800
     }
    ],
    "week52_high": 1714.09,
@@ -6324,8 +6322,8 @@
   "MRSH": {
    "yahoo": "MRSH",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -6401,12 +6399,12 @@
      "volume": 1642800
     },
     {
-     "date": "2026-12-23",
-     "open": 210.66,
-     "high": 212.07,
-     "low": 209.99,
-     "close": 211.73,
-     "volume": 1559737
+     "date": "2026-12-22",
+     "open": 210.29,
+     "high": 211.49,
+     "low": 208.76,
+     "close": 209.09,
+     "volume": 1730400
     }
    ],
    "week52_high": 219.9,
@@ -6464,8 +6462,8 @@
   "MSFT": {
    "yahoo": "MSFT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -6541,12 +6539,12 @@
      "volume": 28511900
     },
     {
-     "date": "2026-12-23",
-     "open": 458.28,
-     "high": 460.3199,
-     "low": 454.6,
-     "close": 460.21,
-     "volume": 12419035
+     "date": "2026-12-22",
+     "open": 460.5,
+     "high": 462.65,
+     "low": 455.35,
+     "close": 458.91,
+     "volume": 18197500
     }
    ],
    "week52_high": 559.15,
@@ -6636,8 +6634,8 @@
   "MSTR": {
    "yahoo": "MSTR",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -6713,12 +6711,12 @@
      "volume": 28424400
     },
     {
-     "date": "2026-12-23",
-     "open": 60.99,
-     "high": 61.7099,
-     "low": 58.443,
-     "close": 61.41,
-     "volume": 28980167
+     "date": "2026-12-22",
+     "open": 58.12,
+     "high": 61.76,
+     "low": 57.11,
+     "close": 61.51,
+     "volume": 41540500
     }
    ],
    "week52_high": 197.0,
@@ -6807,8 +6805,8 @@
   "MU": {
    "yahoo": "MU",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -6884,12 +6882,12 @@
      "volume": 29984200
     },
     {
-     "date": "2026-12-23",
-     "open": 760.88,
-     "high": 778.65,
-     "low": 755.54,
-     "close": 771.03,
-     "volume": 23255009
+     "date": "2026-12-22",
+     "open": 758.28,
+     "high": 777.4,
+     "low": 747.85,
+     "close": 773.92,
+     "volume": 29367900
     }
    ],
    "week52_high": 1255.0,
@@ -6978,8 +6976,8 @@
   "NEM": {
    "yahoo": "NEM",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -7055,12 +7053,12 @@
      "volume": 5047300
     },
     {
-     "date": "2026-12-23",
-     "open": 106.21,
-     "high": 107.93,
-     "low": 106.1572,
-     "close": 107.8,
-     "volume": 2622203
+     "date": "2026-12-22",
+     "open": 105.61,
+     "high": 107.87,
+     "low": 105.4,
+     "close": 106.51,
+     "volume": 4586700
     }
    ],
    "week52_high": 135.29,
@@ -7118,8 +7116,8 @@
   "NET": {
    "yahoo": "NET",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -7195,12 +7193,12 @@
      "volume": 4472200
     },
     {
-     "date": "2026-12-23",
-     "open": 385.02,
-     "high": 395.9299,
-     "low": 383.78,
-     "close": 395.37,
-     "volume": 1816650
+     "date": "2026-12-22",
+     "open": 388.73,
+     "high": 395.6,
+     "low": 383.66,
+     "close": 388.59,
+     "volume": 2915800
     }
    ],
    "week52_high": 398.0,
@@ -7289,8 +7287,8 @@
   "NFLX": {
    "yahoo": "NFLX",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -7366,12 +7364,12 @@
      "volume": 46011100
     },
     {
-     "date": "2026-12-23",
-     "open": 63.52,
-     "high": 64.91,
-     "low": 63.4,
-     "close": 64.75,
-     "volume": 34421082
+     "date": "2026-12-22",
+     "open": 63.33,
+     "high": 64.24,
+     "low": 62.91,
+     "close": 63.2,
+     "volume": 35926700
     }
    ],
    "week52_high": 108.95,
@@ -7460,8 +7458,8 @@
   "NOW": {
    "yahoo": "NOW",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -7537,12 +7535,12 @@
      "volume": 20361000
     },
     {
-     "date": "2026-12-23",
-     "open": 78.73,
-     "high": 78.992,
-     "low": 77.6336,
-     "close": 78.08,
-     "volume": 12625809
+     "date": "2026-12-22",
+     "open": 78.01,
+     "high": 79.05,
+     "low": 77.5,
+     "close": 78.9,
+     "volume": 15910000
     }
    ],
    "week52_high": 159.5,
@@ -7632,8 +7630,8 @@
   "NTAP": {
    "yahoo": "NTAP",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -7709,12 +7707,12 @@
      "volume": 1844200
     },
     {
-     "date": "2026-12-23",
-     "open": 200.03,
-     "high": 204.58,
-     "low": 200.0,
-     "close": 202.83,
-     "volume": 1281126
+     "date": "2026-12-22",
+     "open": 196.04,
+     "high": 200.75,
+     "low": 194.37,
+     "close": 200.26,
+     "volume": 2094500
     }
    ],
    "week52_high": 240.87,
@@ -7803,8 +7801,8 @@
   "NVDA": {
    "yahoo": "NVDA",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -7880,12 +7878,12 @@
      "volume": 239648200
     },
     {
-     "date": "2026-12-23",
-     "open": 133.91,
-     "high": 141.15,
-     "low": 133.6065,
-     "close": 140.81,
-     "volume": 196558036
+     "date": "2026-12-22",
+     "open": 134.9,
+     "high": 136.45,
+     "low": 133.89,
+     "close": 134.93,
+     "volume": 206874000
     }
    ],
    "week52_high": 243.37,
@@ -7974,8 +7972,8 @@
   "OIL": {
    "yahoo": "BNO",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8051,12 +8049,12 @@
      "volume": 532900
     },
     {
-     "date": "2026-12-23",
-     "open": 59.22,
-     "high": 59.59,
-     "low": 58.9254,
-     "close": 59.35,
-     "volume": 625127
+     "date": "2026-12-22",
+     "open": 61.0,
+     "high": 61.31,
+     "low": 60.75,
+     "close": 61.21,
+     "volume": 502100
     }
    ],
    "week52_high": 72.5,
@@ -8145,8 +8143,8 @@
   "PANW": {
    "yahoo": "PANW",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8222,12 +8220,12 @@
      "volume": 7492600
     },
     {
-     "date": "2026-12-23",
-     "open": 494.21,
-     "high": 501.0,
-     "low": 490.01,
-     "close": 496.6,
-     "volume": 3852826
+     "date": "2026-12-22",
+     "open": 489.27,
+     "high": 496.43,
+     "low": 483.59,
+     "close": 492.88,
+     "volume": 5964500
     }
    ],
    "week52_high": 503.5,
@@ -8317,8 +8315,8 @@
   "PFE": {
    "yahoo": "PFE",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8394,12 +8392,12 @@
      "volume": 42078100
     },
     {
-     "date": "2026-12-23",
-     "open": 26.385,
-     "high": 26.4899,
-     "low": 26.265,
-     "close": 26.45,
-     "volume": 35440880
+     "date": "2026-12-22",
+     "open": 26.32,
+     "high": 26.43,
+     "low": 26.17,
+     "close": 26.27,
+     "volume": 32203400
     }
    ],
    "week52_high": 31.44,
@@ -8457,8 +8455,8 @@
   "PG": {
    "yahoo": "PG",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8534,12 +8532,12 @@
      "volume": 6635300
     },
     {
-     "date": "2026-12-23",
-     "open": 174.875,
-     "high": 175.655,
-     "low": 174.7999,
-     "close": 175.13,
-     "volume": 6757068
+     "date": "2026-12-22",
+     "open": 174.88,
+     "high": 175.01,
+     "low": 173.58,
+     "close": 173.94,
+     "volume": 7188800
     }
    ],
    "week52_high": 178.24,
@@ -8597,8 +8595,8 @@
   "PLTR": {
    "yahoo": "PLTR",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8674,12 +8672,12 @@
      "volume": 21479900
     },
     {
-     "date": "2026-12-23",
-     "open": 205.29,
-     "high": 208.53,
-     "low": 203.33,
-     "close": 207.83,
-     "volume": 17579355
+     "date": "2026-12-22",
+     "open": 203.96,
+     "high": 206.25,
+     "low": 202.0,
+     "close": 205.75,
+     "volume": 18902500
     }
    ],
    "week52_high": 212.94,
@@ -8768,8 +8766,8 @@
   "PNC": {
    "yahoo": "PNC",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8845,12 +8843,12 @@
      "volume": 2683900
     },
     {
-     "date": "2026-12-23",
-     "open": 201.44,
-     "high": 201.66,
-     "low": 200.18,
-     "close": 201.47,
-     "volume": 1470715
+     "date": "2026-12-22",
+     "open": 200.81,
+     "high": 200.81,
+     "low": 199.13,
+     "close": 200.08,
+     "volume": 1708600
     }
    ],
    "week52_high": 258.96,
@@ -8908,8 +8906,8 @@
   "PWR": {
    "yahoo": "PWR",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -8985,12 +8983,12 @@
      "volume": 1243600
     },
     {
-     "date": "2026-12-23",
-     "open": 656.19,
-     "high": 664.85,
-     "low": 651.71,
-     "close": 664.85,
-     "volume": 1014104
+     "date": "2026-12-22",
+     "open": 644.85,
+     "high": 660.0,
+     "low": 644.85,
+     "close": 657.25,
+     "volume": 1290000
     }
    ],
    "week52_high": 788.75,
@@ -9048,8 +9046,8 @@
   "QCOM": {
    "yahoo": "QCOM",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -9125,12 +9123,12 @@
      "volume": 9020700
     },
     {
-     "date": "2026-12-23",
-     "open": 160.715,
-     "high": 164.79,
-     "low": 160.24,
-     "close": 164.19,
-     "volume": 6277417
+     "date": "2026-12-22",
+     "open": 161.22,
+     "high": 162.33,
+     "low": 157.71,
+     "close": 161.79,
+     "volume": 10293300
     }
    ],
    "week52_high": 259.92,
@@ -9219,8 +9217,8 @@
   "RTX": {
    "yahoo": "RTX",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -9296,12 +9294,12 @@
      "volume": 3577700
     },
     {
-     "date": "2026-12-23",
-     "open": 207.65,
-     "high": 209.79,
-     "low": 207.25,
-     "close": 209.39,
-     "volume": 2732918
+     "date": "2026-12-22",
+     "open": 207.28,
+     "high": 207.57,
+     "low": 205.35,
+     "close": 206.84,
+     "volume": 3093100
     }
    ],
    "week52_high": 226.88,
@@ -9390,18 +9388,10 @@
   "SHEL": {
    "yahoo": "SHEL.L",
    "market": "UK",
-   "session": "2026-12-21",
-   "last_bar": "2026-12-21",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
-    {
-     "date": "2026-12-08",
-     "open": 3807.0,
-     "high": 3843.0,
-     "low": 3793.5,
-     "close": 3796.0,
-     "volume": 6587898
-    },
     {
      "date": "2026-12-09",
      "open": 3810.5,
@@ -9473,32 +9463,32 @@
      "low": 3657.5,
      "close": 3722.5,
      "volume": 11545276
+    },
+    {
+     "date": "2026-12-22",
+     "open": 3750.5,
+     "high": 3822.0,
+     "low": 3742.0,
+     "close": 3811.5,
+     "volume": 5101402
     }
    ],
    "week52_high": 4110.0,
    "week52_low": 2553.772,
-   "sessions_available": 554,
+   "sessions_available": 555,
    "stored_rows": 583,
    "check": {
     "status": "agrees",
-    "sessions_compared": 9,
+    "sessions_compared": 8,
     "max_abs_pct": {
      "close": 0.0,
      "open": 0.0,
-     "high": 0.013,
+     "high": 0.0,
      "low": 0.0,
      "volume": 73.2
     },
     "mismatched_sessions": [],
     "rows": [
-     {
-      "date": "2026-11-17",
-      "close": 0.0,
-      "open": 0.0,
-      "high": 0.013,
-      "low": 0.0,
-      "volume": 0.8
-     },
      {
       "date": "2026-11-18",
       "close": 0.0,
@@ -9569,8 +9559,8 @@
   "SHOP": {
    "yahoo": "SHOP",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -9646,12 +9636,12 @@
      "volume": 22318600
     },
     {
-     "date": "2026-12-23",
-     "open": 175.07,
-     "high": 179.14,
-     "low": 173.3003,
-     "close": 178.48,
-     "volume": 7475093
+     "date": "2026-12-22",
+     "open": 173.5,
+     "high": 177.64,
+     "low": 171.03,
+     "close": 176.01,
+     "volume": 24060900
     }
    ],
    "week52_high": 180.88,
@@ -9740,8 +9730,8 @@
   "SNDK": {
    "yahoo": "SNDK",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -9817,12 +9807,12 @@
      "volume": 96314800
     },
     {
-     "date": "2026-12-23",
-     "open": 84.84,
-     "high": 87.91,
-     "low": 84.16,
-     "close": 87.315,
-     "volume": 66918860
+     "date": "2026-12-22",
+     "open": 85.25,
+     "high": 86.62,
+     "low": 83.67,
+     "close": 86.34,
+     "volume": 84542000
     }
    ],
    "week52_high": 294.2987,
@@ -9875,8 +9865,8 @@
   "SNPS": {
    "yahoo": "SNPS",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -9952,12 +9942,12 @@
      "volume": 1351500
     },
     {
-     "date": "2026-12-23",
-     "open": 420.01,
-     "high": 425.9,
-     "low": 416.03,
-     "close": 422.41,
-     "volume": 2000631
+     "date": "2026-12-22",
+     "open": 463.85,
+     "high": 465.22,
+     "low": 419.82,
+     "close": 422.1,
+     "volume": 3012100
     }
    ],
    "week52_high": 539.48,
@@ -10015,8 +10005,8 @@
   "SPOT": {
    "yahoo": "SPOT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -10092,12 +10082,12 @@
      "volume": 829000
     },
     {
-     "date": "2026-12-23",
-     "open": 616.17,
-     "high": 620.79,
-     "low": 610.565,
-     "close": 612.74,
-     "volume": 639173
+     "date": "2026-12-22",
+     "open": 615.37,
+     "high": 628.0,
+     "low": 611.7,
+     "close": 618.72,
+     "volume": 944500
     }
    ],
    "week52_high": 657.49,
@@ -10186,8 +10176,8 @@
   "SPY": {
    "yahoo": "SPY",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -10263,12 +10253,12 @@
      "volume": 49968900
     },
     {
-     "date": "2026-12-23",
-     "open": 728.51,
-     "high": 734.81,
-     "low": 726.95,
-     "close": 734.44,
-     "volume": 33736708
+     "date": "2026-12-22",
+     "open": 728.9,
+     "high": 729.06,
+     "low": 724.55,
+     "close": 728.7,
+     "volume": 42676600
     }
    ],
    "week52_high": 781.62,
@@ -10357,8 +10347,8 @@
   "STX": {
    "yahoo": "STX",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -10434,12 +10424,12 @@
      "volume": 3484900
     },
     {
-     "date": "2026-12-23",
-     "open": 584.15,
-     "high": 607.31,
-     "low": 582.6,
-     "close": 606.11,
-     "volume": 2550778
+     "date": "2026-12-22",
+     "open": 578.88,
+     "high": 590.98,
+     "low": 566.0,
+     "close": 588.95,
+     "volume": 3189000
     }
    ],
    "week52_high": 1145.0,
@@ -10528,8 +10518,8 @@
   "T": {
    "yahoo": "T",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -10605,12 +10595,12 @@
      "volume": 37617100
     },
     {
-     "date": "2026-12-23",
-     "open": 24.08,
-     "high": 24.28,
-     "low": 24.0,
-     "close": 24.18,
-     "volume": 27865965
+     "date": "2026-12-22",
+     "open": 23.8,
+     "high": 24.0,
+     "low": 23.69,
+     "close": 23.95,
+     "volume": 34647000
     }
    ],
    "week52_high": 29.44,
@@ -10668,8 +10658,8 @@
   "TSM": {
    "yahoo": "TSM",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -10745,12 +10735,12 @@
      "volume": 10674100
     },
     {
-     "date": "2026-12-23",
-     "open": 339.53,
-     "high": 350.345,
-     "low": 338.97,
-     "close": 349.85,
-     "volume": 8077896
+     "date": "2026-12-22",
+     "open": 342.89,
+     "high": 347.19,
+     "low": 341.33,
+     "close": 347.09,
+     "volume": 10499300
     }
    ],
    "week52_high": 487.47,
@@ -10839,8 +10829,8 @@
   "TTWO": {
    "yahoo": "TTWO",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -10916,12 +10906,12 @@
      "volume": 3703600
     },
     {
-     "date": "2026-12-23",
-     "open": 212.76,
-     "high": 213.77,
-     "low": 209.183,
-     "close": 211.3,
-     "volume": 1825015
+     "date": "2026-12-22",
+     "open": 210.13,
+     "high": 212.89,
+     "low": 208.53,
+     "close": 212.19,
+     "volume": 1706300
     }
    ],
    "week52_high": 265.94,
@@ -15327,20 +15317,20 @@
      "volume": 3703600
     },
     {
-     "date": "2026-12-23",
-     "open": 212.76,
-     "high": 213.77,
-     "low": 209.183,
-     "close": 211.3,
-     "volume": 1825015
+     "date": "2026-12-22",
+     "open": 210.13,
+     "high": 212.89,
+     "low": 208.53,
+     "close": 212.19,
+     "volume": 1706300
     }
    ]
   },
   "TXN": {
    "yahoo": "TXN",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -15416,12 +15406,12 @@
      "volume": 4857000
     },
     {
-     "date": "2026-12-23",
-     "open": 288.4,
-     "high": 294.42,
-     "low": 287.7,
-     "close": 293.7,
-     "volume": 3701135
+     "date": "2026-12-22",
+     "open": 289.5,
+     "high": 292.72,
+     "low": 283.85,
+     "close": 291.86,
+     "volume": 5666000
     }
    ],
    "week52_high": 334.03,
@@ -15510,8 +15500,8 @@
   "VLO": {
    "yahoo": "VLO",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -15587,12 +15577,12 @@
      "volume": 2595300
     },
     {
-     "date": "2026-12-23",
-     "open": 362.2,
-     "high": 368.9351,
-     "low": 360.01,
-     "close": 367.29,
-     "volume": 2013220
+     "date": "2026-12-22",
+     "open": 364.0,
+     "high": 366.78,
+     "low": 361.37,
+     "close": 365.69,
+     "volume": 2385600
     }
    ],
    "week52_high": 461.52,
@@ -15650,8 +15640,8 @@
   "VRT": {
    "yahoo": "VRT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -15727,12 +15717,12 @@
      "volume": 3780700
     },
     {
-     "date": "2026-12-23",
-     "open": 179.35,
-     "high": 186.97,
-     "low": 177.82,
-     "close": 186.97,
-     "volume": 3593800
+     "date": "2026-12-22",
+     "open": 184.64,
+     "high": 186.22,
+     "low": 179.55,
+     "close": 181.71,
+     "volume": 5889100
     }
    ],
    "week52_high": 379.935,
@@ -15790,8 +15780,8 @@
   "WDC": {
    "yahoo": "WDC",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -15867,12 +15857,12 @@
      "volume": 5528500
     },
     {
-     "date": "2026-12-23",
-     "open": 351.22,
-     "high": 364.19,
-     "low": 350.0,
-     "close": 362.62,
-     "volume": 4536048
+     "date": "2026-12-22",
+     "open": 351.6,
+     "high": 353.38,
+     "low": 340.61,
+     "close": 351.5,
+     "volume": 6737400
     }
    ],
    "week52_high": 799.87,
@@ -15962,8 +15952,8 @@
   "WFC": {
    "yahoo": "WFC",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -16039,12 +16029,12 @@
      "volume": 13402100
     },
     {
-     "date": "2026-12-23",
-     "open": 78.62,
-     "high": 79.555,
-     "low": 78.17,
-     "close": 79.41,
-     "volume": 12511219
+     "date": "2026-12-22",
+     "open": 78.45,
+     "high": 78.6,
+     "low": 77.82,
+     "close": 78.3,
+     "volume": 9744500
     }
    ],
    "week52_high": 97.76,
@@ -16102,8 +16092,8 @@
   "WMT": {
    "yahoo": "WMT",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -16179,12 +16169,12 @@
      "volume": 19210600
     },
     {
-     "date": "2026-12-23",
-     "open": 123.47,
-     "high": 123.5,
-     "low": 122.64,
-     "close": 123.35,
-     "volume": 20537459
+     "date": "2026-12-22",
+     "open": 123.27,
+     "high": 123.72,
+     "low": 121.72,
+     "close": 122.94,
+     "volume": 24597000
     }
    ],
    "week52_high": 135.16,
@@ -16242,8 +16232,8 @@
   "XOM": {
    "yahoo": "XOM",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -16319,12 +16309,12 @@
      "volume": 13446700
     },
     {
-     "date": "2026-12-23",
-     "open": 157.82,
-     "high": 159.61,
-     "low": 157.295,
-     "close": 159.18,
-     "volume": 8769054
+     "date": "2026-12-22",
+     "open": 158.69,
+     "high": 159.54,
+     "low": 157.74,
+     "close": 158.67,
+     "volume": 13777100
     }
    ],
    "week52_high": 188.5,
@@ -16413,8 +16403,8 @@
   "XYZ": {
    "yahoo": "XYZ",
    "market": "US",
-   "session": "2026-12-23",
-   "last_bar": "2026-12-23",
+   "session": "2026-12-22",
+   "last_bar": "2026-12-22",
    "complete": true,
    "rows": [
     {
@@ -16490,12 +16480,12 @@
      "volume": 4222900
     },
     {
-     "date": "2026-12-23",
-     "open": 74.41,
-     "high": 74.6593,
-     "low": 73.375,
-     "close": 73.88,
-     "volume": 3405880
+     "date": "2026-12-22",
+     "open": 73.87,
+     "high": 74.31,
+     "low": 72.53,
+     "close": 74.27,
+     "volume": 3336300
     }
    ],
    "week52_high": 89.395,
@@ -16623,79 +16613,74 @@
   ],
   "coins": {
    "btc": {
-    "price": 47140.6,
-    "candle_start_utc": "2026-12-23T20:00:00Z",
+    "price": 47001.09,
+    "candle_start_utc": "2026-12-22T20:00:00Z",
     "pair": "BTC-USD"
    },
    "eth": {
-    "price": 1520.99,
-    "candle_start_utc": "2026-12-23T20:00:00Z",
+    "price": 1523.72,
+    "candle_start_utc": "2026-12-22T20:00:00Z",
     "pair": "ETH-USD"
    },
    "sol": {
-    "price": 59.2,
-    "candle_start_utc": "2026-12-23T20:00:00Z",
+    "price": 59.84,
+    "candle_start_utc": "2026-12-22T20:00:00Z",
     "pair": "SOL-USD"
    },
    "xrp": {
-    "price": 0.7721,
-    "candle_start_utc": "2026-12-23T20:00:00Z",
+    "price": 0.7682,
+    "candle_start_utc": "2026-12-22T20:00:00Z",
     "pair": "XRP-USD"
    }
   },
   "futures": {
    "brent": {
     "symbol": "BZ=F",
-    "date": "2026-12-23",
-    "close": 88.39
+    "date": "2026-12-22",
+    "close": 93.9
    },
    "wti": {
     "symbol": "CL=F",
-    "date": "2026-12-23",
-    "close": 81.25
+    "date": "2026-12-22",
+    "close": 84.34
    },
    "natgas": {
     "symbol": "NG=F",
-    "date": "2026-12-23",
-    "close": 3.191
+    "date": "2026-12-22",
+    "close": 3.579
    },
    "gold": {
     "symbol": "GC=F",
-    "date": "2026-12-23",
-    "close": 3634.1001
+    "date": "2026-12-22",
+    "close": 3607.3
    }
   },
   "intl_yields": {
-   "session": "2026-12-23",
+   "session": "2026-12-22",
    "values": {
     "uk10y": {
-     "source": "cnbc",
-     "date": "2026-12-23",
-     "value": 5.0512,
-     "time_utc": "2026-12-23T17:15+00:00"
+     "source": "cnbc previous close",
+     "date": "2026-12-22",
+     "value": 5.0577
     },
     "de10y": {
-     "source": "cnbc",
-     "date": "2026-12-23",
-     "value": 3.2516,
-     "time_utc": "2026-12-23T21:00+00:00"
+     "source": "cnbc previous close",
+     "date": "2026-12-22",
+     "value": 3.2572
     },
     "fr10y": {
-     "source": "cnbc",
-     "date": "2026-12-23",
-     "value": 4.6889,
-     "time_utc": "2026-12-23T21:00+00:00"
+     "source": "cnbc previous close",
+     "date": "2026-12-22",
+     "value": 4.6953
     },
     "it10y": {
-     "source": "cnbc",
-     "date": "2026-12-23",
-     "value": 4.3291,
-     "time_utc": "2026-12-23T17:00+00:00"
+     "source": "cnbc previous close",
+     "date": "2026-12-22",
+     "value": 4.3236
     },
     "jp10y": {
-     "source": "cnbc previous close",
-     "date": "2026-12-23",
-     "value": 2.73
+     "value": null,
+     "note": "no figure dated 2026-12-22; latest cnbc 2.728 on 2026-12-24"
     }
    },
    "sources": {
@@ -16705,6 +16690,11 @@
       "date": "2026-12-23",
       "value": 5.0512,
       "time_utc": "2026-12-23T17:15+00:00"
+     },
+     {
+      "source": "cnbc previous close",
+      "date": "2026-12-22",
+      "value": 5.0577
      }
     ],
     "de10y": [
@@ -16713,6 +16703,11 @@
       "date": "2026-12-23",
       "value": 3.2516,
       "time_utc": "2026-12-23T21:00+00:00"
+     },
+     {
+      "source": "cnbc previous close",
+      "date": "2026-12-22",
+      "value": 3.2572
      }
     ],
     "fr10y": [
@@ -16721,6 +16716,11 @@
       "date": "2026-12-23",
       "value": 4.6889,
       "time_utc": "2026-12-23T21:00+00:00"
+     },
+     {
+      "source": "cnbc previous close",
+      "date": "2026-12-22",
+      "value": 4.6953
      }
     ],
     "it10y": [
@@ -16729,24 +16729,24 @@
       "date": "2026-12-23",
       "value": 4.3291,
       "time_utc": "2026-12-23T17:00+00:00"
+     },
+     {
+      "source": "cnbc previous close",
+      "date": "2026-12-22",
+      "value": 4.3236
      }
     ],
     "jp10y": [
      {
       "source": "cnbc",
       "date": "2026-12-24",
-      "value": 2.74,
-      "time_utc": "2026-12-24T00:20+00:00"
-     },
-     {
-      "source": "cnbc previous close",
-      "date": "2026-12-23",
-      "value": 2.73
+      "value": 2.728,
+      "time_utc": "2026-12-24T01:29+00:00"
      },
      {
       "source": "mof",
-      "date": "2026-12-22",
-      "value": 2.754
+      "date": "2026-12-23",
+      "value": 2.774
      }
     ]
    },
