@@ -1,10 +1,10 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-24",
+ "session_us": "2026-12-23",
  "session_uk": "2026-12-23",
- "generated_utc": "2026-12-25T00:21:52+00:00",
+ "generated_utc": "2026-12-25T01:22:13+00:00",
  "universe": 868,
- "measured": 865,
+ "measured": 864,
  "missing": [],
  "stale": [
   "SGRO.L"
