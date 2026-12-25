@@ -1,6 +1,6 @@
-01:29:43Z tickers: 76 (75 US symbols, 1 London; 30 panel stocks)
-01:29:49Z session: US 2026-12-22, London 2026-12-22
-01:29:50Z treasury: 6 rows, last 2026-12-23
-01:29:53Z coins: btc 47001.09, eth 1523.72, sol 59.84, xrp 0.7682
-01:29:53Z non-US 10-year yields: uk10y 5.0577 (cnbc previous close), de10y 3.2572 (cnbc previous close), fr10y 4.6953 (cnbc previous close), it10y 4.3236 (cnbc previous close), jp10y None (-)
-01:29:54Z written: 76 tickers; missing none; stale none; mismatched ['SNDK']; short of 200 sessions none; ranges widened none
+00:14:58Z tickers: 76 (75 US symbols, 1 London; 30 panel stocks)
+00:15:02Z session: US 2026-12-24, London 2026-12-23
+00:15:04Z treasury: 6 rows, last 2026-12-24
+00:15:06Z coins: btc 48566.77, eth 1544.56, sol 60.27, xrp 0.7996
+00:15:07Z non-US 10-year yields: uk10y 5.036 (cnbc), de10y 3.2567 (cnbc), fr10y 4.6899 (cnbc), it10y 4.3291 (cnbc), jp10y 2.729 (cnbc previous close)
+00:15:07Z written: 76 tickers; missing none; stale none; mismatched ['SNDK']; short of 200 sessions none; ranges widened ['OIL 2026-12-24']
