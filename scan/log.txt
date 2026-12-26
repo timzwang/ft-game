@@ -1,19 +1,18 @@
-01:21:04Z universe: 868 stocks, built 2026-12-22, kept
-01:21:07Z yahoo: 1 of 1
-01:21:07Z raw index SPY: tz=None last=['2026-12-21 00:00:00', '2026-12-22 00:00:00', '2026-12-23 00:00:00'] close=[731.48, 728.7, 734.44]
-01:21:09Z yahoo: 1 of 1
-01:21:09Z raw index ^FTSE: tz=None last=['2026-12-21 00:00:00', '2026-12-22 00:00:00', '2026-12-23 00:00:00'] close=[10753.5, 10802.3, 10907.4]
-01:21:45Z yahoo: 518 of 518
-01:21:45Z raw index A: tz=None last=['2026-12-21 00:00:00', '2026-12-22 00:00:00', '2026-12-23 00:00:00'] close=[186.86, 184.28, 183.83]
-01:21:45Z raw index AAPL: tz=None last=['2026-12-21 00:00:00', '2026-12-22 00:00:00', '2026-12-23 00:00:00'] close=[342.01, 341.54, 342.43]
-01:22:12Z yahoo: 350 of 350
-01:22:12Z raw index 3IN.L: tz=None last=['2026-12-21 00:00:00', '2026-12-22 00:00:00', '2026-12-23 00:00:00'] close=[409.25, 399.0, 401.0]
-01:22:12Z raw index AAF.L: tz=None last=['2026-12-21 00:00:00', '2026-12-22 00:00:00', '2026-12-23 00:00:00'] close=[295.2, 296.8, 298.8]
-01:22:12Z 1 stocks lack a recent bar on Yahoo; trying Stooq
-01:22:13Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
-01:22:13Z stooq: 0 returned, 0 complete
-01:22:13Z measured 864; missing 0; stale or not traded 1; too little history or unmeasurable 3 (AMC.L, ANT, VYLR)
-01:22:13Z last bars SPY: ['2026-12-21', '2026-12-22', '2026-12-23']
-01:22:13Z last bars ^FTSE: ['2026-12-21', '2026-12-22', '2026-12-23']
-01:22:13Z last bars SGRO.L: ['2026-12-18', '2026-12-21', '2026-12-22']
-01:22:13Z session 2026-12-23: 0 events, 30 leaders written
+00:11:50Z universe: 868 stocks, built 2026-12-22, kept
+00:11:53Z yahoo: 1 of 1
+00:11:53Z raw index SPY: tz=None last=['2026-12-22 00:00:00', '2026-12-23 00:00:00', '2026-12-24 00:00:00'] close=[728.7, 734.44, 740.23]
+00:11:55Z yahoo: 1 of 1
+00:11:55Z raw index ^FTSE: tz=None last=['2026-12-22 00:00:00', '2026-12-23 00:00:00', '2026-12-24 00:00:00'] close=[10802.3, 10907.4, 10938.0]
+00:12:30Z yahoo: 518 of 518
+00:12:30Z raw index A: tz=None last=['2026-12-22 00:00:00', '2026-12-23 00:00:00', '2026-12-24 00:00:00'] close=[184.28, 183.83, 185.35]
+00:12:30Z raw index AAPL: tz=None last=['2026-12-22 00:00:00', '2026-12-23 00:00:00', '2026-12-24 00:00:00'] close=[341.54, 342.43, 345.67]
+00:12:54Z yahoo: 350 of 350
+00:12:54Z raw index 3IN.L: tz=None last=['2026-12-22 00:00:00', '2026-12-23 00:00:00', '2026-12-24 00:00:00'] close=[399.0, 401.0, 402.0]
+00:12:54Z raw index AAF.L: tz=None last=['2026-12-22 00:00:00', '2026-12-23 00:00:00', '2026-12-24 00:00:00'] close=[296.8, 298.8, 301.6]
+00:12:54Z 1 stocks lack a recent bar on Yahoo; trying Stooq
+00:12:55Z stooq: first reply 200 '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no'
+00:12:55Z stooq: 0 returned, 0 complete
+00:12:56Z measured 866; missing 0; stale or not traded 0; too little history or unmeasurable 2 (AMC.L, ANT)
+00:12:56Z last bars SPY: ['2026-12-22', '2026-12-23', '2026-12-24']
+00:12:56Z last bars ^FTSE: ['2026-12-22', '2026-12-23', '2026-12-24']
+00:12:56Z session 2026-12-24: 0 events, 30 leaders written

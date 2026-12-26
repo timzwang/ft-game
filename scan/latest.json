@@ -1,15 +1,15 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-23",
- "session_uk": "2026-12-23",
- "generated_utc": "2026-12-25T01:22:13+00:00",
+ "session_us": "2026-12-24",
+ "session_uk": "2026-12-24",
+ "generated_utc": "2026-12-26T00:12:56+00:00",
  "universe": 868,
- "measured": 864,
+ "measured": 866,
  "missing": [],
- "stale": [
+ "stale": [],
+ "holes": [
   "SGRO.L"
  ],
- "holes": [],
  "leaders": 30,
  "events": 0,
  "sources": {
