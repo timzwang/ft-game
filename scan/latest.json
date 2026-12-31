@@ -1,8 +1,8 @@
 {
  "rules_version": "1 (fixed 16 Oct 2026)",
- "session_us": "2026-12-28",
- "session_uk": "2026-12-24",
- "generated_utc": "2026-12-29T03:04:05+00:00",
+ "session_us": "2026-12-29",
+ "session_uk": "2026-12-29",
+ "generated_utc": "2026-12-31T01:08:22+00:00",
  "universe": 868,
  "measured": 866,
  "missing": [],
